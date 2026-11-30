@@ -1,0 +1,85 @@
+{
+  "title": "Abandoned Carts",
+  "subtitle": "Follow up with customers who left items in their cart",
+  "searchPlaceholder": "Search by customer name, email, or phone...",
+  "statusFilter": "Follow-up status",
+  "minValueLabel": "Min value (AED)",
+  "minValuePlaceholder": "Min value (AED)",
+  "statuses": {
+    "all": "All carts",
+    "new": "New (no follow-up)",
+    "followed_up": "Followed up"
+  },
+  "table": {
+    "customer": "Customer",
+    "items": "Items",
+    "value": "Value",
+    "lastActivity": "Last Activity",
+    "followUps": "Follow-ups",
+    "actions": "Actions",
+    "guest": "Guest",
+    "noContact": "No contact details",
+    "itemsCount": "{{count}} items",
+    "itemsCountSingle": "1 item",
+    "followUpCount": "{{count}} attempt",
+    "followUpCountPlural": "{{count}} attempts",
+    "neverFollowedUp": "New"
+  },
+  "actions": {
+    "whatsapp": "WhatsApp",
+    "call": "Call",
+    "logFollowUp": "Log follow-up",
+    "viewDetails": "View details",
+    "back": "Back to Abandoned Carts",
+    "disabledGuestTooltip": "Unavailable for guest carts without contact details",
+    "disabledInvalidPhoneTooltip": "Customer phone number is missing or invalid"
+  },
+  "whatsapp": {
+    "message": "Hello, we noticed you left {{product}} in your cart at Shaghaf Home. Complete your order anytime here: {{storeUrl}}",
+    "fallbackProduct": "items in your cart"
+  },
+  "outcomes": {
+    "contacted": "Contacted",
+    "no_answer": "No Answer",
+    "not_interested": "Not Interested",
+    "converted": "Converted",
+    "invalid_number": "Invalid Number"
+  },
+  "dialog": {
+    "title": "Log Follow-up",
+    "subtitle": "Record an outreach attempt for abandoned cart #{{id}}",
+    "outcomeLabel": "Outcome",
+    "noteLabel": "Note (optional)",
+    "notePlaceholder": "Add details about the call or WhatsApp message...",
+    "submit": "Save Follow-up",
+    "submitting": "Saving...",
+    "cancel": "Cancel",
+    "successToast": "Follow-up logged successfully.",
+    "errorGeneric": "Something went wrong. Please try again."
+  },
+  "detail": {
+    "title": "Abandoned Cart #{{id}}",
+    "lastActivityLabel": "Last activity {{time}}",
+    "itemsTitle": "Cart Items",
+    "productCol": "Product",
+    "unitPriceCol": "Unit Price",
+    "quantityCol": "Qty",
+    "lineTotalCol": "Total",
+    "cartTotal": "Cart Value",
+    "customerTitle": "Customer",
+    "guestNotice": "Guest cart: no customer contact details are available.",
+    "historyTitle": "Follow-up History",
+    "noHistory": "No follow-ups recorded yet.",
+    "staffLabel": "By {{name}}",
+    "unknownStaff": "Staff member",
+    "notFound": "Abandoned cart not found or no longer abandoned."
+  },
+  "common": {
+    "loading": "Loading...",
+    "noResults": "No abandoned carts found.",
+    "previous": "Previous",
+    "next": "Next",
+    "pageOf": "Page {{current}} of {{total}}",
+    "totalItems": "{{count}} carts"
+  }
+}

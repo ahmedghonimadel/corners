@@ -15,6 +15,8 @@ import {
   StatusBadge,
 } from '../components/AdminUI'
 import { useToast } from '../components/ToastContext'
+import type { ContactAttempt } from '../api/salesConfirmations'
+import { ContactHistoryPanel } from '../sales/confirmations/ContactHistoryPanel'
 import type { OrderStatus } from '../types'
 import { formatFilsAsAed } from '../utils/money'
 import { can } from '../utils/permissions'
@@ -52,6 +54,7 @@ export default function OrderDetailPage() {
   const { data: order, isLoading } = useOrderQuery(id)
   const updateStatus = useUpdateOrderStatus(id ?? '')
   const canUpdate = can(user, 'orders.update')
+  const canConfirm = can(user, 'orders.confirm')
 
   const [nextStatus, setNextStatus] = useState<OrderStatus>('pending')
   const [fieldErrors, setFieldErrors] = useState<ValidationErrors>({})
@@ -187,6 +190,14 @@ export default function OrderDetailPage() {
               <p className="mt-2 whitespace-pre-wrap text-sm text-neutral-700">{order.notes}</p>
             </AdminCard>
           ) : null}
+
+          <ContactHistoryPanel
+            orderId={order.id}
+            orderNumber={order.number}
+            orderStatus={order.status}
+            canConfirm={canConfirm}
+            attempts={(order as { contact_attempts?: ContactAttempt[] }).contact_attempts}
+          />
         </div>
 
         <div className="space-y-6">

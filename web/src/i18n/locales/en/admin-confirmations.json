@@ -1,0 +1,101 @@
+{
+  "title": "COD Confirmation Queue",
+  "subtitle": "Call or WhatsApp customers to confirm pending Cash on Delivery orders before dispatch",
+  "searchPlaceholder": "Search order #, customer name, email, or phone...",
+  "filters": {
+    "label": "Queue filter",
+    "all": "All Pending",
+    "none": "Never Contacted",
+    "noAnswer": "No Answer",
+    "callbacksDue": "Callbacks Due"
+  },
+  "table": {
+    "order": "Order",
+    "customer": "Customer",
+    "emirate": "Emirate / City",
+    "total": "Total",
+    "age": "Age",
+    "attempts": "Attempts",
+    "latestOutcome": "Latest Outcome",
+    "callback": "Callback",
+    "actions": "Actions"
+  },
+  "itemCount_one": "{{count}} item",
+  "itemCount_other": "{{count}} items",
+  "ageHours": "{{hours}}h",
+  "ageDaysHours": "{{days}}d {{hours}}h",
+  "overdueAgeBadge": ">24h",
+  "attemptsCount": "{{count}}",
+  "neverContacted": "Never contacted",
+  "callbackDueBadge": "Due now",
+  "byStaff": "by {{name}}",
+  "channels": {
+    "call": "Phone Call",
+    "whatsapp": "WhatsApp"
+  },
+  "outcomes": {
+    "confirmed": "Confirmed",
+    "no_answer": "No Answer",
+    "callback_requested": "Callback Requested",
+    "wrong_number": "Wrong Number",
+    "cancelled": "Cancelled"
+  },
+  "actions": {
+    "whatsapp": "WhatsApp",
+    "call": "Call",
+    "logResult": "Log Result",
+    "confirmOrder": "Confirmed",
+    "cancelOrder": "Cancel Order",
+    "invalidPhone": "No valid phone"
+  },
+  "whatsappMessage": "Hello! We are contacting you from Shaghaf Home to confirm your Cash on Delivery order {{number}} ({{count}} items, total {{total}}). Could you please confirm your delivery address and availability?",
+  "logDialog": {
+    "title": "Log Contact Result — {{number}}",
+    "channelLabel": "Contact Channel",
+    "outcomeLabel": "Outcome",
+    "callbackAtLabel": "Callback Date & Time",
+    "callbackAtHint": "Must be a future date and time.",
+    "noteLabel": "Note",
+    "notePlaceholder": "Add details from your conversation...",
+    "noteRequiredPlaceholder": "Required reason for cancellation...",
+    "submit": "Save Result",
+    "submitting": "Saving...",
+    "cancel": "Close",
+    "callbackRequiredError": "Please choose a callback date and time.",
+    "callbackFutureError": "Callback date and time must be in the future.",
+    "noteRequiredError": "Please enter a note explaining why the order is cancelled."
+  },
+  "cancelDialog": {
+    "title": "Cancel Order {{number}}",
+    "description": "Cancelling this order will record a cancellation contact attempt, update the order status to cancelled, and restore item stock.",
+    "channelLabel": "Contact Channel",
+    "reasonLabel": "Cancellation Reason",
+    "reasonPlaceholder": "e.g., Customer no longer needs the order, unreachable...",
+    "confirmButton": "Confirm Cancellation",
+    "cancelling": "Cancelling...",
+    "keepOrder": "Keep Order",
+    "reasonRequiredError": "A cancellation reason is required."
+  },
+  "toasts": {
+    "confirmed": "Order {{number}} confirmed.",
+    "cancelled": "Order {{number}} cancelled and stock restored.",
+    "logged": "Contact attempt recorded for {{number}}.",
+    "error": "Could not record contact attempt. Please try again."
+  },
+  "empty": "No pending COD orders match the current filter.",
+  "loading": "Loading confirmation queue...",
+  "pagination": {
+    "pageOf": "Page {{current}} of {{total}}",
+    "totalItems": "{{count}} orders",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "history": {
+    "title": "COD Contact History",
+    "subtitle": "Logged calls and WhatsApp follow-ups for this order",
+    "empty": "No contact attempts recorded for this order yet.",
+    "openQueue": "Open in Confirmation Queue",
+    "logAttempt": "Log Contact Attempt",
+    "callbackScheduled": "Callback: {{time}}"
+  }
+}

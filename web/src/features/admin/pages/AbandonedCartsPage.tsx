@@ -1,4 +1,12 @@
-// Placeholder: agent S1 replaces this file (see docs/agents/S1.md).
+import { Route, Routes } from 'react-router'
+import { AbandonedCartDetail } from '../sales/carts/AbandonedCartDetail'
+import { AbandonedCartsList } from '../sales/carts/AbandonedCartsList'
+
 export default function AbandonedCartsPage() {
-  return null
+  return (
+    <Routes>
+      <Route index element={<AbandonedCartsList />} />
+      <Route path=":id" element={<AbandonedCartDetail />} />
+    </Routes>
+  )
 }

@@ -1,0 +1,85 @@
+{
+  "title": "السلات المتروكة",
+  "subtitle": "متابعة العملاء الذين تركوا منتجات في سلة التسوق دون إتمام الطلب",
+  "searchPlaceholder": "ابحث باسم العميل أو البريد الإلكتروني أو الهاتف...",
+  "statusFilter": "حالة المتابعة",
+  "minValueLabel": "الحد الأدنى للقيمة (د.إ)",
+  "minValuePlaceholder": "الحد الأدنى (د.إ)",
+  "statuses": {
+    "all": "كل السلات",
+    "new": "جديدة (لم تُتابع)",
+    "followed_up": "تمت متابعتها"
+  },
+  "table": {
+    "customer": "العميل",
+    "items": "المنتجات",
+    "value": "القيمة",
+    "lastActivity": "آخر نشاط",
+    "followUps": "المتابعات",
+    "actions": "الإجراءات",
+    "guest": "زائر",
+    "noContact": "لا توجد بيانات تواصل",
+    "itemsCount": "{{count}} منتجات",
+    "itemsCountSingle": "منتج واحد",
+    "followUpCount": "{{count}} محاولة",
+    "followUpCountPlural": "{{count}} محاولات",
+    "neverFollowedUp": "جديدة"
+  },
+  "actions": {
+    "whatsapp": "واتساب",
+    "call": "اتصال",
+    "logFollowUp": "تسجيل متابعة",
+    "viewDetails": "التفاصيل",
+    "back": "العودة إلى السلات المتروكة",
+    "disabledGuestTooltip": "غير متاح لسلات الزوار بدون بيانات تواصل",
+    "disabledInvalidPhoneTooltip": "رقم هاتف العميل غير متوفر أو غير صالح"
+  },
+  "whatsapp": {
+    "message": "مرحباً، لاحظنا أنك تركت {{product}} في سلة التسوق لدى شغف هوم. يمكنك إكمال طلبك في أي وقت من هنا: {{storeUrl}}",
+    "fallbackProduct": "منتجات في سلتك"
+  },
+  "outcomes": {
+    "contacted": "تم التواصل",
+    "no_answer": "لا يوجد رد",
+    "not_interested": "غير مهتم",
+    "converted": "تم التحويل لطلب",
+    "invalid_number": "رقم غير صالح"
+  },
+  "dialog": {
+    "title": "تسجيل متابعة",
+    "subtitle": "تسجيل محاولة تواصل للسلة المتروكة رقم #{{id}}",
+    "outcomeLabel": "نتيجة المتابعة",
+    "noteLabel": "ملاحظة (اختياري)",
+    "notePlaceholder": "أضف تفاصيل حول المكالمة أو رسالة الواتساب...",
+    "submit": "حفظ المتابعة",
+    "submitting": "جاري الحفظ...",
+    "cancel": "إلغاء",
+    "successToast": "تم تسجيل المتابعة بنجاح.",
+    "errorGeneric": "حدث خطأ ما. يرجى المحاولة مرة أخرى."
+  },
+  "detail": {
+    "title": "السلة المتروكة #{{id}}",
+    "lastActivityLabel": "آخر نشاط {{time}}",
+    "itemsTitle": "منتجات السلة",
+    "productCol": "المنتج",
+    "unitPriceCol": "سعر الوحدة",
+    "quantityCol": "الكمية",
+    "lineTotalCol": "الإجمالي",
+    "cartTotal": "قيمة السلة",
+    "customerTitle": "بيانات العميل",
+    "guestNotice": "سلة زائر: لا تتوفر بيانات اتصال للعميل.",
+    "historyTitle": "سجل المتابعات",
+    "noHistory": "لم يتم تسجيل أي محاولات متابعة بعد.",
+    "staffLabel": "بواسطة {{name}}",
+    "unknownStaff": "موظف",
+    "notFound": "السلة المتروكة غير موجودة أو لم تعد متروكة."
+  },
+  "common": {
+    "loading": "جاري التحميل...",
+    "noResults": "لا توجد سلات متروكة مطابقة.",
+    "previous": "السابق",
+    "next": "التالي",
+    "pageOf": "صفحة {{current}} من {{total}}",
+    "totalItems": "{{count}} سلة"
+  }
+}

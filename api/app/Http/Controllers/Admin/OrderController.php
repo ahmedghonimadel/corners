@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Http\Controllers\Admin;
 
+use App\Actions\Orders\ChangeOrderStatus;
 use App\Enums\OrderStatus;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\Commerce\UpdateOrderStatusRequest;
@@ -12,21 +13,9 @@ use App\Models\Order;
 use Illuminate\Http\Request;
 use Illuminate\Http\Resources\Json\AnonymousResourceCollection;
 use Illuminate\Support\Facades\Gate;
-use Illuminate\Validation\ValidationException;
 
 class OrderController extends Controller
 {
-    /**
-     * @var array<string, list<string>>
-     */
-    private const ALLOWED_TRANSITIONS = [
-        OrderStatus::Pending->value => [OrderStatus::Confirmed->value, OrderStatus::Cancelled->value],
-        OrderStatus::Confirmed->value => [OrderStatus::Shipped->value, OrderStatus::Cancelled->value],
-        OrderStatus::Shipped->value => [OrderStatus::Delivered->value, OrderStatus::Cancelled->value],
-        OrderStatus::Delivered->value => [],
-        OrderStatus::Cancelled->value => [],
-    ];
-
     public function index(Request $request): AnonymousResourceCollection
     {
         Gate::authorize('viewAny', Order::class);
@@ -58,33 +47,21 @@ class OrderController extends Controller
     {
         Gate::authorize('view', $order);
 
-        $order->load(['items', 'user:id,name,email']);
+        $order->load(['items', 'user:id,name,email', 'contactAttempts.user:id,name']);
 
         return new AdminOrderResource($order);
     }
 
-    public function update(UpdateOrderStatusRequest $request, Order $order): AdminOrderResource
-    {
+    public function update(
+        UpdateOrderStatusRequest $request,
+        Order $order,
+        ChangeOrderStatus $changeOrderStatus,
+    ): AdminOrderResource {
         Gate::authorize('update', $order);
 
         $nextStatus = OrderStatus::from((string) $request->validated('status'));
-        $currentStatus = $order->status;
+        $updatedOrder = $changeOrderStatus->handle($order, $nextStatus);
 
-        if ($currentStatus !== $nextStatus) {
-            $allowed = self::ALLOWED_TRANSITIONS[$currentStatus->value] ?? [];
-            if (! in_array($nextStatus->value, $allowed, true)) {
-                throw ValidationException::withMessages([
-                    'status' => [sprintf(
-                        'Cannot transition order status from "%s" to "%s".',
-                        $currentStatus->value,
-                        $nextStatus->value,
-                    )],
-                ]);
-            }
-
-            $order->update(['status' => $nextStatus]);
-        }
-
-        return new AdminOrderResource($order->fresh(['items', 'user:id,name,email']));
+        return new AdminOrderResource($updatedOrder->fresh(['items', 'user:id,name,email']));
     }
 }

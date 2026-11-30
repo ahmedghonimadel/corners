@@ -1,0 +1,104 @@
+{
+  "title": "قائمة تأكيد طلبات الدفع عند الاستلام",
+  "subtitle": "التواصل مع العملاء عبر الهاتف أو واتساب لتأكيد الطلبات المعلقة قبل الشحن",
+  "searchPlaceholder": "ابحث برقم الطلب أو اسم العميل أو البريد أو الهاتف...",
+  "filters": {
+    "label": "تصفية القائمة",
+    "all": "جميع المعلقة",
+    "none": "لم يتم التواصل",
+    "noAnswer": "لا يوجد رد",
+    "callbacksDue": "مكالمات مستحقة"
+  },
+  "table": {
+    "order": "الطلب",
+    "customer": "العميل",
+    "emirate": "الإمارة / المدينة",
+    "total": "الإجمالي",
+    "age": "العمر",
+    "attempts": "المحاولات",
+    "latestOutcome": "آخر نتيجة",
+    "callback": "موعد المعاودة",
+    "actions": "الإجراءات"
+  },
+  "itemCount_one": "منتج واحد",
+  "itemCount_two": "منتجان",
+  "itemCount_few": "{{count}} منتجات",
+  "itemCount_many": "{{count}} منتجاً",
+  "itemCount_other": "{{count}} منتج",
+  "ageHours": "{{hours}} س",
+  "ageDaysHours": "{{days}} ي {{hours}} س",
+  "overdueAgeBadge": "+24 س",
+  "attemptsCount": "{{count}}",
+  "neverContacted": "لم يتم التواصل",
+  "callbackDueBadge": "مستحق الآن",
+  "byStaff": "بواسطة {{name}}",
+  "channels": {
+    "call": "مكالمة هاتفية",
+    "whatsapp": "واتساب"
+  },
+  "outcomes": {
+    "confirmed": "تم التأكيد",
+    "no_answer": "لا يوجد رد",
+    "callback_requested": "طلب معاودة الاتصال",
+    "wrong_number": "رقم خاطئ",
+    "cancelled": "ملغي"
+  },
+  "actions": {
+    "whatsapp": "واتساب",
+    "call": "اتصال",
+    "logResult": "تسجيل النتيجة",
+    "confirmOrder": "تم التأكيد",
+    "cancelOrder": "إلغاء الطلب",
+    "invalidPhone": "رقم غير صالح"
+  },
+  "whatsappMessage": "مرحباً! نتواصل معك من شغف هوم لتأكيد طلب الدفع عند الاستلام رقم {{number}} (عدد المنتجات: {{count}}، الإجمالي {{total}}). هل يمكنك تأكيد عنوان التوصيل وتوفر الاستلام؟",
+  "logDialog": {
+    "title": "تسجيل نتيجة التواصل — {{number}}",
+    "channelLabel": "وسيلة التواصل",
+    "outcomeLabel": "النتيجة",
+    "callbackAtLabel": "تاريخ ووقت معاودة الاتصال",
+    "callbackAtHint": "يجب أن يكون التاريخ والوقت في المستقبل.",
+    "noteLabel": "ملاحظة",
+    "notePlaceholder": "أضف تفاصيل المكالمة أو الرسالة...",
+    "noteRequiredPlaceholder": "سبب الإلغاء مطلوب...",
+    "submit": "حفظ النتيجة",
+    "submitting": "جاري الحفظ...",
+    "cancel": "إغلاق",
+    "callbackRequiredError": "يرجى تحديد تاريخ ووقت معاودة الاتصال.",
+    "callbackFutureError": "يجب أن يكون موعد معاودة الاتصال في المستقبل.",
+    "noteRequiredError": "يرجى كتابة ملاحظة توضح سبب إلغاء الطلب."
+  },
+  "cancelDialog": {
+    "title": "إلغاء الطلب {{number}}",
+    "description": "سيؤدي إلغاء هذا الطلب إلى تسجيل محاولة الإلغاء وتغيير حالة الطلب إلى ملغي وإرجاع الكميات إلى المخزون.",
+    "channelLabel": "وسيلة التواصل",
+    "reasonLabel": "سبب الإلغاء",
+    "reasonPlaceholder": "مثال: العميل لا يرغب بالطلب، تعذر الوصول...",
+    "confirmButton": "تأكيد الإلغاء",
+    "cancelling": "جاري الإلغاء...",
+    "keepOrder": "الإبقاء على الطلب",
+    "reasonRequiredError": "سبب الإلغاء مطلوب."
+  },
+  "toasts": {
+    "confirmed": "تم تأكيد الطلب {{number}}.",
+    "cancelled": "تم إلغاء الطلب {{number}} وإرجاع المخزون.",
+    "logged": "تم تسجيل محاولة التواصل للطلب {{number}}.",
+    "error": "تعذر تسجيل محاولة التواصل. يرجى المحاولة مرة أخرى."
+  },
+  "empty": "لا توجد طلبات دفع عند الاستلام معلقة تطابق التصفية الحالية.",
+  "loading": "جاري تحميل قائمة التأكيدات...",
+  "pagination": {
+    "pageOf": "صفحة {{current}} من {{total}}",
+    "totalItems": "{{count}} طلب",
+    "previous": "السابق",
+    "next": "التالي"
+  },
+  "history": {
+    "title": "سجل التواصل لتأكيد الدفع عند الاستلام",
+    "subtitle": "المكالمات ورسائل واتساب المسجلة لهذا الطلب",
+    "empty": "لم يتم تسجيل أي محاولات تواصل لهذا الطلب بعد.",
+    "openQueue": "فتح في قائمة التأكيدات",
+    "logAttempt": "تسجيل محاولة تواصل",
+    "callbackScheduled": "معاودة الاتصال: {{time}}"
+  }
+}

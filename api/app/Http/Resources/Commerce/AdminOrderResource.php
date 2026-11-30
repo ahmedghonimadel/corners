@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Http\Resources\Commerce;
 
+use App\Http\Resources\Admin\Sales\OrderContactAttemptResource;
 use App\Models\Order;
 use Illuminate\Http\Request;
 use Illuminate\Http\Resources\Json\JsonResource;
@@ -31,6 +32,8 @@ class AdminOrderResource extends JsonResource
             'shipping_address' => $this->shipping_address ?? [],
             'notes' => $this->notes,
             'items' => AdminOrderItemResource::collection($this->whenLoaded('items')),
+            // COD confirmation history, newest first (loaded on the order detail only).
+            'contact_attempts' => OrderContactAttemptResource::collection($this->whenLoaded('contactAttempts')),
             'user' => $this->whenLoaded('user', fn (): ?array => $this->user !== null ? [
                 'id' => $this->user->id,
                 'name' => $this->user->name,
