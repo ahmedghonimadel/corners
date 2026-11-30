@@ -21,7 +21,8 @@
     "openMenu": "Open navigation menu",
     "closeMenu": "Close navigation menu",
     "orderConfirmations": "COD Confirmations",
-    "abandonedCarts": "Abandoned Carts"
+    "abandonedCarts": "Abandoned Carts",
+    "leads": "Leads"
   },
   "userMenu": {
     "signedInAs": "Signed in as",

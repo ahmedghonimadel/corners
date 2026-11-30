@@ -21,7 +21,8 @@
     "openMenu": "فتح قائمة التنقل",
     "closeMenu": "إغلاق قائمة التنقل",
     "orderConfirmations": "تأكيد طلبات الكاش",
-    "abandonedCarts": "السلات المتروكة"
+    "abandonedCarts": "السلات المتروكة",
+    "leads": "العملاء المحتملون"
   },
   "userMenu": {
     "signedInAs": "مسجل الدخول باسم",

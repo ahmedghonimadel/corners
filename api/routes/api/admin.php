@@ -9,6 +9,11 @@ use App\Http\Controllers\Admin\CollectionController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\FormSubmissionController;
 use App\Http\Controllers\Admin\HomeSectionController;
+use App\Http\Controllers\Admin\LeadActivityController;
+use App\Http\Controllers\Admin\LeadAssigneeController;
+use App\Http\Controllers\Admin\LeadController;
+use App\Http\Controllers\Admin\LeadFromSubmissionController;
+use App\Http\Controllers\Admin\LeadSummaryController;
 use App\Http\Controllers\Admin\MenuController;
 use App\Http\Controllers\Admin\OrderConfirmationController;
 use App\Http\Controllers\Admin\OrderContactAttemptController;
@@ -176,4 +181,30 @@ Route::middleware('auth:sanctum')->prefix('admin')->as('admin.')->group(function
     Route::post('orders/{order}/contact-attempts', [OrderContactAttemptController::class, 'store'])
         ->middleware(['permission:orders.confirm', 'throttle:60,1'])
         ->name('orders.contact-attempts.store');
+
+    // Sales: leads pipeline (agents L1 API, L2 web)
+    Route::get('leads/summary', LeadSummaryController::class)
+        ->middleware('permission:leads.view')
+        ->name('leads.summary');
+    Route::get('lead-assignees', LeadAssigneeController::class)
+        ->middleware('permission:leads.assign')
+        ->name('lead-assignees.index');
+    Route::apiResource('leads', LeadController::class)
+        ->only(['index', 'show'])
+        ->middleware('permission:leads.view');
+    Route::apiResource('leads', LeadController::class)
+        ->only(['store'])
+        ->middleware('permission:leads.create');
+    Route::apiResource('leads', LeadController::class)
+        ->only(['update'])
+        ->middleware('permission:leads.update');
+    Route::apiResource('leads', LeadController::class)
+        ->only(['destroy'])
+        ->middleware('permission:leads.delete');
+    Route::post('leads/{lead}/activities', [LeadActivityController::class, 'store'])
+        ->middleware(['permission:leads.update', 'throttle:60,1'])
+        ->name('leads.activities.store');
+    Route::post('form-submissions/{formSubmission}/lead', LeadFromSubmissionController::class)
+        ->middleware(['permission:leads.create', 'throttle:60,1'])
+        ->name('form-submissions.lead.store');
 });

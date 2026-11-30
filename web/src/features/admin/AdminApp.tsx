@@ -29,6 +29,7 @@ const UsersPage = lazy(() => import('./pages/UsersPage'))
 const RolesPage = lazy(() => import('./pages/RolesPage'))
 const OrderConfirmationsPage = lazy(() => import('./pages/OrderConfirmationsPage'))
 const AbandonedCartsPage = lazy(() => import('./pages/AbandonedCartsPage'))
+const LeadsPage = lazy(() => import('./pages/LeadsPage'))
 
 function PermissionGate({
   permission,
@@ -259,6 +260,14 @@ export default function AdminApp() {
               element={
                 <PermissionGate permission="carts.view">
                   <AbandonedCartsPage />
+                </PermissionGate>
+              }
+            />
+            <Route
+              path="leads/*"
+              element={
+                <PermissionGate permission="leads.view">
+                  <LeadsPage />
                 </PermissionGate>
               }
             />

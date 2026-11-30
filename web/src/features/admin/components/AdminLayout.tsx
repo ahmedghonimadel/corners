@@ -18,6 +18,7 @@ const NAV_ITEMS: readonly NavItem[] = [
   { to: '/admin/orders', labelKey: 'nav.orders', permission: 'orders.view' },
   { to: '/admin/order-confirmations', labelKey: 'nav.orderConfirmations', permission: 'orders.confirm' },
   { to: '/admin/abandoned-carts', labelKey: 'nav.abandonedCarts', permission: 'carts.view' },
+  { to: '/admin/leads', labelKey: 'nav.leads', permission: 'leads.view' },
   { to: '/admin/products', labelKey: 'nav.products', permission: 'products.view' },
   { to: '/admin/collections', labelKey: 'nav.collections', permission: 'collections.view' },
   { to: '/admin/reviews', labelKey: 'nav.reviews', permission: 'reviews.moderate' },
