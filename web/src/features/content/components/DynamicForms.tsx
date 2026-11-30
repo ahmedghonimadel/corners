@@ -1,7 +1,8 @@
 import { useState, type FormEvent } from 'react'
 import { useTranslation } from 'react-i18next'
+import { Honeypot } from '@/components/ui/Honeypot'
 import { extractApiError, getFieldError, type FieldErrors } from '@/features/account/api-errors'
-import { FieldErrorText, HoneypotInput, StatusAlert } from '@/features/account/form-utils'
+import { FieldErrorText, StatusAlert } from '@/features/account/form-utils'
 import { useSubmitForm, type FormType } from '../hooks'
 
 type ExtraFieldConfig = {
@@ -79,7 +80,7 @@ function StructuredContentForm({
       {submitted ? <StatusAlert variant="success">{t(successKey)}</StatusAlert> : null}
 
       <form noValidate onSubmit={handleSubmit} className="relative mt-4 space-y-4">
-        <HoneypotInput value={website} onChange={setWebsite} />
+        <Honeypot value={website} onChange={setWebsite} />
 
         {formError ? <StatusAlert variant="error">{formError}</StatusAlert> : null}
 

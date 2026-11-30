@@ -5,6 +5,7 @@ import type { MenuItem } from '@/lib/api/types'
 import { cn } from '@/lib/cn'
 import { LocalizedLink, useLocale } from '@/lib/locale'
 import { useMenu, useNewsletterSubscribe, useSettings } from '@/lib/queries/storefront'
+import { Honeypot } from '@/components/ui/Honeypot'
 import { Icon } from '@/components/ui/Icon'
 import { PaymentIcons } from '@/components/ui/PaymentIcons'
 
@@ -126,17 +127,7 @@ export function Footer() {
                     </div>
                   </div>
 
-                  {/* Honeypot field */}
-                  <input
-                    type="text"
-                    name="website"
-                    value={website}
-                    onChange={(e) => setWebsite(e.target.value)}
-                    tabIndex={-1}
-                    autoComplete="off"
-                    aria-hidden="true"
-                    className="hidden"
-                  />
+                  <Honeypot value={website} onChange={setWebsite} />
 
                   {newsletterMutation.isSuccess ? (
                     <p

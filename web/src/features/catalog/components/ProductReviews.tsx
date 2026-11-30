@@ -4,6 +4,7 @@ import { z } from 'zod'
 import { cn } from '@/lib/cn'
 import { useLocale } from '@/lib/locale'
 import { Button } from '@/components/ui/Button'
+import { Honeypot } from '@/components/ui/Honeypot'
 import { Icon } from '@/components/ui/Icon'
 import { Input } from '@/components/ui/Input'
 import { Pagination } from '@/components/ui/Pagination'
@@ -193,19 +194,7 @@ export function ProductReviews({ handle, rating }: ProductReviewsProps) {
               noValidate
               className="flex flex-col gap-5 rounded-[var(--rounded-input)] border border-black/12 bg-black/[0.02] p-6"
             >
-              {/* Honeypot field */}
-              <div className="sr-only" aria-hidden="true">
-                <label htmlFor="review-website">Website</label>
-                <input
-                  id="review-website"
-                  name="website"
-                  type="text"
-                  tabIndex={-1}
-                  autoComplete="off"
-                  value={website}
-                  onChange={(e) => setWebsite(e.target.value)}
-                />
-              </div>
+              <Honeypot value={website} onChange={setWebsite} />
 
               <div className="flex flex-col gap-2">
                 <span className="text-sm font-semibold text-black">

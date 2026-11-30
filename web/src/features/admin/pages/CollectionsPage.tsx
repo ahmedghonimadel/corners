@@ -4,6 +4,7 @@ import { Link } from 'react-router'
 import { useMe } from '@/features/account/hooks'
 import { useLocale } from '@/lib/locale'
 import { useCollectionsQuery, useDeleteCollection } from '../api/useAdminQueries'
+import { useUrlListState } from '../hooks/useUrlListState'
 import {
   AdminButton,
   AdminCard,
@@ -27,8 +28,7 @@ export default function CollectionsPage() {
   const { data: user } = useMe()
   const { showToast } = useToast()
 
-  const [search, setSearch] = useState('')
-  const [page, setPage] = useState(1)
+  const { search, searchInput, setSearchInput, page, setPage } = useUrlListState()
   const [deleteTarget, setDeleteTarget] = useState<AdminCollection | null>(null)
 
   const { data, isLoading } = useCollectionsQuery({ q: search.trim(), page, per_page: 20 })
@@ -75,10 +75,9 @@ export default function CollectionsPage() {
           <AdminInput
             id="collection-search"
             type="search"
-            value={search}
+            value={searchInput}
             onChange={(e) => {
-              setSearch(e.target.value)
-              setPage(1)
+              setSearchInput(e.target.value)
             }}
             placeholder={t('common.search')}
             className="max-w-sm"

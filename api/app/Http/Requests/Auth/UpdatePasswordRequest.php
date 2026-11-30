@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Http\Requests\Auth;
 
+use App\Rules\Honeypot;
 use Illuminate\Foundation\Http\FormRequest;
 use Illuminate\Validation\Rules\Password;
 
@@ -22,6 +23,7 @@ class UpdatePasswordRequest extends FormRequest
         return [
             'current_password' => ['required', 'string', 'current_password:web'],
             'password' => ['required', 'confirmed', Password::defaults()],
+            'website' => ['nullable', new Honeypot],
         ];
     }
 }

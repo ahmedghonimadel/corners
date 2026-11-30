@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Http\Requests\Commerce;
 
 use App\Enums\PaymentMethod;
+use App\Rules\Honeypot;
 use Illuminate\Foundation\Http\FormRequest;
 use Illuminate\Validation\Rule;
 
@@ -35,7 +36,7 @@ class CheckoutRequest extends FormRequest
             'shipping_address.area' => ['nullable', 'string', 'max:120'],
             'shipping_address.country' => ['nullable', 'string', 'max:120'],
             'notes' => ['nullable', 'string', 'max:2000'],
-            'website' => ['nullable', 'string', 'max:0'],
+            'website' => ['nullable', new Honeypot],
         ];
     }
 }

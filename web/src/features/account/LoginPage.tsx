@@ -1,9 +1,10 @@
 import { useState, type FormEvent } from 'react'
 import { Navigate, useLocation, useNavigate } from 'react-router'
 import { useTranslation } from 'react-i18next'
+import { Honeypot } from '@/components/ui/Honeypot'
 import { LocalizedLink, useLocale } from '@/lib/locale'
 import { extractApiError, getFieldError, type FieldErrors } from './api-errors'
-import { FieldErrorText, HoneypotInput, StatusAlert } from './form-utils'
+import { FieldErrorText, safeRedirectPath, StatusAlert } from './form-utils'
 import { useLogin, useMe } from './hooks'
 import { AuthCardLayout } from './components/AuthLayout'
 
@@ -23,8 +24,11 @@ export default function LoginPage() {
   const [formError, setFormError] = useState<string | null>(null)
   const [fieldErrors, setFieldErrors] = useState<FieldErrors>({})
 
-  const redirectTo =
-    (location.state as { from?: string } | null)?.from || localizePath('/account')
+  const redirectParam = new URLSearchParams(location.search).get('redirect')
+  const stateFrom = (location.state as { from?: string } | null)?.from
+  const redirectTo = localizePath(
+    safeRedirectPath(redirectParam) ?? safeRedirectPath(stateFrom) ?? '/account',
+  )
 
   if (!meLoading && me) {
     return <Navigate to={redirectTo} replace />
@@ -60,7 +64,7 @@ export default function LoginPage() {
   return (
     <AuthCardLayout title={t('login.title')} subtitle={t('login.subtitle')}>
       <form noValidate onSubmit={handleSubmit} className="relative space-y-4">
-        <HoneypotInput value={website} onChange={setWebsite} />
+        <Honeypot value={website} onChange={setWebsite} />
 
         {formError ? <StatusAlert variant="error">{formError}</StatusAlert> : null}
 

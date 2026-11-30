@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Http\Requests\Commerce;
 
 use App\Enums\FormType;
+use App\Rules\Honeypot;
 use Illuminate\Foundation\Http\FormRequest;
 
 class SubmitFormRequest extends FormRequest
@@ -23,7 +24,7 @@ class SubmitFormRequest extends FormRequest
         abort_if($type === null, 404);
 
         $common = [
-            'website' => ['nullable', 'string', 'max:0'],
+            'website' => ['nullable', new Honeypot],
             'payload' => ['nullable', 'array'],
         ];
 

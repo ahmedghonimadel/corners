@@ -5,6 +5,7 @@ import {
   useFormSubmissionsQuery,
   useUpdateFormSubmission,
 } from '../api/useAdminQueries'
+import { useUrlListState } from '../hooks/useUrlListState'
 import {
   AdminButton,
   AdminCard,
@@ -33,9 +34,11 @@ export default function FormSubmissionsPage() {
   const { data: user } = useMe()
   const { showToast } = useToast()
 
-  const [typeFilter, setTypeFilter] = useState('')
-  const [handledFilter, setHandledFilter] = useState('')
-  const [page, setPage] = useState(1)
+  const { filters, setFilter, page, setPage } = useUrlListState({
+    filterKeys: ['type', 'handled'],
+  })
+  const typeFilter = filters.type
+  const handledFilter = filters.handled
   const [selected, setSelected] = useState<AdminFormSubmission | null>(null)
 
   const { data, isLoading } = useFormSubmissionsQuery({
@@ -77,8 +80,7 @@ export default function FormSubmissionsPage() {
               id="forms-type-filter"
               value={typeFilter}
               onChange={(e) => {
-                setTypeFilter(e.target.value)
-                setPage(1)
+                setFilter('type', e.target.value)
               }}
             >
               <option value="">{t('common.all')}</option>
@@ -98,8 +100,7 @@ export default function FormSubmissionsPage() {
               id="forms-handled-filter"
               value={handledFilter}
               onChange={(e) => {
-                setHandledFilter(e.target.value)
-                setPage(1)
+                setFilter('handled', e.target.value)
               }}
             >
               <option value="">{t('common.all')}</option>

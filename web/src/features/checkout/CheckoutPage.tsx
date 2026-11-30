@@ -2,17 +2,14 @@ import { useState, type FormEvent } from 'react'
 import { useNavigate } from 'react-router'
 import { useTranslation } from 'react-i18next'
 import { Seo } from '@/components/layout/Seo'
+import { Honeypot } from '@/components/ui/Honeypot'
 import { LocalizedLink, useLocale } from '@/lib/locale'
 import { formatMoney } from '@/lib/money'
 import { useCart } from '@/features/cart/hooks'
 import { calculateShippingAmount, ORDER_NOTE_STORAGE_KEY } from '@/features/cart/constants'
 import { useMe } from '@/features/account/hooks'
 import { extractApiError, getFieldError, type FieldErrors } from '@/features/account/api-errors'
-import {
-  FieldErrorText,
-  HoneypotInput,
-  StatusAlert,
-} from '@/features/account/form-utils'
+import { FieldErrorText, StatusAlert } from '@/features/account/form-utils'
 import { UAE_EMIRATES, useCheckout } from './hooks'
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
@@ -175,7 +172,7 @@ export default function CheckoutPage() {
               onSubmit={handleSubmit}
               className="relative grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start"
             >
-              <HoneypotInput value={website} onChange={setWebsite} />
+              <Honeypot value={website} onChange={setWebsite} />
 
               {/* Checkout Form Fields */}
               <div className="space-y-8 lg:col-span-7">

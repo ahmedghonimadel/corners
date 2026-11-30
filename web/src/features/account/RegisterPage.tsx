@@ -1,9 +1,10 @@
 import { useState, type FormEvent } from 'react'
-import { Navigate, useNavigate } from 'react-router'
+import { Navigate, useLocation, useNavigate } from 'react-router'
 import { useTranslation } from 'react-i18next'
+import { Honeypot } from '@/components/ui/Honeypot'
 import { LocalizedLink, useLocale } from '@/lib/locale'
 import { extractApiError, getFieldError, type FieldErrors } from './api-errors'
-import { FieldErrorText, HoneypotInput, StatusAlert } from './form-utils'
+import { FieldErrorText, safeRedirectPath, StatusAlert } from './form-utils'
 import { useMe, useRegister } from './hooks'
 import { AuthCardLayout } from './components/AuthLayout'
 
@@ -11,6 +12,7 @@ export default function RegisterPage() {
   const { t } = useTranslation('account')
   const { localizePath } = useLocale()
   const navigate = useNavigate()
+  const location = useLocation()
 
   const { data: me, isLoading: meLoading } = useMe()
   const register = useRegister()
@@ -24,8 +26,14 @@ export default function RegisterPage() {
   const [formError, setFormError] = useState<string | null>(null)
   const [fieldErrors, setFieldErrors] = useState<FieldErrors>({})
 
+  const redirectParam = new URLSearchParams(location.search).get('redirect')
+  const stateFrom = (location.state as { from?: string } | null)?.from
+  const redirectTo = localizePath(
+    safeRedirectPath(redirectParam) ?? safeRedirectPath(stateFrom) ?? '/account',
+  )
+
   if (!meLoading && me) {
-    return <Navigate to={localizePath('/account')} replace />
+    return <Navigate to={redirectTo} replace />
   }
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
@@ -42,7 +50,7 @@ export default function RegisterPage() {
         password_confirmation: passwordConfirmation,
         website,
       })
-      navigate(localizePath('/account'), { replace: true })
+      navigate(redirectTo, { replace: true })
     } catch (error) {
       const parsed = extractApiError(error, t('register.genericError'))
       setFieldErrors(parsed.fieldErrors)
@@ -59,7 +67,7 @@ export default function RegisterPage() {
   return (
     <AuthCardLayout title={t('register.title')} subtitle={t('register.subtitle')}>
       <form noValidate onSubmit={handleSubmit} className="relative space-y-4">
-        <HoneypotInput value={website} onChange={setWebsite} />
+        <Honeypot value={website} onChange={setWebsite} />
 
         {formError ? <StatusAlert variant="error">{formError}</StatusAlert> : null}
 

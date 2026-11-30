@@ -343,6 +343,11 @@ describe('Catalog feature', () => {
     // Open review form
     fireEvent.click(screen.getByRole('button', { name: 'Write a review' }))
 
+    // Honeypot field is not exposed to the accessibility tree
+    expect(
+      screen.queryByRole('textbox', { name: /website|leave this field/i }),
+    ).toBeNull()
+
     // Submit empty form -> shows required validation errors
     fireEvent.click(screen.getByRole('button', { name: 'Submit Review' }))
 

@@ -6,6 +6,7 @@ import { I18nextProvider } from 'react-i18next'
 import i18n from '@/i18n'
 import { api, ensureCsrf } from '@/lib/api/client'
 import { useMe, useRegister } from './hooks'
+import { safeRedirectPath } from './form-utils'
 import LoginPage from './LoginPage'
 import AccountPage from './AccountPage'
 
@@ -129,5 +130,55 @@ describe('account hooks and pages', () => {
     expect(ensureCsrf).toHaveBeenCalledTimes(1)
     expect(invalidateSpy).toHaveBeenCalledWith({ queryKey: ['me'] })
     expect(invalidateSpy).toHaveBeenCalledWith({ queryKey: ['cart'] })
+  })
+
+  it('navigates to the redirect query param after a successful login', async () => {
+    vi.mocked(api.post).mockResolvedValueOnce({
+      data: {
+        data: {
+          id: 1,
+          name: 'Admin',
+          email: 'admin@example.com',
+          phone: null,
+          roles: ['admin'],
+          permissions: [],
+        },
+      },
+    })
+
+    const { Wrapper } = createTestSetup(['/account/login?redirect=%2Fadmin'])
+    render(
+      <Wrapper>
+        <Routes>
+          <Route path="/account/login" element={<LoginPage />} />
+          <Route path="/admin" element={<div>Admin Dashboard</div>} />
+        </Routes>
+      </Wrapper>,
+    )
+
+    fireEvent.change(screen.getByLabelText(/Email/i), {
+      target: { value: 'admin@example.com' },
+    })
+    fireEvent.change(screen.getByLabelText(/Password/i), {
+      target: { value: 'Password123!' },
+    })
+    fireEvent.click(screen.getByRole('button', { name: /Sign in/i }))
+
+    expect(await screen.findByText('Admin Dashboard')).toBeInTheDocument()
+  })
+})
+
+describe('safeRedirectPath', () => {
+  it('accepts same-site relative paths', () => {
+    expect(safeRedirectPath('/admin')).toBe('/admin')
+    expect(safeRedirectPath('/ar/admin/products?x=1')).toBe('/ar/admin/products?x=1')
+  })
+
+  it('rejects unsafe or cross-origin values', () => {
+    expect(safeRedirectPath('//evil.com')).toBeNull()
+    expect(safeRedirectPath('https://evil.com')).toBeNull()
+    expect(safeRedirectPath('/\\evil.com')).toBeNull()
+    expect(safeRedirectPath('javascript:alert(1)')).toBeNull()
+    expect(safeRedirectPath('')).toBeNull()
   })
 })

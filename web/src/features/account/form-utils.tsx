@@ -1,33 +1,24 @@
-import { useId, type ReactNode } from 'react'
-
-type HoneypotInputProps = {
-  value: string
-  onChange: (value: string) => void
-}
+import type { ReactNode } from 'react'
 
 /**
- * Hidden honeypot field ("website") to catch automated form spam without affecting users or screen readers.
+ * Validates that `value` is a safe same-site relative path suitable for a post-login
+ * redirect (e.g. the `redirect` search param or `location.state.from`). Only a single
+ * leading "/" is accepted — protocol-relative ("//evil.com"), backslash-based
+ * ("/\\evil.com"), and absolute URLs ("https://evil.com", "javascript:...") are rejected.
  */
-export function HoneypotInput({ value, onChange }: HoneypotInputProps) {
-  const inputId = useId()
+export function safeRedirectPath(value: unknown): string | null {
+  if (typeof value !== 'string' || value.length === 0) return null
+  if (value.includes('\\')) return null
+  if (!value.startsWith('/') || value.startsWith('//')) return null
 
-  return (
-    <div
-      aria-hidden="true"
-      className="pointer-events-none absolute -z-10 h-0 w-0 overflow-hidden opacity-0"
-    >
-      <label htmlFor={inputId}>Website</label>
-      <input
-        id={inputId}
-        type="text"
-        name="website"
-        tabIndex={-1}
-        autoComplete="off"
-        value={value}
-        onChange={(e) => onChange(e.target.value)}
-      />
-    </div>
-  )
+  try {
+    const resolved = new URL(value, window.location.origin)
+    if (resolved.origin !== window.location.origin) return null
+  } catch {
+    return null
+  }
+
+  return value
 }
 
 type StatusAlertProps = {

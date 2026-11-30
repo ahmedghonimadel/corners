@@ -70,6 +70,9 @@ describe('content pages and forms', () => {
     expect(container.querySelector('script')).toBeNull()
     expect(screen.getByText('Submit a complaint')).toBeInTheDocument()
     expect(container.querySelector('input[name="website"]')).toBeInTheDocument()
+    expect(
+      screen.queryByRole('textbox', { name: /website|leave this field/i }),
+    ).not.toBeInTheDocument()
   })
 
   it('submits ContactPage form to /forms/contact with honeypot field', async () => {
@@ -96,6 +99,9 @@ describe('content pages and forms', () => {
 
     expect(await screen.findByText('sales@shaghafhome.com')).toBeInTheDocument()
     expect(container.querySelector('input[name="website"]')).toBeInTheDocument()
+    expect(
+      screen.queryByRole('textbox', { name: /website|leave this field/i }),
+    ).not.toBeInTheDocument()
 
     fireEvent.change(screen.getByLabelText(/Name/i), { target: { value: 'Omar' } })
     fireEvent.change(screen.getByLabelText(/E-mail/i), { target: { value: 'omar@example.com' } })
@@ -151,10 +157,16 @@ describe('content pages and forms', () => {
     const { unmount } = renderWithRouter('/pages/careers', <StaticPage />, '/pages/:handle')
     expect(await screen.findByText('Apply for a role')).toBeInTheDocument()
     expect(document.querySelector('input[name="website"]')).toBeInTheDocument()
+    expect(
+      screen.queryByRole('textbox', { name: /website|leave this field/i }),
+    ).not.toBeInTheDocument()
     unmount()
 
     renderWithRouter('/pages/influencers-collaborations', <StaticPage />, '/pages/:handle')
     expect(await screen.findByText('Collaboration inquiry')).toBeInTheDocument()
     expect(document.querySelector('input[name="website"]')).toBeInTheDocument()
+    expect(
+      screen.queryByRole('textbox', { name: /website|leave this field/i }),
+    ).not.toBeInTheDocument()
   })
 })

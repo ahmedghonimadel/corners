@@ -114,6 +114,9 @@ describe('CheckoutPage', () => {
 
     const honeypot = document.querySelector('input[name="website"]')
     expect(honeypot).toBeInTheDocument()
+    expect(
+      screen.queryByRole('textbox', { name: /website|leave this field/i }),
+    ).toBeNull()
 
     fireEvent.change(screen.getByLabelText(/Email address/i), {
       target: { value: 'sara@example.com' },

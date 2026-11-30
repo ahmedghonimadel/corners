@@ -2,8 +2,9 @@ import { useState, type FormEvent } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useSettings } from '@/lib/queries/storefront'
 import { Seo } from '@/components/layout/Seo'
+import { Honeypot } from '@/components/ui/Honeypot'
 import { extractApiError, getFieldError, type FieldErrors } from '@/features/account/api-errors'
-import { FieldErrorText, HoneypotInput, StatusAlert } from '@/features/account/form-utils'
+import { FieldErrorText, StatusAlert } from '@/features/account/form-utils'
 import { useSubmitForm } from './hooks'
 
 export default function ContactPage() {
@@ -122,7 +123,7 @@ export default function ContactPage() {
                 ) : null}
 
                 <form noValidate onSubmit={handleSubmit} className="relative space-y-5">
-                  <HoneypotInput value={website} onChange={setWebsite} />
+                  <Honeypot value={website} onChange={setWebsite} />
 
                   {formError ? <StatusAlert variant="error">{formError}</StatusAlert> : null}
 

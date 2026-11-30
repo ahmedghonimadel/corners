@@ -1,9 +1,10 @@
 import { useState, type FormEvent } from 'react'
 import { useSearchParams } from 'react-router'
 import { useTranslation } from 'react-i18next'
+import { Honeypot } from '@/components/ui/Honeypot'
 import { LocalizedLink } from '@/lib/locale'
 import { extractApiError, getFieldError, type FieldErrors } from './api-errors'
-import { FieldErrorText, HoneypotInput, StatusAlert } from './form-utils'
+import { FieldErrorText, StatusAlert } from './form-utils'
 import { useResetPassword } from './hooks'
 import { AuthCardLayout } from './components/AuthLayout'
 
@@ -64,7 +65,7 @@ export default function ResetPasswordPage() {
         </div>
       ) : (
         <form noValidate onSubmit={handleSubmit} className="relative space-y-4">
-          <HoneypotInput value={website} onChange={setWebsite} />
+          <Honeypot value={website} onChange={setWebsite} />
 
           {formError ? <StatusAlert variant="error">{formError}</StatusAlert> : null}
 

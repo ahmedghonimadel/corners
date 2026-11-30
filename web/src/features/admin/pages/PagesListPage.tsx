@@ -4,6 +4,7 @@ import { Link } from 'react-router'
 import { useMe } from '@/features/account/hooks'
 import { useLocale } from '@/lib/locale'
 import { useDeletePage, usePagesQuery } from '../api/useAdminQueries'
+import { useUrlListState } from '../hooks/useUrlListState'
 import {
   AdminButton,
   AdminCard,
@@ -28,9 +29,9 @@ export default function PagesListPage() {
   const { data: user } = useMe()
   const { showToast } = useToast()
 
-  const [search, setSearch] = useState('')
-  const [typeFilter, setTypeFilter] = useState('')
-  const [page, setPage] = useState(1)
+  const { search, searchInput, setSearchInput, filters, setFilter, page, setPage } =
+    useUrlListState({ filterKeys: ['type'] })
+  const typeFilter = filters.type
   const [deleteTarget, setDeleteTarget] = useState<AdminPage | null>(null)
 
   const { data, isLoading } = usePagesQuery({
@@ -83,10 +84,9 @@ export default function PagesListPage() {
             <AdminInput
               id="pages-search"
               type="search"
-              value={search}
+              value={searchInput}
               onChange={(e) => {
-                setSearch(e.target.value)
-                setPage(1)
+                setSearchInput(e.target.value)
               }}
               placeholder={t('common.search')}
             />
@@ -99,8 +99,7 @@ export default function PagesListPage() {
               id="pages-type-filter"
               value={typeFilter}
               onChange={(e) => {
-                setTypeFilter(e.target.value)
-                setPage(1)
+                setFilter('type', e.target.value)
               }}
             >
               <option value="">{t('pages.allTypes')}</option>

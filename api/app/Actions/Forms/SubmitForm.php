@@ -8,22 +8,17 @@ use App\Enums\FormType;
 use App\Models\FormSubmission;
 use Illuminate\Http\Request;
 use Illuminate\Support\Arr;
-use Illuminate\Validation\ValidationException;
 
 final class SubmitForm
 {
     /**
+     * The `website` honeypot is already rejected by SubmitFormRequest's
+     * validation rules before this action runs.
+     *
      * @param  array<string, mixed>  $validated
      */
     public function handle(FormType $type, array $validated, Request $request): FormSubmission
     {
-        $honeypot = $validated['website'] ?? null;
-        if (is_string($honeypot) && trim($honeypot) !== '') {
-            throw ValidationException::withMessages([
-                'website' => ['Invalid form submission.'],
-            ]);
-        }
-
         $payload = is_array($validated['payload'] ?? null) ? $validated['payload'] : [];
         $extraFields = Arr::except($validated, ['name', 'email', 'phone', 'payload', 'website']);
 

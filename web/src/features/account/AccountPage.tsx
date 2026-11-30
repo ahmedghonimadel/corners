@@ -5,9 +5,10 @@ import type { User } from '@/lib/api/types'
 import { LocalizedLink, useLocale } from '@/lib/locale'
 import { formatMoney } from '@/lib/money'
 import { Seo } from '@/components/layout/Seo'
+import { Honeypot } from '@/components/ui/Honeypot'
 import { Pagination } from '@/components/ui/Pagination'
 import { extractApiError, getFieldError, type FieldErrors } from './api-errors'
-import { FieldErrorText, HoneypotInput, StatusAlert } from './form-utils'
+import { FieldErrorText, StatusAlert } from './form-utils'
 import {
   useAccountOrders,
   useLogout,
@@ -150,7 +151,7 @@ function ProfilePanel({ user }: { user: User }) {
       onSubmit={handleSubmit}
       className="relative max-w-lg space-y-4 rounded border border-black/10 p-6"
     >
-      <HoneypotInput value={website} onChange={setWebsite} />
+      <Honeypot value={website} onChange={setWebsite} />
       <h2 className="h4">{t('account.profile.title')}</h2>
 
       {saved ? <StatusAlert variant="success">{t('account.profile.saved')}</StatusAlert> : null}
@@ -251,7 +252,7 @@ function PasswordPanel() {
       onSubmit={handleSubmit}
       className="relative max-w-lg space-y-4 rounded border border-black/10 p-6"
     >
-      <HoneypotInput value={website} onChange={setWebsite} />
+      <Honeypot value={website} onChange={setWebsite} />
       <h2 className="h4">{t('account.password.title')}</h2>
 
       {saved ? <StatusAlert variant="success">{t('account.password.saved')}</StatusAlert> : null}

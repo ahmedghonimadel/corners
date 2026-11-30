@@ -4,6 +4,7 @@ import { Link } from 'react-router'
 import { useMe } from '@/features/account/hooks'
 import { useLocale } from '@/lib/locale'
 import { useDeleteProduct, useProductsQuery } from '../api/useAdminQueries'
+import { useUrlListState } from '../hooks/useUrlListState'
 import {
   AdminButton,
   AdminCard,
@@ -40,9 +41,9 @@ export default function ProductsPage() {
   const { data: user } = useMe()
   const { showToast } = useToast()
 
-  const [search, setSearch] = useState('')
-  const [status, setStatus] = useState('')
-  const [page, setPage] = useState(1)
+  const { search, searchInput, setSearchInput, filters, setFilter, page, setPage } =
+    useUrlListState({ filterKeys: ['status'] })
+  const status = filters.status
   const [deleteTarget, setDeleteTarget] = useState<AdminProduct | null>(null)
 
   const { data, isLoading } = useProductsQuery({ q: search.trim(), status, page, per_page: 15 })
@@ -90,10 +91,9 @@ export default function ProductsPage() {
             <AdminInput
               id="product-search"
               type="search"
-              value={search}
+              value={searchInput}
               onChange={(e) => {
-                setSearch(e.target.value)
-                setPage(1)
+                setSearchInput(e.target.value)
               }}
               placeholder={t('products.searchPlaceholder')}
             />
@@ -106,8 +106,7 @@ export default function ProductsPage() {
               id="product-status-filter"
               value={status}
               onChange={(e) => {
-                setStatus(e.target.value)
-                setPage(1)
+                setFilter('status', e.target.value)
               }}
             >
               <option value="">{t('common.all')}</option>

@@ -7,6 +7,7 @@ import {
   useReviewsQuery,
   useUpdateReview,
 } from '../api/useAdminQueries'
+import { useUrlListState } from '../hooks/useUrlListState'
 import {
   AdminButton,
   AdminCard,
@@ -31,9 +32,9 @@ export default function ReviewsPage() {
   const { data: user } = useMe()
   const { showToast } = useToast()
 
-  const [search, setSearch] = useState('')
-  const [publishedFilter, setPublishedFilter] = useState('')
-  const [page, setPage] = useState(1)
+  const { search, searchInput, setSearchInput, filters, setFilter, page, setPage } =
+    useUrlListState({ filterKeys: ['is_published'] })
+  const publishedFilter = filters.is_published
   const [deleteTarget, setDeleteTarget] = useState<AdminReview | null>(null)
 
   const { data, isLoading } = useReviewsQuery({
@@ -85,10 +86,9 @@ export default function ReviewsPage() {
             <AdminInput
               id="reviews-search"
               type="search"
-              value={search}
+              value={searchInput}
               onChange={(e) => {
-                setSearch(e.target.value)
-                setPage(1)
+                setSearchInput(e.target.value)
               }}
               placeholder={t('common.search')}
             />
@@ -101,8 +101,7 @@ export default function ReviewsPage() {
               id="reviews-visibility"
               value={publishedFilter}
               onChange={(e) => {
-                setPublishedFilter(e.target.value)
-                setPage(1)
+                setFilter('is_published', e.target.value)
               }}
             >
               <option value="">{t('common.all')}</option>

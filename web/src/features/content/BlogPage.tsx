@@ -4,8 +4,9 @@ import { useTranslation } from 'react-i18next'
 import { LocalizedLink, useLocale } from '@/lib/locale'
 import { Seo } from '@/components/layout/Seo'
 import { Pagination } from '@/components/ui/Pagination'
+import { Honeypot } from '@/components/ui/Honeypot'
 import { extractApiError, getFieldError, type FieldErrors } from '@/features/account/api-errors'
-import { FieldErrorText, HoneypotInput, StatusAlert } from '@/features/account/form-utils'
+import { FieldErrorText, StatusAlert } from '@/features/account/form-utils'
 import { useBlogPosts, useSubmitForm } from './hooks'
 
 export default function BlogPage() {
@@ -61,7 +62,7 @@ export default function BlogPage() {
               <p className="text-base text-black/75">{t('blog.subtitle')}</p>
 
               <form noValidate onSubmit={handleSubscribe} className="relative space-y-3">
-                <HoneypotInput value={website} onChange={setWebsite} />
+                <Honeypot value={website} onChange={setWebsite} />
 
                 <div className="flex flex-col gap-3 sm:flex-row">
                   <div className="flex-1 text-start">

@@ -20,7 +20,6 @@ use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\Request;
 use Illuminate\Support\Str;
-use Illuminate\Validation\ValidationException;
 use Tests\TestCase;
 
 class CommerceActionsTest extends TestCase
@@ -102,8 +101,11 @@ class CommerceActionsTest extends TestCase
         $this->assertDatabaseCount('cart_items', 0);
     }
 
-    public function test_submit_form_action_enforces_honeypot_and_records_metadata(): void
+    public function test_submit_form_action_records_metadata(): void
     {
+        // The `website` honeypot is rejected by SubmitFormRequest's validation
+        // rules (see App\Rules\Honeypot) before this action ever runs; that
+        // behavior is covered end-to-end in Tests\Feature\Security\HoneypotTest.
         $submitForm = app(SubmitForm::class);
         $request = Request::create('/api/v1/forms/contact', 'POST', [], [], [], [
             'REMOTE_ADDR' => '192.0.2.10',
@@ -119,13 +121,5 @@ class CommerceActionsTest extends TestCase
 
         $this->assertSame('192.0.2.10', $submission->ip);
         $this->assertSame('ShaghafAgent/1.0', $submission->user_agent);
-
-        $this->expectException(ValidationException::class);
-        $submitForm->handle(FormType::Contact, [
-            'name' => 'Bot',
-            'email' => 'bot@example.com',
-            'message' => 'Spam',
-            'website' => 'https://spam.test',
-        ], $request);
     }
 }

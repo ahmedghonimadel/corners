@@ -1,8 +1,8 @@
-import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router'
 import { useLocale } from '@/lib/locale'
 import { useOrdersQuery } from '../api/useAdminQueries'
+import { useUrlListState } from '../hooks/useUrlListState'
 import {
   AdminCard,
   AdminEmptyState,
@@ -42,9 +42,9 @@ export default function OrdersPage() {
   const { t } = useTranslation('admin')
   const { locale, localizePath } = useLocale()
 
-  const [search, setSearch] = useState('')
-  const [status, setStatus] = useState('')
-  const [page, setPage] = useState(1)
+  const { search, searchInput, setSearchInput, filters, setFilter, page, setPage } =
+    useUrlListState({ filterKeys: ['status'] })
+  const status = filters.status
 
   const { data, isLoading } = useOrdersQuery({
     q: search.trim(),
@@ -66,10 +66,9 @@ export default function OrdersPage() {
             <AdminInput
               id="orders-search"
               type="search"
-              value={search}
+              value={searchInput}
               onChange={(e) => {
-                setSearch(e.target.value)
-                setPage(1)
+                setSearchInput(e.target.value)
               }}
               placeholder={t('orders.searchPlaceholder')}
             />
@@ -82,8 +81,7 @@ export default function OrdersPage() {
               id="orders-status-filter"
               value={status}
               onChange={(e) => {
-                setStatus(e.target.value)
-                setPage(1)
+                setFilter('status', e.target.value)
               }}
             >
               <option value="">{t('common.all')}</option>

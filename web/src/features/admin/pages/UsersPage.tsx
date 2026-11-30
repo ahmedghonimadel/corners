@@ -6,6 +6,7 @@ import {
   useUpdateUserRoles,
   useUsersQuery,
 } from '../api/useAdminQueries'
+import { useUrlListState } from '../hooks/useUrlListState'
 import {
   AdminButton,
   AdminCard,
@@ -37,9 +38,9 @@ export default function UsersPage() {
   const { data: currentUser } = useMe()
   const { showToast } = useToast()
 
-  const [search, setSearch] = useState('')
-  const [roleFilter, setRoleFilter] = useState('')
-  const [page, setPage] = useState(1)
+  const { search, searchInput, setSearchInput, filters, setFilter, page, setPage } =
+    useUrlListState({ filterKeys: ['role'] })
+  const roleFilter = filters.role
   const [editingUser, setEditingUser] = useState<AdminUser | null>(null)
   const [draftRoles, setDraftRoles] = useState<string[]>([])
   const [fieldErrors, setFieldErrors] = useState<ValidationErrors>({})
@@ -108,10 +109,9 @@ export default function UsersPage() {
             <AdminInput
               id="users-search"
               type="search"
-              value={search}
+              value={searchInput}
               onChange={(e) => {
-                setSearch(e.target.value)
-                setPage(1)
+                setSearchInput(e.target.value)
               }}
               placeholder={t('users.searchPlaceholder')}
             />
@@ -124,8 +124,7 @@ export default function UsersPage() {
               id="users-role-filter"
               value={roleFilter}
               onChange={(e) => {
-                setRoleFilter(e.target.value)
-                setPage(1)
+                setFilter('role', e.target.value)
               }}
             >
               <option value="">{t('common.all')}</option>
