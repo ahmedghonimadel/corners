@@ -1,0 +1,101 @@
+{
+  "version": 2,
+  "skills": {
+    "laravel-best-practices": {
+      "source": "laravel/boost",
+      "commit": "eb50ead145bb1c7055d2c8d5e31e8538808c0cec",
+      "sourceType": "github",
+      "skillPath": ".ai/laravel/skill/laravel-best-practices/SKILL.md",
+      "computedHash": "a92d7c727eaa27cb5153af54203ff6dbf283bf4b6b31aad6f6a12517b471a306",
+      "installMode": "copy"
+    },
+    "laravel-owasp-security": {
+      "source": "AsyrafHussin/agent-skills",
+      "commit": "54030f94ab3f847e682f6139c6acdcba4c7d0c90",
+      "sourceType": "github",
+      "skillPath": "skills/laravel-owasp-security/SKILL.md",
+      "computedHash": "e45288861d0ab345ff708cad9a45380ac093eb5baee2c70e15734556b8635904",
+      "installMode": "copy"
+    },
+    "laravel-patterns": {
+      "source": "affaan-m/ECC",
+      "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "sourceType": "github",
+      "skillPath": "skills/laravel-patterns/SKILL.md",
+      "computedHash": "a05d0cb036c1bd75998d368b049b758a867cbe03d88c98fec62aa421ee7939c4",
+      "installMode": "copy"
+    },
+    "laravel-permission-development": {
+      "source": "spatie/laravel-permission",
+      "commit": "a153029f088553bec6fdea180e9ef6bb30e50c91",
+      "sourceType": "github",
+      "skillPath": "resources/boost/skills/laravel-permission-development/SKILL.md",
+      "computedHash": "bd2cee66b500fbaeeb485a81698856cbb7b5a93ada5711ccedad965c3117b0b9",
+      "installMode": "copy"
+    },
+    "laravel-security": {
+      "source": "affaan-m/ECC",
+      "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "sourceType": "github",
+      "skillPath": "skills/laravel-security/SKILL.md",
+      "computedHash": "76754b92b4dbe1d7de632944924e51196e2a35c6dcb85ec0b4ba4d13adc15af6",
+      "installMode": "copy"
+    },
+    "laravel-specialist": {
+      "source": "Jeffallan/claude-skills",
+      "commit": "8094aa400d6057801c445959d5f036035fd22320",
+      "sourceType": "github",
+      "skillPath": "plugin/skills/laravel-specialist/SKILL.md",
+      "computedHash": "73b5e1dc7d92f052acf7ec86ceeb7c673d6f8a14213ac82553e8be66dbb24f8c",
+      "installMode": "copy"
+    },
+    "laravel-tdd": {
+      "source": "affaan-m/ECC",
+      "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "sourceType": "github",
+      "skillPath": "skills/laravel-tdd/SKILL.md",
+      "computedHash": "006ad22ac3d173507df1cdf01e4baf937622441c39b124c6226b7a450a3cfdc4",
+      "installMode": "copy"
+    },
+    "react-vite-best-practices": {
+      "source": "AsyrafHussin/agent-skills",
+      "commit": "54030f94ab3f847e682f6139c6acdcba4c7d0c90",
+      "sourceType": "github",
+      "skillPath": "skills/react-vite-best-practices/SKILL.md",
+      "computedHash": "c452fd7498ded38341d415abc984982d554a6202650f53107361e6ab8451f233",
+      "installMode": "copy"
+    },
+    "tailwind-design-system": {
+      "source": "wshobson/agents",
+      "commit": "c96b5f6552dba32e4492307493ee613581430715",
+      "sourceType": "github",
+      "skillPath": "plugins/frontend-mobile-development/skills/tailwind-design-system/SKILL.md",
+      "computedHash": "c807f0c9619e8c389879f55846c2e395956f1073ab6d01a93fbb30b340015ab1",
+      "installMode": "copy"
+    },
+    "tanstack-query-best-practices": {
+      "source": "DeckardGer/tanstack-agent-skills",
+      "commit": "b2fc14c974b2ca09b38de09c28237f240175205b",
+      "sourceType": "github",
+      "skillPath": "skills/tanstack-query/SKILL.md",
+      "computedHash": "7e22c25af6f7dd31ab76fb5b1415afe9f49caf613581c04ed04e0e8591ea704a",
+      "installMode": "copy"
+    },
+    "vercel-composition-patterns": {
+      "source": "vercel-labs/agent-skills",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "sourceType": "github",
+      "skillPath": "skills/composition-patterns/SKILL.md",
+      "computedHash": "f711ed8b16162eaa712abbcdbbae6c926f86c57e60127735fecc3ad0dd85b3fa",
+      "installMode": "copy"
+    },
+    "vercel-react-best-practices": {
+      "source": "vercel-labs/agent-skills",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "sourceType": "github",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "computedHash": "7991ed4fbecdac23f47c1a40c243e00a212a9e7f3604db93959b3ae11dffe299",
+      "installMode": "copy"
+    }
+  }
+}
