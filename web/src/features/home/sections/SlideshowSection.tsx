@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useRef, useState, type CSSProperties, type SyntheticEvent } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Autoplay, EffectFade } from 'swiper/modules'
 import { Swiper, SwiperSlide } from 'swiper/react'
@@ -7,7 +7,6 @@ import 'swiper/css'
 import 'swiper/css/effect-fade'
 import type { HomeSection } from '@/lib/api/types'
 import { useLocale } from '@/lib/locale'
-import { Icon } from '@/components/ui/Icon'
 import { ResponsiveImage } from '@/components/ui/ResponsiveImage'
 import { SmartLink } from '../SmartLink'
 import { readLocalizedString, resolveMediaUrl } from '../utils'
@@ -50,6 +49,14 @@ export function SlideshowSection({ section }: { section: HomeSection }) {
   const { locale, dir } = useLocale()
   const swiperRef = useRef<SwiperInstance | null>(null)
   const [activeIndex, setActiveIndex] = useState(0)
+  const [ratios, setRatios] = useState<{ desktop?: number; mobile?: number }>({})
+
+  const measureRatio = (key: 'desktop' | 'mobile') => (event: SyntheticEvent<HTMLImageElement>) => {
+    const { naturalWidth, naturalHeight } = event.currentTarget
+    if (naturalWidth > 0 && naturalHeight > 0) {
+      setRatios((prev) => (prev[key] ? prev : { ...prev, [key]: naturalWidth / naturalHeight }))
+    }
+  }
 
   const slides = parseSlides(section.settings.slides, locale)
   if (slides.length === 0) return null
@@ -69,6 +76,12 @@ export function SlideshowSection({ section }: { section: HomeSection }) {
   return (
     <section
       className="slideshow"
+      style={
+        {
+          '--slideshow-ratio-desktop': ratios.desktop,
+          '--slideshow-ratio-mobile': ratios.mobile,
+        } as CSSProperties
+      }
       aria-roledescription="carousel"
       aria-label={t('slideshow.regionLabel')}
     >
@@ -114,14 +127,16 @@ export function SlideshowSection({ section }: { section: HomeSection }) {
                   alt={slide.heading || slide.subheading || ''}
                   priority={isFirst}
                   sizes="100vw"
-                  className="hidden sm:block max-h-[85vh]"
+                  onLoad={isFirst ? measureRatio('desktop') : undefined}
+                  className="slideshow__image hidden sm:block"
                 />
                 <ResponsiveImage
                   src={slide.mobileImage}
                   alt={slide.heading || slide.subheading || ''}
                   priority={isFirst}
                   sizes="100vw"
-                  className="sm:hidden max-h-[82vh]"
+                  onLoad={isFirst ? measureRatio('mobile') : undefined}
+                  className="slideshow__image sm:hidden"
                 />
 
                 {!hasText && slide.buttonUrl ? (
@@ -166,25 +181,7 @@ export function SlideshowSection({ section }: { section: HomeSection }) {
 
       {hasMultiple ? (
         <div className="slideshow__controls">
-          <div className="hidden sm:flex items-center gap-2">
-            <button
-              type="button"
-              onClick={() => swiperRef.current?.slidePrev()}
-              aria-label={t('slideshow.previousSlide')}
-              className="slideshow__nav-button"
-            >
-              <Icon name="chevron-left" size={8} flipRtl />
-            </button>
-            <button
-              type="button"
-              onClick={() => swiperRef.current?.slideNext()}
-              aria-label={t('slideshow.nextSlide')}
-              className="slideshow__nav-button"
-            >
-              <Icon name="chevron-right" size={8} flipRtl />
-            </button>
-          </div>
-
+          {/* The reference shows dots only (no prev/next buttons). */}
           <div
             className="stretching-dots"
             role="tablist"

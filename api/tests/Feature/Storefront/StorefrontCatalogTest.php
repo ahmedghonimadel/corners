@@ -213,6 +213,34 @@ class StorefrontCatalogTest extends TestCase
             ->assertJsonPath('data.products.data.2.handle', 'alpha');
     }
 
+    public function test_collection_product_type_filter_and_facets(): void
+    {
+        $collection = Collection::factory()->create(['handle' => 'types']);
+        $lamp = Product::factory()->active()->create(['handle' => 'lamp', 'product_type' => 'Lamp', 'price' => 10000]);
+        $vase = Product::factory()->active()->create(['handle' => 'vase', 'product_type' => 'Vase', 'price' => 30000]);
+        $mirror = Product::factory()->active()->create(['handle' => 'mirror', 'product_type' => 'Mirror', 'price' => 20000]);
+        $draft = Product::factory()->draft()->create(['handle' => 'draft-lamp', 'product_type' => 'Lamp', 'price' => 99000]);
+        $collection->products()->attach([$lamp->id, $vase->id, $mirror->id, $draft->id]);
+
+        $this->getJson('/api/v1/collections/types?filter[product_type]=Lamp,Vase&sort=price-asc')
+            ->assertOk()
+            ->assertJsonCount(2, 'data.products.data')
+            ->assertJsonPath('data.products.data.0.handle', 'lamp')
+            ->assertJsonPath('data.products.data.1.handle', 'vase')
+            // Facets describe the whole collection (active products only), not the filtered page.
+            ->assertJsonPath('data.facets.product_types', [
+                ['value' => 'Lamp', 'count' => 1],
+                ['value' => 'Mirror', 'count' => 1],
+                ['value' => 'Vase', 'count' => 1],
+            ])
+            ->assertJsonPath('data.facets.price_range', ['min' => 10000, 'max' => 30000]);
+
+        $this->getJson('/api/v1/collections/types?filter[product_type][]=Mirror')
+            ->assertOk()
+            ->assertJsonCount(1, 'data.products.data')
+            ->assertJsonPath('data.products.data.0.handle', 'mirror');
+    }
+
     public function test_collection_filters_and_pagination_limits(): void
     {
         $collection = Collection::factory()->create(['handle' => 'filter-test']);

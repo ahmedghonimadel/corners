@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Http\Resources\Storefront;
 
 use App\Models\Collection;
+use App\Queries\CollectionProductsQuery;
 use Illuminate\Contracts\Pagination\LengthAwarePaginator;
 use Illuminate\Http\Request;
 use Illuminate\Http\Resources\Json\JsonResource;
@@ -35,6 +36,7 @@ class CollectionWithProductsResource extends JsonResource
 
         return array_merge($base, [
             'products' => $paginated,
+            'facets' => CollectionProductsQuery::facets($this->resource),
         ]);
     }
 }

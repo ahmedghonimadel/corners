@@ -42,6 +42,23 @@ export type CollectionQueryParams = {
   availability: AvailabilityFilter
   priceMin?: number | null
   priceMax?: number | null
+  productTypes?: string[]
+}
+
+export type ProductTypeFacetOption = {
+  value: string
+  label?: string
+  count?: number
+}
+
+export type CollectionWithFacets = CollectionWithProducts & {
+  facets?: {
+    product_types?: Array<string | ProductTypeFacetOption>
+    price_range?: {
+      min: number
+      max: number
+    }
+  }
 }
 
 export type SearchResponse = {
@@ -71,6 +88,7 @@ export const catalogKeys = {
       availability: AvailabilityFilter
       priceMin?: number | null
       priceMax?: number | null
+      productTypes?: string[]
     },
   ) => [...catalogKeys.all, 'collection', handle, locale, params] as const,
   product: (handle: string, locale: string) =>
@@ -181,9 +199,13 @@ export function useCollections(): UseQueryResult<Collection[]> {
 export function useCollection(
   handle: string,
   params: CollectionQueryParams,
-): UseQueryResult<CollectionWithProducts> {
+): UseQueryResult<CollectionWithFacets> {
   const { locale } = useLocale()
   const perPage = params.perPage ?? 24
+
+  const normalizedProductTypes = Array.from(
+    new Set((params.productTypes ?? []).map((t) => t.trim()).filter(Boolean)),
+  ).sort((a, b) => a.localeCompare(b))
 
   const normalizedParams = {
     sort: params.sort,
@@ -192,11 +214,12 @@ export function useCollection(
     availability: params.availability,
     priceMin: params.priceMin ?? null,
     priceMax: params.priceMax ?? null,
+    productTypes: normalizedProductTypes,
   }
 
-  return useQuery<CollectionWithProducts>({
+  return useQuery<CollectionWithFacets>({
     queryKey: catalogKeys.collection(handle, locale, normalizedParams),
-    queryFn: async ({ signal }): Promise<CollectionWithProducts> => {
+    queryFn: async ({ signal }): Promise<CollectionWithFacets> => {
       const queryParams: Record<string, string | number> = {
         sort: normalizedParams.sort,
         page: normalizedParams.page,
@@ -212,8 +235,11 @@ export function useCollection(
       if (normalizedParams.priceMax !== null && normalizedParams.priceMax >= 0) {
         queryParams['filter[price_max]'] = Math.round(normalizedParams.priceMax * 100)
       }
+      if (normalizedParams.productTypes.length > 0) {
+        queryParams['filter[product_type]'] = normalizedParams.productTypes.join(',')
+      }
 
-      const { data } = await api.get<ApiResponse<CollectionWithProducts>>(
+      const { data } = await api.get<ApiResponse<CollectionWithFacets>>(
         `/collections/${encodeURIComponent(handle)}`,
         {
           params: queryParams,

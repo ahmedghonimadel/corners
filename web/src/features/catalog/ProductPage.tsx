@@ -133,11 +133,11 @@ export default function ProductPage() {
 
   if (isLoading) {
     return (
-      <section className="section">
+      <section className="pt-6 pb-[var(--section-outer-spacing-block)] min-[700px]:pt-8">
         <div className="container">
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">
-            <div className="skeleton aspect-square w-full lg:col-span-7" aria-hidden="true" />
-            <div className="flex flex-col gap-4 lg:col-span-5">
+          <div className="grid grid-cols-1 items-start gap-y-[var(--container-gutter)] gap-x-[var(--spacing-10)] min-[1000px]:grid-cols-[minmax(0,55fr)_minmax(0,45fr)] min-[1150px]:gap-x-[var(--spacing-12)] min-[1600px]:gap-x-[var(--spacing-24)]">
+            <div className="skeleton aspect-square w-full" aria-hidden="true" />
+            <div className="flex flex-col gap-4">
               <div className="skeleton h-8 w-3/4" aria-hidden="true" />
               <div className="skeleton h-6 w-1/3" aria-hidden="true" />
               <div className="skeleton h-12 w-full" aria-hidden="true" />
@@ -170,10 +170,10 @@ export default function ProductPage() {
     <>
       <Seo title={product.title} description={seoDescription} />
 
-      <section className="py-8 md:py-12">
+      <section className="pt-6 pb-[var(--section-outer-spacing-block)] min-[700px]:pt-8">
         <div className="container">
           <Breadcrumbs
-            className="mb-6"
+            className="mb-6 min-[700px]:mb-8"
             items={[
               { label: tCommon('nav.home'), to: '/' },
               breadcrumbCollection
@@ -186,9 +186,10 @@ export default function ProductPage() {
             ]}
           />
 
-          <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-12 lg:gap-12">
+          {/* Impact .product grid: 55/45 ratio at >=1000px with sticky .product-info */}
+          <div className="grid grid-cols-1 items-start gap-y-[var(--container-gutter)] gap-x-[var(--spacing-10)] min-[1000px]:grid-cols-[minmax(0,55fr)_minmax(0,45fr)] min-[1150px]:gap-x-[var(--spacing-12)] min-[1600px]:gap-x-[var(--spacing-24)]">
             {/* Gallery */}
-            <div className="lg:col-span-7">
+            <div className="min-w-0">
               <ProductGallery
                 key={product.id}
                 images={product.images}
@@ -196,21 +197,51 @@ export default function ProductPage() {
               />
             </div>
 
-            {/* Product Info */}
-            <div className="flex flex-col gap-6 lg:sticky lg:top-[calc(var(--sticky-area-height,75px)+1.5rem)] lg:col-span-5">
-              <div className="flex flex-col gap-2">
-                {product.vendor ? (
-                  <p className="text-xs font-bold uppercase tracking-wider text-black/55">
-                    {product.vendor}
-                  </p>
-                ) : null}
+            {/* Sticky Product Info Column matching Impact .product-info */}
+            <div className="min-w-0 min-[1000px]:sticky min-[1000px]:top-[calc(var(--sticky-area-height,75px)+20px)] min-[1000px]:z-[1]">
+              {/* Vendor */}
+              {product.vendor ? (
+                <p className="mb-2 text-xs font-bold uppercase tracking-wider text-subdued min-[700px]:mb-4">
+                  {product.vendor}
+                </p>
+              ) : null}
 
-                <h1 className="h2">{product.title}</h1>
+              {/* Title */}
+              <h1 className="h2 mb-2 min-[700px]:mb-4">{product.title}</h1>
 
-                {/* Judge.me rating summary */}
+              {/* Price + Save / Sold out badge matching Impact .product-info__price & .badge--lg */}
+              {activePrice ? (
+                <div className="my-2 flex flex-wrap items-center gap-3 min-[700px]:my-4">
+                  <Price
+                    price={activePrice}
+                    compareAtPrice={activeCompareAt}
+                    align="start"
+                    size="lg"
+                    className="!gap-3 !text-[length:var(--text-lg)]"
+                  />
+                  {!isAvailable ? (
+                    <Badge
+                      variant="sold-out"
+                      className="!rounded-[var(--rounded-button)] !px-3 !py-1 !text-[length:var(--text-sm)] leading-tight"
+                    >
+                      {t('product.soldOut')}
+                    </Badge>
+                  ) : isOnSale && discountPercent > 0 ? (
+                    <Badge
+                      variant="on-sale"
+                      className="!rounded-[var(--rounded-button)] !px-3 !py-1 !text-[length:var(--text-sm)] leading-tight"
+                    >
+                      {t('product.savePercent', { percent: discountPercent })}
+                    </Badge>
+                  ) : null}
+                </div>
+              ) : null}
+
+              {/* Judge.me rating summary */}
+              <div className="my-2 min-[700px]:my-4">
                 <a
                   href="#reviews"
-                  className="inline-flex w-fit items-center gap-2 text-sm text-black/75 hover:text-black"
+                  className="inline-flex w-fit items-center gap-2 text-sm text-subdued transition-colors hover:text-black"
                 >
                   <Rating
                     average={product.rating.average}
@@ -226,31 +257,13 @@ export default function ProductPage() {
                 </a>
               </div>
 
-              {/* Price + Save badge / Sold out badge */}
-              {activePrice ? (
-                <div className="flex flex-wrap items-center gap-3">
-                  <Price
-                    price={activePrice}
-                    compareAtPrice={activeCompareAt}
-                    align="start"
-                    size="lg"
-                  />
-                  {!isAvailable ? (
-                    <Badge variant="sold-out">{t('product.soldOut')}</Badge>
-                  ) : isOnSale && discountPercent > 0 ? (
-                    <Badge variant="on-sale">
-                      {t('product.savePercent', { percent: discountPercent })}
-                    </Badge>
-                  ) : null}
-                </div>
-              ) : null}
-
               {/* SKU & Product type */}
               {selectedVariant?.sku || product.product_type ? (
-                <div className="flex flex-wrap gap-x-5 gap-y-1 text-xs text-black/60">
+                <div className="my-2 flex flex-wrap gap-x-5 gap-y-1 text-xs text-subdued min-[700px]:my-4">
                   {selectedVariant?.sku ? (
                     <span>
-                      {t('product.sku')}: <strong className="text-black">{selectedVariant.sku}</strong>
+                      {t('product.sku')}:{' '}
+                      <strong className="text-black">{selectedVariant.sku}</strong>
                     </span>
                   ) : null}
                   {product.product_type ? (
@@ -264,15 +277,20 @@ export default function ProductPage() {
 
               {/* Variant Picker */}
               {product.variants.length > 0 ? (
-                <VariantPicker
-                  variants={product.variants}
-                  selectedVariant={selectedVariant}
-                  onSelectVariant={(variant) => setSelectedVariantId(variant.id)}
-                />
+                <div className="my-6">
+                  <VariantPicker
+                    variants={product.variants}
+                    selectedVariant={selectedVariant}
+                    onSelectVariant={(variant) => setSelectedVariantId(variant.id)}
+                  />
+                </div>
               ) : null}
 
               {/* Quantity & Add to Cart */}
-              <div ref={primaryBuyRef} className="flex flex-col gap-3">
+              <div
+                ref={primaryBuyRef}
+                className="my-6 flex flex-col gap-3 min-[700px]:my-8"
+              >
                 <div className="flex flex-wrap items-center gap-3">
                   <QuantitySelector
                     value={quantity}
@@ -288,7 +306,7 @@ export default function ProductPage() {
                     loading={addToCart.isPending}
                     disabled={!isAvailable}
                     onClick={handleAddToCart}
-                    className="flex-1 min-w-[200px]"
+                    className="min-w-[200px] flex-1"
                   >
                     {!isAvailable
                       ? t('product.soldOut')
@@ -305,7 +323,7 @@ export default function ProductPage() {
               </div>
 
               {/* Accordions: Description, Shipping, Care */}
-              <Accordion className="mt-2">
+              <Accordion className="mt-6">
                 {sanitizedDescription ? (
                   <AccordionItem title={t('product.description')} defaultOpen>
                     <div
@@ -354,7 +372,7 @@ export default function ProductPage() {
       {/* Sticky mobile Add to Cart bar */}
       {showStickyBar && activePrice ? (
         <div
-          className="fixed inset-x-0 bottom-0 z-30 border-t border-black/10 bg-white px-4 py-3 shadow-[var(--shadow-md)] lg:hidden"
+          className="fixed inset-x-0 bottom-0 z-30 border-t border-black/10 bg-white px-4 py-3 shadow-[var(--shadow-md)] min-[1000px]:hidden"
           role="region"
           aria-label={product.title}
         >

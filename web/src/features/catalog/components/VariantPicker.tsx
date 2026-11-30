@@ -47,7 +47,7 @@ export function VariantPicker({
   // Fallback when variants have no structured options map: select by variant title directly
   if (optionGroups.length === 0) {
     return (
-      <div className="flex flex-col gap-2.5">
+      <div className="grid gap-6">
         <div className="flex flex-wrap gap-2">
           {variants.map((variant) => {
             const isSelected = selectedVariant?.id === variant.id
@@ -58,11 +58,12 @@ export function VariantPicker({
                 onClick={() => onSelectVariant(variant)}
                 aria-pressed={isSelected}
                 className={cn(
-                  'rounded-[var(--rounded-button)] border px-4 py-2 text-sm font-semibold transition-colors',
+                  'relative inline-flex h-[var(--input-height)] items-center justify-center whitespace-nowrap rounded-[var(--rounded-button)] border px-5 text-sm transition-all',
                   isSelected
-                    ? 'border-black bg-black text-white'
-                    : 'border-black/20 bg-white text-black hover:border-black',
-                  !variant.available && !isSelected && 'opacity-50 line-through',
+                    ? 'border-transparent bg-white font-semibold text-black ring-2 ring-black'
+                    : 'border-black/12 bg-white text-black hover:border-black/45',
+                  !variant.available &&
+                    'text-black/50 bg-[linear-gradient(to_bottom_right,transparent_50%,currentColor_50%_calc(50%+1.5px),transparent_calc(50%+1.5px))]',
                 )}
               >
                 {variant.title}
@@ -102,15 +103,15 @@ export function VariantPicker({
   }
 
   return (
-    <div className="flex flex-col gap-5">
+    <div className="grid gap-6">
       {optionGroups.map((group) => {
         const selectedValue = currentOptions[group.name] ?? ''
 
         return (
-          <fieldset key={group.name} className="flex flex-col gap-2.5">
-            <legend className="flex items-center gap-2 text-sm">
-              <span className="font-semibold text-black/70">{group.name}:</span>
-              <span className="font-bold text-black">{selectedValue}</span>
+          <fieldset key={group.name} className="flex flex-col gap-2">
+            <legend className="mb-2 flex items-baseline gap-1.5 text-sm">
+              <span className="text-subdued">{group.name}:</span>
+              <span className="font-semibold text-black">{selectedValue}</span>
             </legend>
 
             <div className="flex flex-wrap gap-2">
@@ -127,11 +128,12 @@ export function VariantPicker({
                     onClick={() => handleSelectOption(group.name, value)}
                     aria-pressed={isSelected}
                     className={cn(
-                      'rounded-[var(--rounded-button)] border px-4 py-2 text-sm font-semibold transition-colors',
+                      'relative inline-flex h-[var(--input-height)] items-center justify-center whitespace-nowrap rounded-[var(--rounded-button)] border px-5 text-sm transition-all',
                       isSelected
-                        ? 'border-black bg-black text-white'
-                        : 'border-black/20 bg-white text-black hover:border-black',
-                      !hasAvailable && !isSelected && 'opacity-50 line-through',
+                        ? 'border-transparent bg-white font-semibold text-black ring-2 ring-black'
+                        : 'border-black/12 bg-white text-black hover:border-black/45',
+                      !hasAvailable &&
+                        'text-black/50 bg-[linear-gradient(to_bottom_right,transparent_50%,currentColor_50%_calc(50%+1.5px),transparent_calc(50%+1.5px))]',
                     )}
                   >
                     {value}

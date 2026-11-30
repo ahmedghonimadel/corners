@@ -50,9 +50,14 @@ export function ProductGallery({ images, title }: ProductGalleryProps) {
 
   return (
     <>
-      <div className="flex flex-col gap-4 md:flex-row">
+      <div
+        className={cn(
+          'grid grid-cols-[minmax(0,1fr)] gap-[var(--spacing-5)] min-[1000px]:gap-x-[var(--spacing-12)] min-[1000px]:gap-y-[var(--spacing-6)]',
+          hasMultiple && 'min-[1150px]:grid-cols-[auto_minmax(0,1fr)] min-[1150px]:items-start',
+        )}
+      >
         {/* Main Image */}
-        <div className="group relative flex-1 overflow-hidden rounded-[var(--rounded-sm)] bg-[#f8f8f8] md:order-2">
+        <div className="group relative overflow-hidden rounded-[var(--rounded-sm)] bg-[#f8f8f8] min-[1150px]:order-2">
           <button
             type="button"
             onClick={() => setLightboxOpen(true)}
@@ -63,22 +68,23 @@ export function ProductGallery({ images, title }: ProductGalleryProps) {
               src={activeImage.url}
               alt={activeImage.alt ?? title}
               priority
-              sizes="(max-width: 1023px) 95vw, 50vw"
+              sizes="(max-width: 999px) 95vw, 50vw"
               className="aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
             />
           </button>
 
+          {/* Zoom button matching Impact .product-gallery__zoom > .circle-button */}
           <button
             type="button"
             onClick={() => setLightboxOpen(true)}
             aria-label={t('product.zoomImage')}
-            className="absolute bottom-3 end-3 inline-flex h-10 w-10 items-center justify-center rounded-full border border-black/15 bg-white/95 text-black shadow-[var(--shadow-sm)] transition-colors hover:bg-black hover:text-white"
+            className="absolute top-4 end-4 inline-flex h-[2.1875rem] w-[2.1875rem] items-center justify-center rounded-full border border-black/12 bg-white/95 text-black shadow-[var(--shadow-sm)] transition-colors hover:bg-black hover:text-white min-[1000px]:top-auto min-[1000px]:bottom-6 min-[1000px]:end-6 min-[1000px]:h-14 min-[1000px]:w-14"
           >
             <svg
               role="presentation"
               focusable="false"
-              width={18}
-              height={18}
+              width={17}
+              height={17}
               viewBox="0 0 22 22"
               fill="none"
               strokeWidth={1.6}
@@ -98,7 +104,7 @@ export function ProductGallery({ images, title }: ProductGalleryProps) {
                 type="button"
                 onClick={goPrev}
                 aria-label={t('product.previousImage')}
-                className="absolute start-3 top-1/2 inline-flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-black/15 bg-white/90 text-black shadow-[var(--shadow-sm)] opacity-0 transition-opacity group-hover:opacity-100 focus:opacity-100 hover:bg-black hover:text-white"
+                className="absolute start-3 top-1/2 inline-flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-black/15 bg-white/90 text-black opacity-0 shadow-[var(--shadow-sm)] transition-opacity hover:bg-black hover:text-white focus:opacity-100 group-hover:opacity-100"
               >
                 <Icon name="chevron-left" size={8} flipRtl />
               </button>
@@ -106,7 +112,7 @@ export function ProductGallery({ images, title }: ProductGalleryProps) {
                 type="button"
                 onClick={goNext}
                 aria-label={t('product.nextImage')}
-                className="absolute end-3 top-1/2 inline-flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-black/15 bg-white/90 text-black shadow-[var(--shadow-sm)] opacity-0 transition-opacity group-hover:opacity-100 focus:opacity-100 hover:bg-black hover:text-white"
+                className="absolute end-3 top-1/2 inline-flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full border border-black/15 bg-white/90 text-black opacity-0 shadow-[var(--shadow-sm)] transition-opacity hover:bg-black hover:text-white focus:opacity-100 group-hover:opacity-100"
               >
                 <Icon name="chevron-right" size={8} flipRtl />
               </button>
@@ -114,33 +120,35 @@ export function ProductGallery({ images, title }: ProductGalleryProps) {
           ) : null}
         </div>
 
-        {/* Thumbnails */}
+        {/* Thumbnails matching Impact .product-gallery--desktop-thumbnails-left */}
         {hasMultiple ? (
-          <div className="flex gap-2.5 overflow-x-auto pb-1 md:order-1 md:w-20 md:flex-col md:overflow-y-auto md:pb-0">
-            {safeImages.map((image, idx) => {
-              const isSelected = idx === clampedIndex
-              return (
-                <button
-                  key={`${image.url}-${idx}`}
-                  type="button"
-                  onClick={() => setActiveIndex(idx)}
-                  aria-current={isSelected ? 'true' : undefined}
-                  aria-label={t('product.thumbnailAlt', { index: idx + 1 })}
-                  className={cn(
-                    'relative h-16 w-16 shrink-0 overflow-hidden rounded-[var(--rounded-xs)] border transition-all md:h-20 md:w-20',
-                    isSelected
-                      ? 'border-black ring-1 ring-black'
-                      : 'border-black/15 opacity-70 hover:opacity-100',
-                  )}
-                >
-                  <ResponsiveImage
-                    src={image.url}
-                    alt={image.alt ?? title}
-                    className="h-full w-full object-cover"
-                  />
-                </button>
-              )
-            })}
+          <div className="min-[1150px]:order-1">
+            <div className="grid auto-cols-[56px] grid-flow-col items-end gap-2 overflow-x-auto pb-1 min-[700px]:auto-cols-[64px] min-[1000px]:gap-4 min-[1150px]:max-h-[600px] min-[1150px]:grid-flow-row min-[1150px]:gap-2.5 min-[1150px]:overflow-y-auto min-[1150px]:overflow-x-hidden min-[1150px]:pb-0">
+              {safeImages.map((image, idx) => {
+                const isSelected = idx === clampedIndex
+                return (
+                  <button
+                    key={`${image.url}-${idx}`}
+                    type="button"
+                    onClick={() => setActiveIndex(idx)}
+                    aria-current={isSelected ? 'true' : undefined}
+                    aria-label={t('product.thumbnailAlt', { index: idx + 1 })}
+                    className={cn(
+                      'relative block w-full shrink-0 overflow-hidden transition-opacity after:mt-1 after:block after:h-[2px] after:w-full after:bg-current after:transition-opacity after:duration-150',
+                      isSelected
+                        ? 'opacity-100 after:opacity-100'
+                        : 'opacity-70 hover:opacity-100 after:opacity-0',
+                    )}
+                  >
+                    <ResponsiveImage
+                      src={image.url}
+                      alt={image.alt ?? title}
+                      className="aspect-square w-full rounded-[var(--rounded-xs)] bg-[#f8f8f8] object-cover"
+                    />
+                  </button>
+                )
+              })}
+            </div>
           </div>
         ) : null}
       </div>

@@ -136,7 +136,7 @@ describe('Catalog feature', () => {
     cartDrawerStore.close()
   })
 
-  it('syncs sort and filters with URL search params on CollectionPage', async () => {
+  it('syncs sort and filters (including product_type) with URL search params on CollectionPage', async () => {
     vi.mocked(api.get).mockImplementation((url) => {
       if (url === '/settings') {
         return Promise.resolve({
@@ -150,7 +150,7 @@ describe('Catalog feature', () => {
     })
 
     renderCatalogRoute(
-      '/collections/lighting?sort=price-asc&availability=in&price_min=100&price_max=500&page=2',
+      '/collections/lighting?sort=price-asc&availability=in&price_min=100&price_max=500&product_type=Chandelier&page=2',
       '/collections/:handle',
       <CollectionPage />,
     )
@@ -166,12 +166,14 @@ describe('Catalog feature', () => {
             'filter[availability]': 'in',
             'filter[price_min]': 10000,
             'filter[price_max]': 50000,
+            'filter[product_type]': 'Chandelier',
           },
         }),
       )
     })
 
     expect(await screen.findByText('Brass Pendant')).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 1, name: 'Lighting' })).toHaveClass('h3')
 
     // Change sort select -> updates URL and resets page to 1
     const sortSelect = screen.getByLabelText('Sort by')
@@ -183,31 +185,44 @@ describe('Catalog feature', () => {
       expect(search).not.toContain('page=2')
     })
 
-    // Open filter drawer and apply new filters
-    fireEvent.click(screen.getByRole('button', { name: /Filters/i }))
-    fireEvent.click(screen.getByLabelText('Out of stock'))
-    fireEvent.change(screen.getByLabelText(/From \(AED\)/i), {
+    // Toggle product type checkbox in desktop sidebar -> updates URL & API param
+    fireEvent.click(screen.getByLabelText('ceiling light'))
+    await waitFor(() => {
+      const search = screen.getByTestId('location-search').textContent ?? ''
+      expect(search).toContain('product_type=Chandelier%2Cceiling+light')
+    })
+
+    // Open mobile filter drawer and apply new filters
+    fireEvent.click(screen.getByRole('button', { name: /Filter and sort/i }))
+    const dialog = screen.getByRole('dialog')
+    const drawerInStockSwitch = dialog.querySelector('input[role="switch"]') as HTMLInputElement
+    fireEvent.click(drawerInStockSwitch) // turns off 'in'
+    const drawerFromInputs = screen.getAllByLabelText(/From \(AED\)/i)
+    const drawerToInputs = screen.getAllByLabelText(/To \(AED\)/i)
+    fireEvent.change(drawerFromInputs[drawerFromInputs.length - 1], {
       target: { value: '200' },
     })
-    fireEvent.change(screen.getByLabelText(/To \(AED\)/i), {
+    fireEvent.change(drawerToInputs[drawerToInputs.length - 1], {
       target: { value: '900' },
     })
     fireEvent.click(screen.getByRole('button', { name: 'Apply' }))
 
     await waitFor(() => {
       const search = screen.getByTestId('location-search').textContent ?? ''
-      expect(search).toContain('availability=out')
+      expect(search).not.toContain('availability=')
       expect(search).toContain('price_min=200')
       expect(search).toContain('price_max=900')
     })
 
     // Clear all filters
-    fireEvent.click(screen.getByRole('button', { name: 'Clear all' }))
+    const clearButtons = screen.getAllByRole('button', { name: 'Clear all' })
+    fireEvent.click(clearButtons[0])
     await waitFor(() => {
       const search = screen.getByTestId('location-search').textContent ?? ''
       expect(search).not.toContain('availability=')
       expect(search).not.toContain('price_min=')
       expect(search).not.toContain('price_max=')
+      expect(search).not.toContain('product_type=')
     })
   })
 
@@ -477,7 +492,7 @@ describe('Catalog feature', () => {
     })
   })
 
-  it('switches grid columns on CollectionPage and opens lightbox on ProductPage', async () => {
+  it('renders 3-column desktop grid with sidebar filters on CollectionPage and opens lightbox on ProductPage', async () => {
     vi.mocked(api.get).mockImplementation((url) => {
       if (url === '/settings') {
         return Promise.resolve({
@@ -501,20 +516,17 @@ describe('Catalog feature', () => {
       return Promise.reject(new Error(`Unexpected GET ${url}`))
     })
 
-    const { unmount } = renderCatalogRoute(
+    const { container: collectionContainer, unmount } = renderCatalogRoute(
       '/collections/lighting',
       '/collections/:handle',
       <CollectionPage />,
     )
 
     expect(await screen.findByText('Brass Pendant')).toBeInTheDocument()
-
-    const twoColsBtn = screen.getByRole('button', { name: '2 columns' })
-    const fourColsBtn = screen.getByRole('button', { name: '4 columns' })
-    expect(fourColsBtn).toHaveAttribute('aria-pressed', 'true')
-    fireEvent.click(twoColsBtn)
-    expect(twoColsBtn).toHaveAttribute('aria-pressed', 'true')
-    expect(fourColsBtn).toHaveAttribute('aria-pressed', 'false')
+    const grid = collectionContainer.querySelector('.product-list')
+    expect(grid).toHaveClass('min-[1200px]:!grid-cols-3')
+    expect(screen.getByRole('complementary', { name: 'Filters' })).toBeInTheDocument()
+    expect(screen.getByRole('switch', { name: 'In stock only' })).toBeInTheDocument()
 
     unmount()
 

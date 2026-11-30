@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useLocation } from 'react-router'
 import { useTranslation } from 'react-i18next'
 import type { Image, MenuItem } from '@/lib/api/types'
@@ -16,6 +16,23 @@ export type HeaderProps = {
 }
 
 const DEFAULT_LOGO = '/cdn/shop/files/black_logo.png'
+
+function UaeFlagIcon() {
+  return (
+    <svg
+      width={20}
+      height={20}
+      viewBox="0 0 20 20"
+      aria-hidden="true"
+      className="shrink-0 shadow-[0_2px_3px_rgb(0_0_0/0.1)]"
+    >
+      <rect width="20" height="20" fill="#ffffff" />
+      <rect x="5.5" y="0" width="14.5" height="6.67" fill="#00732f" />
+      <rect x="5.5" y="13.33" width="14.5" height="6.67" fill="#000000" />
+      <rect x="0" y="0" width="5.5" height="20" fill="#ff0000" />
+    </svg>
+  )
+}
 
 function resolveMenuImage(image: MenuItem['image']): Image | null {
   if (!image) return null
@@ -66,6 +83,7 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
   const { data: menuItems = [] } = useMenu('main-menu')
   const { data: cart } = useCart()
   const { open: openCartDrawer } = useCartDrawer()
+  const headerRef = useRef<HTMLElement>(null)
 
   const [isScrolled, setIsScrolled] = useState(false)
   const [openMenu, setOpenMenu] = useState<{ index: number; pathname: string } | null>(
@@ -79,8 +97,6 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
     setOpenMenu(nextIndex === null ? null : { index: nextIndex, pathname })
   }
 
-  const isHome = pathname === '/' || pathname === '/ar' || pathname === '/ar/'
-
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 10)
@@ -88,6 +104,25 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
     handleScroll()
     window.addEventListener('scroll', handleScroll, { passive: true })
     return () => window.removeEventListener('scroll', handleScroll)
+  }, [])
+
+  useEffect(() => {
+    const el = headerRef.current
+    if (!el || typeof document === 'undefined') return
+
+    const updateHeight = () => {
+      document.documentElement.style.setProperty(
+        '--header-height',
+        `${Math.round(el.getBoundingClientRect().height)}px`,
+      )
+    }
+
+    updateHeight()
+
+    if (typeof ResizeObserver === 'undefined') return
+    const observer = new ResizeObserver(updateHeight)
+    observer.observe(el)
+    return () => observer.disconnect()
   }, [])
 
   useEffect(() => {
@@ -103,10 +138,9 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
 
   const brandName = settings?.brand?.name ?? t('brand.name')
   const logoUrl = settings?.brand?.logo || DEFAULT_LOGO
-  const transparentLogoUrl = settings?.brand?.logo_white || logoUrl
   const itemCount = cart?.item_count ?? 0
 
-  const isFilled = !isHome || isScrolled || openMenuIndex !== null
+  const isFilled = isScrolled || openMenuIndex !== null
   const activeMenuItem = openMenuIndex !== null ? menuItems[openMenuIndex] : undefined
   const activeMenuImage = activeMenuItem ? resolveMenuImage(activeMenuItem.image) : null
   const activeChildImages =
@@ -126,8 +160,8 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
 
   return (
     <header
+      ref={headerRef}
       className={cn('store-header', isFilled && 'is-filled')}
-      data-transparent={isHome ? 'true' : undefined}
       onMouseLeave={() => setOpenMenuIndex(null)}
       onBlur={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget)) {
@@ -143,7 +177,7 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
               onClick={onOpenMobileMenu}
               aria-label={t('nav.openMenu')}
               aria-controls="header-sidebar-menu"
-              className="tap-area lg:hidden"
+              className="tap-area header__hamburger"
             >
               <Icon name="hamburger" size={22} />
             </button>
@@ -153,13 +187,13 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
               onClick={onOpenSearch}
               aria-label={t('nav.openSearch')}
               aria-controls="search-drawer"
-              className="tap-area sm:hidden"
+              className="tap-area header__mobile-search"
             >
               <Icon name="search" size={22} />
             </button>
 
-            <nav className="header__link-list hidden lg:flex lg:justify-center" aria-label={t('nav.menu')}>
-              <ul className="flex flex-nowrap items-center gap-3 xl:gap-4" role="list">
+            <nav className="header__link-list" aria-label={t('nav.menu')}>
+              <ul className="header__nav-list" role="list">
                 {menuItems.map((item, index) => {
                   const hasChildren = item.children.length > 0
                   const isOpen = openMenuIndex === index
@@ -169,7 +203,7 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
                       <li key={`${item.url}-${index}`} onMouseEnter={() => setOpenMenuIndex(null)}>
                         <NavMenuLink
                           item={item}
-                          className="bold link-faded-reverse inline-block py-5"
+                          className="header__nav-link link-faded-reverse"
                         />
                       </li>
                     )
@@ -185,7 +219,7 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
                         type="button"
                         aria-expanded={isOpen}
                         onClick={() => setOpenMenuIndex(isOpen ? null : index)}
-                        className="bold link-faded-reverse inline-flex items-center gap-2 py-5"
+                        className="header__nav-link link-faded-reverse inline-flex items-center gap-2.5"
                       >
                         <span>{item.title}</span>
                         <Icon
@@ -232,25 +266,19 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
               height={59}
               className="header__logo-image"
             />
-            <ResponsiveImage
-              src={transparentLogoUrl}
-              alt=""
-              aria-hidden="true"
-              priority
-              width={100}
-              height={59}
-              className={cn(
-                'header__logo-image header__logo-image--transparent',
-                !settings?.brand?.logo_white && 'brightness-0 invert',
-              )}
-            />
           </LocalizedLink>
         </div>
 
         <div className="header__secondary-nav">
           <div className="header__icon-list">
-            <div className="hidden md:flex items-center gap-2 text-sm font-bold shrink-0">
-              <span>AED د.إ</span>
+            <div className="header__country">
+              <span className="inline-flex items-center gap-2.5">
+                <span className="inline-flex items-center gap-2">
+                  <UaeFlagIcon />
+                  <span className="bold text-sm">AED د.إ</span>
+                </span>
+                <Icon name="chevron-bottom" size={10} />
+              </span>
             </div>
 
             <button
@@ -258,7 +286,7 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
               onClick={onOpenSearch}
               aria-label={t('nav.openSearch')}
               aria-controls="search-drawer"
-              className="hidden tap-area sm:inline-flex"
+              className="tap-area header__desktop-action"
             >
               <Icon name="search" size={22} />
             </button>
@@ -266,7 +294,7 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
             <LocalizedLink
               to="/account"
               aria-label={t('nav.openAccount')}
-              className="hidden tap-area sm:inline-flex"
+              className="tap-area header__desktop-action"
             >
               <Icon name="account" size={22} />
             </LocalizedLink>
@@ -279,7 +307,7 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
               className="relative tap-area"
             >
               <Icon name="cart" size={22} />
-              <span className="absolute -top-1.5 -end-2">
+              <span className="header__cart-count">
                 <span
                   className={cn(
                     'count-bubble transition-opacity',
@@ -295,7 +323,7 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
         </div>
 
         {activeMenuItem && hasMegaFeatures ? (
-          <div className="mega-menu hidden lg:block">
+          <div className="mega-menu">
             <div className="grid grid-cols-12 gap-8">
               <div
                 className={cn(

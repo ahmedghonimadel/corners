@@ -44,6 +44,12 @@ final class CollectionProductsQuery
             if ($priceMax !== null && $priceMax !== '' && is_numeric($priceMax)) {
                 $query->where('products.price', '<=', max(0, (int) $priceMax));
             }
+
+            $productTypes = self::productTypes($filters['product_type'] ?? null);
+
+            if ($productTypes !== []) {
+                $query->whereIn('products.product_type', $productTypes);
+            }
         }
 
         $sort = $request->query('sort');
@@ -55,6 +61,51 @@ final class CollectionProductsQuery
             : self::DEFAULT_PER_PAGE;
 
         return $relation->paginate($perPage)->withQueryString();
+    }
+
+    /**
+     * Filter options for the collection sidebar, over the collection's active products.
+     *
+     * @return array{product_types: list<array{value: string, count: int}>, price_range: array{min: int, max: int}}
+     */
+    public static function facets(Collection $collection): array
+    {
+        $types = $collection->products()->active()->getQuery()
+            ->toBase()
+            ->whereNotNull('products.product_type')
+            ->where('products.product_type', '!=', '')
+            ->selectRaw('products.product_type as value, COUNT(*) as count')
+            ->groupBy('products.product_type')
+            ->orderBy('products.product_type')
+            ->get()
+            ->map(static fn (object $row): array => ['value' => (string) $row->value, 'count' => (int) $row->count])
+            ->values()
+            ->all();
+
+        $prices = $collection->products()->active()->getQuery()
+            ->toBase()
+            ->selectRaw('MIN(products.price) as min, MAX(products.price) as max')
+            ->first();
+
+        return [
+            'product_types' => $types,
+            'price_range' => ['min' => (int) ($prices->min ?? 0), 'max' => (int) ($prices->max ?? 0)],
+        ];
+    }
+
+    /**
+     * Accepts "A,B" or ["A", "B"]; max 20 values of 100 chars.
+     *
+     * @return list<string>
+     */
+    private static function productTypes(mixed $raw): array
+    {
+        $values = is_array($raw) ? $raw : (is_string($raw) ? explode(',', $raw) : []);
+
+        return array_values(array_slice(array_unique(array_filter(array_map(
+            static fn (mixed $value): string => is_string($value) ? mb_substr(trim($value), 0, 100) : '',
+            $values,
+        ), static fn (string $value): bool => $value !== '')), 0, 20));
     }
 
     private static function applySort(Builder $query, string $sort): void

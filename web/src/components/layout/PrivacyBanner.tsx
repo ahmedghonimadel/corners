@@ -35,38 +35,40 @@ export function PrivacyBanner() {
       aria-label={t('privacy.title')}
       className="privacy-bar"
     >
-      <div className="relative flex flex-col gap-4">
-        <div className="flex items-start justify-between gap-2">
-          <p className="bold text-sm">{t('privacy.title')}</p>
-          <IconButton
-            label={t('nav.close')}
-            onClick={() => handleDecision('declined')}
-            className="-me-1 -mt-1 p-1"
-          >
-            <Icon name="delete" size={10} />
-          </IconButton>
-        </div>
+      <div className="privacy-bar__inner">
+        <IconButton
+          label={t('nav.close')}
+          onClick={() => handleDecision('declined')}
+          className="privacy-bar__close"
+        >
+          <Icon name="delete" size={10} />
+        </IconButton>
 
-        <p className="text-xs leading-relaxed text-black/75">
-          {t('privacy.text')}
-        </p>
+        <div className="flex flex-col gap-4">
+          <div className="flex flex-col gap-2 pe-6">
+            <p className="bold">{t('privacy.title')}</p>
+            <div className="prose text-xs">
+              <p>{t('privacy.text')}</p>
+            </div>
+          </div>
 
-        <div className="flex items-center gap-2">
-          <Button
-            type="button"
-            size="sm"
-            onClick={() => handleDecision('accepted')}
-          >
-            {t('privacy.accept')}
-          </Button>
-          <Button
-            type="button"
-            variant="subdued"
-            size="sm"
-            onClick={() => handleDecision('declined')}
-          >
-            {t('privacy.decline')}
-          </Button>
+          <div className="flex items-center gap-2">
+            <Button
+              type="button"
+              size="sm"
+              onClick={() => handleDecision('accepted')}
+            >
+              {t('privacy.accept')}
+            </Button>
+            <Button
+              type="button"
+              variant="subdued"
+              size="sm"
+              onClick={() => handleDecision('declined')}
+            >
+              {t('privacy.decline')}
+            </Button>
+          </div>
         </div>
       </div>
     </aside>
