@@ -2,7 +2,11 @@
 
 declare(strict_types=1);
 
+use App\Http\Controllers\Admin\AbandonedCartController;
 use App\Http\Controllers\Admin\BlogPostController;
+use App\Http\Controllers\Admin\CartFollowUpController;
+use App\Http\Controllers\Admin\OrderConfirmationController;
+use App\Http\Controllers\Admin\OrderContactAttemptController;
 use App\Http\Controllers\Admin\CollectionController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\FormSubmissionController;
@@ -153,4 +157,23 @@ Route::middleware('auth:sanctum')->prefix('admin')->as('admin.')->group(function
     Route::get('permissions', [PermissionController::class, 'index'])
         ->middleware('permission:roles.manage')
         ->name('permissions.index');
+
+    // Sales: abandoned carts (agent S1)
+    Route::get('abandoned-carts', [AbandonedCartController::class, 'index'])
+        ->middleware('permission:carts.view')
+        ->name('abandoned-carts.index');
+    Route::get('abandoned-carts/{cart}', [AbandonedCartController::class, 'show'])
+        ->middleware('permission:carts.view')
+        ->name('abandoned-carts.show');
+    Route::post('abandoned-carts/{cart}/follow-ups', [CartFollowUpController::class, 'store'])
+        ->middleware(['permission:carts.follow_up', 'throttle:60,1'])
+        ->name('abandoned-carts.follow-ups.store');
+
+    // Sales: cash-on-delivery confirmation queue (agent S2)
+    Route::get('order-confirmations', [OrderConfirmationController::class, 'index'])
+        ->middleware('permission:orders.confirm')
+        ->name('order-confirmations.index');
+    Route::post('orders/{order}/contact-attempts', [OrderContactAttemptController::class, 'store'])
+        ->middleware(['permission:orders.confirm', 'throttle:60,1'])
+        ->name('orders.contact-attempts.store');
 });

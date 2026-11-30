@@ -16,6 +16,8 @@ interface NavItem {
 const NAV_ITEMS: readonly NavItem[] = [
   { to: '/admin', labelKey: 'nav.dashboard', permission: 'dashboard.view', end: true },
   { to: '/admin/orders', labelKey: 'nav.orders', permission: 'orders.view' },
+  { to: '/admin/order-confirmations', labelKey: 'nav.orderConfirmations', permission: 'orders.confirm' },
+  { to: '/admin/abandoned-carts', labelKey: 'nav.abandonedCarts', permission: 'carts.view' },
   { to: '/admin/products', labelKey: 'nav.products', permission: 'products.view' },
   { to: '/admin/collections', labelKey: 'nav.collections', permission: 'collections.view' },
   { to: '/admin/reviews', labelKey: 'nav.reviews', permission: 'reviews.moderate' },

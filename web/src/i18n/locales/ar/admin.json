@@ -19,7 +19,9 @@
     "roles": "الأدوار والصلاحيات",
     "viewStorefront": "عرض المتجر",
     "openMenu": "فتح قائمة التنقل",
-    "closeMenu": "إغلاق قائمة التنقل"
+    "closeMenu": "إغلاق قائمة التنقل",
+    "orderConfirmations": "تأكيد طلبات الكاش",
+    "abandonedCarts": "السلات المتروكة"
   },
   "userMenu": {
     "signedInAs": "مسجل الدخول باسم",

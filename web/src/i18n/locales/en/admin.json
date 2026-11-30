@@ -19,7 +19,9 @@
     "roles": "Roles & Permissions",
     "viewStorefront": "View Storefront",
     "openMenu": "Open navigation menu",
-    "closeMenu": "Close navigation menu"
+    "closeMenu": "Close navigation menu",
+    "orderConfirmations": "COD Confirmations",
+    "abandonedCarts": "Abandoned Carts"
   },
   "userMenu": {
     "signedInAs": "Signed in as",

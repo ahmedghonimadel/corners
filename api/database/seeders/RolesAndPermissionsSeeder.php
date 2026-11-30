@@ -38,6 +38,9 @@ class RolesAndPermissionsSeeder extends Seeder
         'home.update',
         'orders.view',
         'orders.update',
+        'orders.confirm',
+        'carts.view',
+        'carts.follow_up',
         'forms.view',
         'forms.update',
         'users.view',
@@ -72,6 +75,9 @@ class RolesAndPermissionsSeeder extends Seeder
             'home.update',
             'orders.view',
             'orders.update',
+            'orders.confirm',
+            'carts.view',
+            'carts.follow_up',
             'forms.view',
             'forms.update',
             'users.view',
@@ -93,6 +99,18 @@ class RolesAndPermissionsSeeder extends Seeder
             'dashboard.view',
             'orders.view',
             'orders.update',
+            'orders.confirm',
+        ],
+        // Sales team: confirms COD orders and follows up abandoned carts and leads.
+        // No catalog, content, settings or user management.
+        'sales' => [
+            'dashboard.view',
+            'orders.view',
+            'orders.confirm',
+            'carts.view',
+            'carts.follow_up',
+            'forms.view',
+            'forms.update',
         ],
         'content-editor' => [
             'dashboard.view',
