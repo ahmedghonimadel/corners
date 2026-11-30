@@ -1,4 +1,14 @@
-// Placeholder: agent L2 replaces this with the leads board, list and detail routes.
+import { Route, Routes } from 'react-router'
+import { LeadCreateForm } from '../sales/leads/LeadCreateForm'
+import { LeadDetail } from '../sales/leads/LeadDetail'
+import { LeadsPipeline } from '../sales/leads/LeadsPipeline'
+
 export default function LeadsPage() {
-  return <p>Leads</p>
+  return (
+    <Routes>
+      <Route index element={<LeadsPipeline />} />
+      <Route path="new" element={<LeadCreateForm />} />
+      <Route path=":id" element={<LeadDetail />} />
+    </Routes>
+  )
 }

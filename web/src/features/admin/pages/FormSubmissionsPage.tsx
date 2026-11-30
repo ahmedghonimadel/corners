@@ -1,6 +1,10 @@
 import { useState } from 'react'
+import axios from 'axios'
 import { useTranslation } from 'react-i18next'
+import { useNavigate } from 'react-router'
 import { useMe } from '@/features/account/hooks'
+import { useLocale } from '@/lib/locale'
+import { useConvertSubmissionToLead } from '../api/salesLeads'
 import {
   useFormSubmissionsQuery,
   useUpdateFormSubmission,
@@ -31,6 +35,9 @@ const FORM_TYPES: FormSubmissionType[] = [
 
 export default function FormSubmissionsPage() {
   const { t } = useTranslation('admin')
+  const { t: tLeads } = useTranslation('admin-leads')
+  const { localizePath } = useLocale()
+  const navigate = useNavigate()
   const { data: user } = useMe()
   const { showToast } = useToast()
 
@@ -40,6 +47,7 @@ export default function FormSubmissionsPage() {
   const typeFilter = filters.type
   const handledFilter = filters.handled
   const [selected, setSelected] = useState<AdminFormSubmission | null>(null)
+  const [convertingId, setConvertingId] = useState<number | null>(null)
 
   const { data, isLoading } = useFormSubmissionsQuery({
     type: typeFilter,
@@ -48,7 +56,9 @@ export default function FormSubmissionsPage() {
     per_page: 20,
   })
   const updateSubmission = useUpdateFormSubmission()
+  const convertToLead = useConvertSubmissionToLead()
   const canUpdate = can(user, 'forms.update')
+  const canCreateLead = can(user, 'leads.create')
 
   const handleToggleHandled = async (item: AdminFormSubmission) => {
     try {
@@ -63,6 +73,28 @@ export default function FormSubmissionsPage() {
     } catch (error) {
       const parsed = extractApiError(error, t('common.errorGeneric'))
       showToast(parsed.message, 'error')
+    }
+  }
+
+  const handleCreateLead = async (item: AdminFormSubmission) => {
+    setConvertingId(item.id)
+    try {
+      const lead = await convertToLead.mutateAsync(item.id)
+      showToast(tLeads('fromSubmission.createdSuccess'), 'success')
+      navigate(localizePath(`/admin/leads/${lead.id}`))
+    } catch (error) {
+      if (axios.isAxiosError(error) && error.response?.status === 409) {
+        const existingLeadId = (error.response.data as { lead_id?: number } | undefined)?.lead_id
+        if (existingLeadId) {
+          showToast(tLeads('fromSubmission.alreadyExists'), 'info')
+          navigate(localizePath(`/admin/leads/${existingLeadId}`))
+          return
+        }
+      }
+      const parsed = extractApiError(error, t('common.errorGeneric'))
+      showToast(parsed.message, 'error')
+    } finally {
+      setConvertingId(null)
     }
   }
 
@@ -172,6 +204,18 @@ export default function FormSubmissionsPage() {
                                 {isHandled ? t('forms.markUnhandled') : t('forms.markHandled')}
                               </AdminButton>
                             ) : null}
+                            {canCreateLead ? (
+                              <AdminButton
+                                variant="primary"
+                                size="sm"
+                                disabled={convertingId === item.id}
+                                onClick={() => handleCreateLead(item)}
+                              >
+                                {convertingId === item.id
+                                  ? tLeads('fromSubmission.creating')
+                                  : tLeads('fromSubmission.createLead')}
+                              </AdminButton>
+                            ) : null}
                           </div>
                         </td>
                       </tr>
@@ -246,6 +290,17 @@ export default function FormSubmissionsPage() {
             </div>
 
             <div className="flex items-center justify-end gap-2 border-t border-neutral-200 px-6 py-4">
+              {canCreateLead ? (
+                <AdminButton
+                  variant="primary"
+                  disabled={convertingId === selected.id}
+                  onClick={() => handleCreateLead(selected)}
+                >
+                  {convertingId === selected.id
+                    ? tLeads('fromSubmission.creating')
+                    : tLeads('fromSubmission.createLead')}
+                </AdminButton>
+              ) : null}
               {canUpdate ? (
                 <AdminButton
                   variant="secondary"

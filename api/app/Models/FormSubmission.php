@@ -9,6 +9,7 @@ use Database\Factories\FormSubmissionFactory;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\HasOne;
 
 class FormSubmission extends Model
 {
@@ -39,6 +40,11 @@ class FormSubmission extends Model
             'payload' => 'array',
             'handled_at' => 'datetime',
         ];
+    }
+
+    public function lead(): HasOne
+    {
+        return $this->hasOne(Lead::class);
     }
 
     public function scopeUnhandled(Builder $query): Builder

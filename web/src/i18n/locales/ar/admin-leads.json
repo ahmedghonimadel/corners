@@ -1,0 +1,191 @@
+{
+  "title": "سجل العملاء المحتملين",
+  "subtitle": "متابعة استفسارات العملاء من أول تواصل حتى إتمام الطلب",
+  "view": {
+    "label": "طريقة العرض",
+    "board": "لوحة",
+    "list": "قائمة"
+  },
+  "summary": {
+    "overdue": "متأخرة",
+    "dueToday": "مستحقة اليوم",
+    "wonThisMonth": "تم كسبها هذا الشهر",
+    "leadsCount": "{{count}} عملاء",
+    "leadsCountSingle": "عميل واحد"
+  },
+  "statuses": {
+    "new": "جديد",
+    "contacted": "تم التواصل",
+    "qualified": "مؤهل",
+    "quoted": "تم إرسال عرض سعر",
+    "won": "تم الكسب",
+    "lost": "مفقود"
+  },
+  "sources": {
+    "contact_form": "نموذج التواصل",
+    "whatsapp": "واتساب",
+    "instagram": "إنستغرام",
+    "phone": "هاتف",
+    "walk_in": "زيارة المعرض",
+    "referral": "توصية",
+    "other": "أخرى"
+  },
+  "activityTypes": {
+    "note": "ملاحظة",
+    "call": "مكالمة",
+    "whatsapp": "واتساب",
+    "email": "بريد إلكتروني",
+    "meeting": "اجتماع",
+    "status_change": "تغيير الحالة",
+    "assignment": "تعيين المسؤول"
+  },
+  "filters": {
+    "searchPlaceholder": "ابحث بالاسم أو الهاتف أو البريد الإلكتروني...",
+    "statusLabel": "الحالة",
+    "allStatuses": "كل الحالات",
+    "sourceLabel": "المصدر",
+    "allSources": "كل المصادر",
+    "assigneeLabel": "المسؤول",
+    "allAssignees": "كل المسؤولين",
+    "me": "المعيّنة لي",
+    "unassigned": "غير معيّن",
+    "overdueOnly": "المتأخرة فقط",
+    "sortLabel": "الترتيب حسب",
+    "sorts": {
+      "-created_at": "الأحدث أولاً",
+      "next_follow_up": "المتابعة القادمة",
+      "-estimated_value": "الأعلى قيمة"
+    }
+  },
+  "board": {
+    "emptyColumn": "لا يوجد عملاء في هذه المرحلة"
+  },
+  "table": {
+    "lead": "العميل المحتمل",
+    "source": "المصدر",
+    "status": "الحالة",
+    "interest": "الاهتمام",
+    "value": "القيمة المتوقعة",
+    "assignee": "المسؤول",
+    "nextFollowUp": "المتابعة القادمة",
+    "actions": "الإجراءات",
+    "noFollowUp": "غير مجدولة",
+    "overdue": "متأخر"
+  },
+  "card": {
+    "changeStatus": "تغيير حالة {{name}}",
+    "nextFollowUp": "متابعة",
+    "unassigned": "غير معيّن"
+  },
+  "actions": {
+    "newLead": "عميل محتمل جديد",
+    "viewDetails": "عرض",
+    "back": "العودة إلى العملاء المحتملين",
+    "save": "حفظ التغييرات",
+    "saving": "جاري الحفظ...",
+    "create": "إنشاء عميل محتمل",
+    "creating": "جاري الإنشاء...",
+    "delete": "حذف العميل",
+    "deleting": "جاري الحذف...",
+    "assignToMe": "تعيين لي",
+    "unassign": "إلغاء التعيين",
+    "whatsapp": "واتساب",
+    "call": "اتصال",
+    "noPhoneTooltip": "يلزم توفر رقم هاتف صالح للعميل"
+  },
+  "whatsapp": {
+    "message": "مرحباً {{name}}، شكراً لتواصلك مع شغف هوم. نتابع معك بخصوص استفسارك!"
+  },
+  "lostDialog": {
+    "title": "تحديد العميل كمفقود",
+    "subtitle": "يرجى تسجيل سبب فقدان العميل {{name}}.",
+    "reasonLabel": "سبب الفقدان",
+    "reasonPlaceholder": "مثال: الميزانية غير مناسبة، اختار متجراً آخر، لا يوجد رد...",
+    "reasonRequired": "سبب الفقدان مطلوب.",
+    "submit": "تأكيد الفقدان",
+    "submitting": "جاري الحفظ...",
+    "cancel": "إلغاء"
+  },
+  "wonDialog": {
+    "title": "تحديد العميل كمكتسب",
+    "subtitle": "يمكنك ربط رقم الطلب الناتج للعميل {{name}} (اختياري).",
+    "orderNumberLabel": "رقم الطلب (اختياري)",
+    "orderNumberPlaceholder": "مثال: SH-100001",
+    "orderNumberHint": "اتركه فارغاً إذا لم يتم إنشاء الطلب بعد.",
+    "submit": "تأكيد الكسب",
+    "submitting": "جاري الحفظ...",
+    "cancel": "إلغاء"
+  },
+  "detail": {
+    "notFound": "العميل المحتمل غير موجود أو لا تملك صلاحية الوصول إليه.",
+    "infoTitle": "بيانات العميل المحتمل",
+    "linkedTitle": "السجلات المرتبطة",
+    "orderLabel": "الطلب",
+    "formSubmissionLabel": "رسالة النموذج",
+    "formSubmissionRef": "رسالة رقم #{{id}}",
+    "createdAt": "تاريخ الإنشاء",
+    "updatedAt": "آخر تحديث",
+    "lastActivity": "آخر نشاط",
+    "lostReasonLabel": "سبب الفقدان",
+    "assigneeLabel": "المسؤول",
+    "statusLabel": "الحالة",
+    "timelineTitle": "سجل الأنشطة",
+    "noActivities": "لم يتم تسجيل أي أنشطة بعد.",
+    "addActivityTitle": "إضافة نشاط",
+    "activityTypeLabel": "النوع",
+    "activityBodyLabel": "التفاصيل",
+    "activityBodyPlaceholder": "لخّص المكالمة أو محادثة الواتساب أو الاجتماع أو الملاحظة...",
+    "activityBodyRequired": "نص النشاط مطلوب.",
+    "activityFollowUpLabel": "المتابعة القادمة (اختياري)",
+    "addActivitySubmit": "تسجيل النشاط",
+    "addingActivity": "جاري التسجيل...",
+    "activityAddedToast": "تم تسجيل النشاط.",
+    "statusUpdatedToast": "تم تحديث حالة العميل.",
+    "assigneeUpdatedToast": "تم تحديث المسؤول عن العميل.",
+    "updatedToast": "تم تحديث بيانات العميل.",
+    "deletedToast": "تم حذف العميل المحتمل.",
+    "deleteConfirmTitle": "حذف العميل المحتمل",
+    "deleteConfirmMessage": "هل أنت متأكد من حذف \"{{name}}\"؟",
+    "systemStatusChange": "تغيرت الحالة من {{from}} إلى {{to}}",
+    "systemAssignment": "تغير المسؤول من {{from}} إلى {{to}}",
+    "systemStaff": "بواسطة {{name}}",
+    "overdueBadge": "متأخر"
+  },
+  "fields": {
+    "name": "الاسم",
+    "namePlaceholder": "الاسم الكامل للعميل",
+    "phone": "رقم الهاتف",
+    "phonePlaceholder": "+971501234567",
+    "email": "البريد الإلكتروني",
+    "emailPlaceholder": "customer@example.com",
+    "source": "المصدر",
+    "interest": "الاهتمام / الملاحظات",
+    "interestPlaceholder": "المنتجات أو المتطلبات التي استفسر عنها العميل...",
+    "estimatedValue": "القيمة المتوقعة (د.إ)",
+    "estimatedValuePlaceholder": "0.00",
+    "estimatedValueHint": "يُحفظ كـ {{fils}} فلس",
+    "nextFollowUp": "موعد المتابعة القادمة",
+    "assignee": "المسؤول"
+  },
+  "create": {
+    "title": "عميل محتمل جديد",
+    "subtitle": "إضافة عميل محتمل جديد إلى مسار المبيعات",
+    "submit": "إنشاء عميل محتمل",
+    "submitting": "جاري الإنشاء...",
+    "successToast": "تم إنشاء العميل المحتمل.",
+    "phoneOrEmailHint": "أدخل رقم الهاتف أو البريد الإلكتروني."
+  },
+  "fromSubmission": {
+    "createLead": "إنشاء عميل محتمل",
+    "creating": "جاري الإنشاء...",
+    "createdSuccess": "تم إنشاء العميل المحتمل من الرسالة.",
+    "alreadyExists": "يوجد عميل محتمل مرتبط بهذه الرسالة بالفعل."
+  },
+  "common": {
+    "loading": "جاري التحميل...",
+    "noResults": "لا يوجد عملاء محتملون.",
+    "errorGeneric": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+    "notSet": "—",
+    "unassigned": "غير معيّن"
+  }
+}

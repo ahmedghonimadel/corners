@@ -1,0 +1,191 @@
+{
+  "title": "Leads Pipeline",
+  "subtitle": "Track customer inquiries from first contact to closed order",
+  "view": {
+    "label": "Pipeline view",
+    "board": "Board",
+    "list": "List"
+  },
+  "summary": {
+    "overdue": "Overdue",
+    "dueToday": "Due today",
+    "wonThisMonth": "Won this month",
+    "leadsCount": "{{count}} leads",
+    "leadsCountSingle": "1 lead"
+  },
+  "statuses": {
+    "new": "New",
+    "contacted": "Contacted",
+    "qualified": "Qualified",
+    "quoted": "Quoted",
+    "won": "Won",
+    "lost": "Lost"
+  },
+  "sources": {
+    "contact_form": "Contact Form",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "phone": "Phone",
+    "walk_in": "Showroom",
+    "referral": "Referral",
+    "other": "Other"
+  },
+  "activityTypes": {
+    "note": "Note",
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "meeting": "Meeting",
+    "status_change": "Status Change",
+    "assignment": "Assignment"
+  },
+  "filters": {
+    "searchPlaceholder": "Search by name, phone, or email...",
+    "statusLabel": "Status",
+    "allStatuses": "All statuses",
+    "sourceLabel": "Source",
+    "allSources": "All sources",
+    "assigneeLabel": "Assignee",
+    "allAssignees": "All assignees",
+    "me": "Assigned to me",
+    "unassigned": "Unassigned",
+    "overdueOnly": "Overdue only",
+    "sortLabel": "Sort by",
+    "sorts": {
+      "-created_at": "Newest first",
+      "next_follow_up": "Next follow-up",
+      "-estimated_value": "Highest value"
+    }
+  },
+  "board": {
+    "emptyColumn": "No leads in this stage"
+  },
+  "table": {
+    "lead": "Lead",
+    "source": "Source",
+    "status": "Status",
+    "interest": "Interest",
+    "value": "Est. Value",
+    "assignee": "Assignee",
+    "nextFollowUp": "Next Follow-up",
+    "actions": "Actions",
+    "noFollowUp": "Not scheduled",
+    "overdue": "Overdue"
+  },
+  "card": {
+    "changeStatus": "Change status for {{name}}",
+    "nextFollowUp": "Follow-up",
+    "unassigned": "Unassigned"
+  },
+  "actions": {
+    "newLead": "New Lead",
+    "viewDetails": "View",
+    "back": "Back to Leads",
+    "save": "Save Changes",
+    "saving": "Saving...",
+    "create": "Create Lead",
+    "creating": "Creating...",
+    "delete": "Delete Lead",
+    "deleting": "Deleting...",
+    "assignToMe": "Assign to me",
+    "unassign": "Unassign",
+    "whatsapp": "WhatsApp",
+    "call": "Call",
+    "noPhoneTooltip": "Valid customer phone number is required"
+  },
+  "whatsapp": {
+    "message": "Hello {{name}}, thank you for contacting Shaghaf Home. Following up regarding your inquiry!"
+  },
+  "lostDialog": {
+    "title": "Mark Lead as Lost",
+    "subtitle": "Please record why {{name}} was marked as lost.",
+    "reasonLabel": "Lost reason",
+    "reasonPlaceholder": "e.g. Budget mismatch, chose another vendor, no response...",
+    "reasonRequired": "Lost reason is required.",
+    "submit": "Confirm Lost",
+    "submitting": "Saving...",
+    "cancel": "Cancel"
+  },
+  "wonDialog": {
+    "title": "Mark Lead as Won",
+    "subtitle": "Optionally link the resulting order number for {{name}}.",
+    "orderNumberLabel": "Order number (optional)",
+    "orderNumberPlaceholder": "e.g. SH-100001",
+    "orderNumberHint": "Leave blank if the order has not been placed yet.",
+    "submit": "Confirm Won",
+    "submitting": "Saving...",
+    "cancel": "Cancel"
+  },
+  "detail": {
+    "notFound": "Lead not found or you do not have access to view it.",
+    "infoTitle": "Lead Details",
+    "linkedTitle": "Linked Records",
+    "orderLabel": "Order",
+    "formSubmissionLabel": "Form Submission",
+    "formSubmissionRef": "Submission #{{id}}",
+    "createdAt": "Created",
+    "updatedAt": "Updated",
+    "lastActivity": "Last activity",
+    "lostReasonLabel": "Lost reason",
+    "assigneeLabel": "Assignee",
+    "statusLabel": "Status",
+    "timelineTitle": "Activity Timeline",
+    "noActivities": "No activity logged yet.",
+    "addActivityTitle": "Add Activity",
+    "activityTypeLabel": "Type",
+    "activityBodyLabel": "Notes",
+    "activityBodyPlaceholder": "Summarize the call, WhatsApp chat, meeting, or note...",
+    "activityBodyRequired": "Activity note is required.",
+    "activityFollowUpLabel": "Next follow-up (optional)",
+    "addActivitySubmit": "Log Activity",
+    "addingActivity": "Logging...",
+    "activityAddedToast": "Activity logged.",
+    "statusUpdatedToast": "Lead status updated.",
+    "assigneeUpdatedToast": "Lead assignee updated.",
+    "updatedToast": "Lead updated.",
+    "deletedToast": "Lead deleted.",
+    "deleteConfirmTitle": "Delete Lead",
+    "deleteConfirmMessage": "Are you sure you want to delete \"{{name}}\"? This action can be reversed only by an administrator.",
+    "systemStatusChange": "Status changed from {{from}} to {{to}}",
+    "systemAssignment": "Assignee changed from {{from}} to {{to}}",
+    "systemStaff": "By {{name}}",
+    "overdueBadge": "Overdue"
+  },
+  "fields": {
+    "name": "Name",
+    "namePlaceholder": "Customer full name",
+    "phone": "Phone",
+    "phonePlaceholder": "+971501234567",
+    "email": "Email",
+    "emailPlaceholder": "customer@example.com",
+    "source": "Source",
+    "interest": "Interest / Notes",
+    "interestPlaceholder": "Products or requirements the customer asked about...",
+    "estimatedValue": "Estimated Value (AED)",
+    "estimatedValuePlaceholder": "0.00",
+    "estimatedValueHint": "Stored as {{fils}} fils",
+    "nextFollowUp": "Next Follow-up",
+    "assignee": "Assignee"
+  },
+  "create": {
+    "title": "New Lead",
+    "subtitle": "Add a prospective customer to the sales pipeline",
+    "submit": "Create Lead",
+    "submitting": "Creating...",
+    "successToast": "Lead created.",
+    "phoneOrEmailHint": "Provide a phone number or an email address."
+  },
+  "fromSubmission": {
+    "createLead": "Create lead",
+    "creating": "Creating...",
+    "createdSuccess": "Lead created from submission.",
+    "alreadyExists": "A lead already exists for this submission."
+  },
+  "common": {
+    "loading": "Loading...",
+    "noResults": "No leads found.",
+    "errorGeneric": "Something went wrong. Please try again.",
+    "notSet": "—",
+    "unassigned": "Unassigned"
+  }
+}
