@@ -1,0 +1,674 @@
+[
+  {
+    "type": "slideshow",
+    "position": 0,
+    "is_visible": true,
+    "settings": {
+      "slides": [
+        {
+          "image": "/cdn/shop/files/2E3A6314-046C-44DB-B9A1-43429C597A4C.gif",
+          "mobile_image": "/cdn/shop/files/BA798987-835C-4056-8538-4C7243055EE7.gif",
+          "heading": {
+            "en": "",
+            "ar": ""
+          },
+          "subheading": {
+            "en": "",
+            "ar": ""
+          },
+          "button_text": {
+            "en": "",
+            "ar": ""
+          },
+          "button_url": "/collections"
+        },
+        {
+          "image": "/cdn/shop/files/2800_by_1280_1.jpg",
+          "mobile_image": "/cdn/shop/files/1280_by_1920_1.jpg",
+          "heading": {
+            "en": "Simple touches that complete your interiors beautifully.",
+            "ar": "Simple touches that complete your interiors beautifully."
+          },
+          "subheading": {
+            "en": "Modern Minimal Details Make the Home",
+            "ar": "Modern Minimal Details Make the Home"
+          },
+          "button_text": {
+            "en": "SHOP ACCESSORIES",
+            "ar": "SHOP ACCESSORIES"
+          },
+          "button_url": "/collections/accessories-1"
+        },
+        {
+          "image": "/cdn/shop/files/2800_by_1280_3.jpg",
+          "mobile_image": "/cdn/shop/files/1280_by_1920_3.jpg",
+          "heading": {
+            "en": "Elevate Your Everyday Living",
+            "ar": "Elevate Your Everyday Living"
+          },
+          "subheading": {
+            "en": "Transform your House Into a Space You Love",
+            "ar": "Transform your House Into a Space You Love"
+          },
+          "button_text": {
+            "en": "Shop Now",
+            "ar": "Shop Now"
+          },
+          "button_url": "/collections"
+        },
+        {
+          "image": "/cdn/shop/files/2800_by_1280_4.jpg",
+          "mobile_image": "/cdn/shop/files/1280_by_1920_4.jpg",
+          "heading": {
+            "en": "Discover our exclusive Mirrors Collection",
+            "ar": "Discover our exclusive Mirrors Collection"
+          },
+          "subheading": {
+            "en": "Modern Minimal Reflect Your Style",
+            "ar": "Modern Minimal Reflect Your Style"
+          },
+          "button_text": {
+            "en": "Shop Mirrors",
+            "ar": "Shop Mirrors"
+          },
+          "button_url": "/collections/accessories"
+        },
+        {
+          "image": "/cdn/shop/files/2800_by_1280_2.jpg",
+          "mobile_image": "/cdn/shop/files/1280_by_1920_2.jpg",
+          "heading": {
+            "en": "Sleek Designs for Modern Living, Day & Night.",
+            "ar": "Sleek Designs for Modern Living, Day & Night."
+          },
+          "subheading": {
+            "en": "Luxury tone Illuminate with Timeless Elegance",
+            "ar": "Luxury tone Illuminate with Timeless Elegance"
+          },
+          "button_text": {
+            "en": "SHOP LIGHTING",
+            "ar": "SHOP LIGHTING"
+          },
+          "button_url": "/collections/lighting"
+        }
+      ]
+    }
+  },
+  {
+    "type": "collection_list",
+    "position": 1,
+    "is_visible": true,
+    "settings": {
+      "title": {
+        "en": "Shop by Category",
+        "ar": "Shop by Category"
+      },
+      "view_all_text": {
+        "en": "View all",
+        "ar": "View all"
+      },
+      "view_all_url": "/collections",
+      "collection_handles": [
+        "lighting",
+        "accessories",
+        "tables",
+        "dresser-makeup-tables",
+        "accessories-1",
+        "wall-art-and-accessories",
+        "sculptures",
+        "vases",
+        "chairs",
+        "dried-flowers-and-artificial-plant",
+        "new-arrivals",
+        "frontpage"
+      ]
+    }
+  },
+  {
+    "type": "featured_collection",
+    "position": 2,
+    "is_visible": true,
+    "settings": {
+      "title": {
+        "en": "Fresh Arrivals",
+        "ar": "Fresh Arrivals"
+      },
+      "subheading": {
+        "en": "What's new at SHAGHAF HOME",
+        "ar": "What's new at SHAGHAF HOME"
+      },
+      "collection_handle": "new-arrivals",
+      "limit": 20,
+      "view_all_text": {
+        "en": "View all",
+        "ar": "View all"
+      },
+      "view_all_url": "/collections/new-arrivals"
+    }
+  },
+  {
+    "type": "featured_collection",
+    "position": 3,
+    "is_visible": true,
+    "settings": {
+      "title": {
+        "en": "Best Sellers",
+        "ar": "Best Sellers"
+      },
+      "subheading": {
+        "en": "",
+        "ar": ""
+      },
+      "collection_handle": "frontpage",
+      "limit": 50,
+      "view_all_text": {
+        "en": "View all",
+        "ar": "View all"
+      },
+      "view_all_url": "/collections/frontpage"
+    }
+  },
+  {
+    "type": "rich_text",
+    "position": 4,
+    "is_visible": false,
+    "settings": {
+      "heading": {
+        "en": "",
+        "ar": ""
+      },
+      "text": {
+        "en": "",
+        "ar": ""
+      },
+      "button_text": {
+        "en": "",
+        "ar": ""
+      },
+      "button_url": ""
+    }
+  },
+  {
+    "type": "scrolling_text",
+    "position": 5,
+    "is_visible": true,
+    "settings": {
+      "items": [
+        {
+          "en": "FREE SHIPPING on all orders",
+          "ar": "FREE SHIPPING on all orders"
+        }
+      ]
+    }
+  },
+  {
+    "type": "rich_text",
+    "position": 6,
+    "is_visible": false,
+    "settings": {
+      "heading": {
+        "en": "",
+        "ar": ""
+      },
+      "text": {
+        "en": "",
+        "ar": ""
+      },
+      "button_text": {
+        "en": "",
+        "ar": ""
+      },
+      "button_url": ""
+    }
+  },
+  {
+    "type": "hot_spots",
+    "position": 7,
+    "is_visible": true,
+    "settings": {
+      "image": "/cdn/shop/files/designer-glass-coffee-table-set-handcrafted-tempered-glass-design-4897141_bf18a21f-08f3-4c45-9905-73bc05aeae90.png",
+      "heading": {
+        "en": "",
+        "ar": ""
+      },
+      "spots": [
+        {
+          "x": 16,
+          "y": 59,
+          "product_handle": null,
+          "title": {
+            "en": "Verde Side Table",
+            "ar": "Verde Side Table"
+          },
+          "text": {
+            "en": "A sleek green table that brings a fresh pop of color and elegance to any room. Perfect as a statement piece or a functional accent by your couch or bed.",
+            "ar": "A sleek green table that brings a fresh pop of color and elegance to any room. Perfect as a statement piece or a functional accent by your couch or bed."
+          }
+        },
+        {
+          "x": 62,
+          "y": 21,
+          "product_handle": null,
+          "title": {
+            "en": "Luxe Haven Couch",
+            "ar": "Luxe Haven Couch"
+          },
+          "text": {
+            "en": "Designed for comfort and sophistication, this couch combines plush seating with timeless style. A centerpiece that makes every living room feel inviting and complete.",
+            "ar": "Designed for comfort and sophistication, this couch combines plush seating with timeless style. A centerpiece that makes every living room feel inviting and complete."
+          }
+        },
+        {
+          "x": 70,
+          "y": 75,
+          "product_handle": null,
+          "title": {
+            "en": "Brown Accent Table",
+            "ar": "Brown Accent Table"
+          },
+          "text": {
+            "en": "Bold and vibrant, this brown table adds instant warmth and character to your living space. Compact yet eye-catching, it’s the perfect spot for décor or your morning coffee.",
+            "ar": "Bold and vibrant, this brown table adds instant warmth and character to your living space. Compact yet eye-catching, it’s the perfect spot for décor or your morning coffee."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "shop_the_look",
+    "position": 8,
+    "is_visible": true,
+    "settings": {
+      "heading": {
+        "en": "Tap & Shop",
+        "ar": "Tap & Shop"
+      },
+      "looks": [
+        {
+          "image": "/cdn/shop/files/modern-ceramic-dining-table-with-natural-wood-base-available-in-2-sizes-135903.jpg",
+          "spots": [
+            {
+              "x": 51,
+              "y": 68,
+              "product_handle": "dining"
+            },
+            {
+              "x": 51,
+              "y": 68,
+              "product_handle": "arlo-boucle-accent-chair-solid-wood-frame"
+            },
+            {
+              "x": 51,
+              "y": 68,
+              "product_handle": "white-silk-pendant-lamp"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "type": "featured_collection",
+    "position": 9,
+    "is_visible": true,
+    "settings": {
+      "title": {
+        "en": "Coffee Tables",
+        "ar": "Coffee Tables"
+      },
+      "subheading": {
+        "en": "",
+        "ar": ""
+      },
+      "collection_handle": "coffee-tables",
+      "limit": 6,
+      "view_all_text": {
+        "en": "View all",
+        "ar": "View all"
+      },
+      "view_all_url": "/collections/coffee-tables"
+    }
+  },
+  {
+    "type": "featured_collection",
+    "position": 10,
+    "is_visible": true,
+    "settings": {
+      "title": {
+        "en": "Mirrors",
+        "ar": "Mirrors"
+      },
+      "subheading": {
+        "en": "",
+        "ar": ""
+      },
+      "collection_handle": "accessories",
+      "limit": 6,
+      "view_all_text": {
+        "en": "View all",
+        "ar": "View all"
+      },
+      "view_all_url": "/collections/accessories"
+    }
+  },
+  {
+    "type": "featured_collection",
+    "position": 11,
+    "is_visible": true,
+    "settings": {
+      "title": {
+        "en": "Table Lamps",
+        "ar": "Table Lamps"
+      },
+      "subheading": {
+        "en": "",
+        "ar": ""
+      },
+      "collection_handle": "table-and-beside-bed-lamps",
+      "limit": 6,
+      "view_all_text": {
+        "en": "View all",
+        "ar": "View all"
+      },
+      "view_all_url": "/collections/table-and-beside-bed-lamps"
+    }
+  },
+  {
+    "type": "featured_collection",
+    "position": 12,
+    "is_visible": true,
+    "settings": {
+      "title": {
+        "en": "Ceiling Lights",
+        "ar": "Ceiling Lights"
+      },
+      "subheading": {
+        "en": "",
+        "ar": ""
+      },
+      "collection_handle": "ceiling-lights",
+      "limit": 6,
+      "view_all_text": {
+        "en": "View all",
+        "ar": "View all"
+      },
+      "view_all_url": "/collections/ceiling-lights"
+    }
+  },
+  {
+    "type": "featured_collection",
+    "position": 13,
+    "is_visible": true,
+    "settings": {
+      "title": {
+        "en": "Sculptures",
+        "ar": "Sculptures"
+      },
+      "subheading": {
+        "en": "",
+        "ar": ""
+      },
+      "collection_handle": "sculptures",
+      "limit": 6,
+      "view_all_text": {
+        "en": "View all",
+        "ar": "View all"
+      },
+      "view_all_url": "/collections/sculptures"
+    }
+  },
+  {
+    "type": "featured_collection",
+    "position": 14,
+    "is_visible": true,
+    "settings": {
+      "title": {
+        "en": "Home Decor Accessories",
+        "ar": "Home Decor Accessories"
+      },
+      "subheading": {
+        "en": "",
+        "ar": ""
+      },
+      "collection_handle": "accessories-1",
+      "limit": 6,
+      "view_all_text": {
+        "en": "View all",
+        "ar": "View all"
+      },
+      "view_all_url": "/collections/accessories-1"
+    }
+  },
+  {
+    "type": "featured_collection",
+    "position": 15,
+    "is_visible": true,
+    "settings": {
+      "title": {
+        "en": "Wall Decor & Clocks",
+        "ar": "Wall Decor & Clocks"
+      },
+      "subheading": {
+        "en": "",
+        "ar": ""
+      },
+      "collection_handle": "wall-art-and-accessories",
+      "limit": 6,
+      "view_all_text": {
+        "en": "View all",
+        "ar": "View all"
+      },
+      "view_all_url": "/collections/wall-art-and-accessories"
+    }
+  },
+  {
+    "type": "featured_collection",
+    "position": 16,
+    "is_visible": true,
+    "settings": {
+      "title": {
+        "en": "Artificial Plants",
+        "ar": "Artificial Plants"
+      },
+      "subheading": {
+        "en": "",
+        "ar": ""
+      },
+      "collection_handle": "dried-flowers-and-artificial-plant",
+      "limit": 6,
+      "view_all_text": {
+        "en": "View all",
+        "ar": "View all"
+      },
+      "view_all_url": "/collections/dried-flowers-and-artificial-plant"
+    }
+  },
+  {
+    "type": "rich_text",
+    "position": 17,
+    "is_visible": true,
+    "settings": {
+      "heading": {
+        "en": "Let customers speak for us",
+        "ar": "Let customers speak for us"
+      },
+      "text": {
+        "en": "<p>Rated <strong>4.82 / 5</strong> from <strong>131 verified customer reviews</strong>.</p>",
+        "ar": "<p>تقييم <strong>4.82 / 5</strong> من <strong>131 تقييم عملاء</strong>.</p>"
+      },
+      "button_text": {
+        "en": "Read all reviews",
+        "ar": "اقرأ جميع التقييمات"
+      },
+      "button_url": "/pages/customer-reviews-and-images",
+      "rating_average": 4.82,
+      "rating_count": 131
+    }
+  },
+  {
+    "type": "rich_text",
+    "position": 18,
+    "is_visible": false,
+    "settings": {
+      "heading": {
+        "en": "Follow us on Instagram",
+        "ar": "تابعونا على إنستغرام"
+      },
+      "text": {
+        "en": "<p>@shaghaf.home</p>",
+        "ar": "<p>@shaghaf.home</p>"
+      },
+      "button_text": {
+        "en": "Visit Instagram",
+        "ar": "زيارة إنستغرام"
+      },
+      "button_url": "https://instagram.com/shaghaf.home?igshid=NTc4MTIwNjQ2YQ=="
+    }
+  },
+  {
+    "type": "images_with_text_scrolling",
+    "position": 19,
+    "is_visible": true,
+    "settings": {
+      "items": [
+        {
+          "image": "/cdn/shop/files/IMG_4866.jpg",
+          "heading": {
+            "en": "Crafted to Match Your Lifestyle",
+            "ar": "Crafted to Match Your Lifestyle"
+          },
+          "text": {
+            "en": "Whether you want modern elegance or cozy charm, Shaghaf Home helps you express your taste effortlessly.",
+            "ar": "Whether you want modern elegance or cozy charm, Shaghaf Home helps you express your taste effortlessly."
+          }
+        },
+        {
+          "image": "/cdn/shop/files/44439AD3-A407-4473-ACC9-A8507C3F8EC9.png",
+          "heading": {
+            "en": "Decor That Starts Conversations",
+            "ar": "Decor That Starts Conversations"
+          },
+          "text": {
+            "en": "Our products are more than beautiful, they’re memorable. Guests won’t just notice them; they’ll ask about them.",
+            "ar": "Our products are more than beautiful, they’re memorable. Guests won’t just notice them; they’ll ask about them."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "type": "revealed_image_on_scroll",
+    "position": 20,
+    "is_visible": true,
+    "settings": {
+      "image": "/cdn/shop/files/convertible-boucle-single-sofa-bed-modern-minimalist-comfort-9085263.jpg",
+      "mobile_image": "/cdn/shop/files/wabi-sabi-style-floor-lamp-721946.jpg",
+      "heading": {
+        "en": "Where Every Corner Tells a Story",
+        "ar": "Where Every Corner Tells a Story"
+      },
+      "text": {
+        "en": "",
+        "ar": ""
+      },
+      "button_text": {
+        "en": "",
+        "ar": ""
+      },
+      "button_url": "/collections"
+    }
+  },
+  {
+    "type": "blog_posts",
+    "position": 21,
+    "is_visible": true,
+    "settings": {
+      "title": {
+        "en": "Blog posts",
+        "ar": "Blog posts"
+      },
+      "limit": 3,
+      "view_all_text": {
+        "en": "View all",
+        "ar": "View all"
+      },
+      "view_all_url": "/blogs/news"
+    }
+  },
+  {
+    "type": "faq",
+    "position": 22,
+    "is_visible": true,
+    "settings": {
+      "title": {
+        "en": "Most Asked Questions",
+        "ar": "Most Asked Questions"
+      },
+      "subheading": {
+        "en": "",
+        "ar": ""
+      },
+      "items": [
+        {
+          "question": {
+            "en": "What makes Shaghaf Home different from other decor stores?",
+            "ar": "What makes Shaghaf Home different from other decor stores?"
+          },
+          "answer": {
+            "en": "At Shaghaf Home, we help you create a space that feels like you. Our collections are carefully curated to combine elegance, quality, and affordability, so you get pieces that last and make an impact.",
+            "ar": "At Shaghaf Home, we help you create a space that feels like you. Our collections are carefully curated to combine elegance, quality, and affordability, so you get pieces that last and make an impact."
+          }
+        },
+        {
+          "question": {
+            "en": "Are your products durable and high quality?",
+            "ar": "Are your products durable and high quality?"
+          },
+          "answer": {
+            "en": "Absolutely. Every piece in our collection is chosen for both style and durability. From sturdy tables to long-lasting lighting fixtures, we ensure our products serve you beautifully for years.",
+            "ar": "Absolutely. Every piece in our collection is chosen for both style and durability. From sturdy tables to long-lasting lighting fixtures, we ensure our products serve you beautifully for years."
+          }
+        },
+        {
+          "question": {
+            "en": "Do you offer free delivery?",
+            "ar": "Do you offer free delivery?"
+          },
+          "answer": {
+            "en": "Yes, we offer free delivery all over UAE.",
+            "ar": "Yes, we offer free delivery all over UAE."
+          }
+        },
+        {
+          "question": {
+            "en": "Do you offer COD cash on delivery payment",
+            "ar": "Do you offer COD cash on delivery payment"
+          },
+          "answer": {
+            "en": "Absolutely :)",
+            "ar": "Absolutely :)"
+          }
+        },
+        {
+          "question": {
+            "en": "How do I know which piece fits best in my home?",
+            "ar": "How do I know which piece fits best in my home?"
+          },
+          "answer": {
+            "en": "Each product comes with detailed measurements and styling suggestions. If you’re unsure, our team can help guide you in choosing the perfect piece.",
+            "ar": "Each product comes with detailed measurements and styling suggestions. If you’re unsure, our team can help guide you in choosing the perfect piece."
+          }
+        },
+        {
+          "question": {
+            "en": "Can I buy gifts from Shaghaf Home?",
+            "ar": "Can I buy gifts from Shaghaf Home?"
+          },
+          "answer": {
+            "en": "Definitely. Our products make thoughtful, stylish gifts for housewarmings, weddings, and special occasions.",
+            "ar": "Definitely. Our products make thoughtful, stylish gifts for housewarmings, weddings, and special occasions."
+          }
+        }
+      ]
+    }
+  }
+]

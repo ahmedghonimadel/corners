@@ -1,3 +1,4 @@
 /web/public/cdn/
 node_modules/
 .env
+/.claude/agent-logs/

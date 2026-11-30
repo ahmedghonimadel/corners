@@ -1,0 +1,665 @@
+[
+  {
+    "handle": "main-menu",
+    "items": [
+      {
+        "title": {
+          "en": "New",
+          "ar": "New"
+        },
+        "url": "/collections/new-arrivals",
+        "image": null,
+        "children": []
+      },
+      {
+        "title": {
+          "en": "Mirrors",
+          "ar": "Mirrors"
+        },
+        "url": "/collections/accessories",
+        "image": null,
+        "children": [
+          {
+            "title": {
+              "en": "All Mirrors",
+              "ar": "All Mirrors"
+            },
+            "url": "/collections/accessories",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Arch & Full Length Mirrors",
+              "ar": "Arch & Full Length Mirrors"
+            },
+            "url": "/collections/full-length-mirrors",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Arch Mirrors",
+              "ar": "Arch Mirrors"
+            },
+            "url": "/collections/arch-mirrors",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Round Mirrors",
+              "ar": "Round Mirrors"
+            },
+            "url": "/collections/round-mirrors",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Irregular Mirrors",
+              "ar": "Irregular Mirrors"
+            },
+            "url": "/collections/irregular-mirrors",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Window Mirrors",
+              "ar": "Window Mirrors"
+            },
+            "url": "/collections/window-mirrors",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Floor Standing Mirrors",
+              "ar": "Floor Standing Mirrors"
+            },
+            "url": "/collections/floor-standing-mirrors",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Mirror With Light",
+              "ar": "Mirror With Light"
+            },
+            "url": "/collections/mirror-with-lights",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Rectangular Mirrors",
+              "ar": "Rectangular Mirrors"
+            },
+            "url": "/collections/rectangular-mirrors",
+            "image": null,
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Dressers",
+          "ar": "Dressers"
+        },
+        "url": "/collections/dresser-makeup-tables",
+        "image": null,
+        "children": []
+      },
+      {
+        "title": {
+          "en": "Lighting",
+          "ar": "Lighting"
+        },
+        "url": "/collections/lighting",
+        "image": null,
+        "children": [
+          {
+            "title": {
+              "en": "View all",
+              "ar": "View all"
+            },
+            "url": "/collections/lighting",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Chandeliers",
+              "ar": "Chandeliers"
+            },
+            "url": "/collections/chandeliers-ceiling-lights",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Floor lamps",
+              "ar": "Floor lamps"
+            },
+            "url": "/collections/floor-lamps",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Table lamps",
+              "ar": "Table lamps"
+            },
+            "url": "/collections/table-and-beside-bed-lamps",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Wall lamps",
+              "ar": "Wall lamps"
+            },
+            "url": "/collections/wall-lamps",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Reading Lamps",
+              "ar": "Reading Lamps"
+            },
+            "url": "/collections/reading-lamps",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Kitchen Lights",
+              "ar": "Kitchen Lights"
+            },
+            "url": "/collections/kitchen-lights",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Outdoor Furniture and Lighting",
+              "ar": "Outdoor Furniture and Lighting"
+            },
+            "url": "/collections/outdoor-lighting",
+            "image": null,
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Tables",
+          "ar": "قسم الطاولات الراقية"
+        },
+        "url": "/collections/tables",
+        "image": null,
+        "children": [
+          {
+            "title": {
+              "en": "All Tables",
+              "ar": "All Tables"
+            },
+            "url": "/collections/tables",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Coffee Tables",
+              "ar": "Coffee Tables"
+            },
+            "url": "/collections/coffee-tables",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Console Tables",
+              "ar": "Console Tables"
+            },
+            "url": "/collections/console-tables",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "TV Tables",
+              "ar": "TV Tables"
+            },
+            "url": "/collections/tv-tables",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "MakeUp & Dresser Tables",
+              "ar": "MakeUp & Dresser Tables"
+            },
+            "url": "/collections/dresser-makeup-tables",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Dining Tables",
+              "ar": "Dining Tables"
+            },
+            "url": "/collections/dining-tables",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Side Tables",
+              "ar": "Side Tables"
+            },
+            "url": "/collections/side-tables",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Marble Coffee Tables",
+              "ar": "Marble Coffee Tables"
+            },
+            "url": "/collections/marble-coffee-tables",
+            "image": null,
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Wall Decor",
+          "ar": "Wall Decor"
+        },
+        "url": "/collections/wall-art-and-accessories",
+        "image": null,
+        "children": []
+      },
+      {
+        "title": {
+          "en": "Furniture",
+          "ar": "Furniture"
+        },
+        "url": "/collections/chairs",
+        "image": null,
+        "children": [
+          {
+            "title": {
+              "en": "Dinning Chairs & Sofas",
+              "ar": "Dinning Chairs & Sofas"
+            },
+            "url": "/collections/chairs",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Rugs & Carpets",
+              "ar": "Rugs & Carpets"
+            },
+            "url": "/collections/rugs-carpets",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Racks and hangers stands",
+              "ar": "Racks and hangers stands"
+            },
+            "url": "/collections/hanger-stands-racks",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Barstool",
+              "ar": "Barstool"
+            },
+            "url": "/collections/barstool",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Accent Chairs",
+              "ar": "Accent Chairs"
+            },
+            "url": "/collections/accent-chairs",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Benches",
+              "ar": "Benches"
+            },
+            "url": "/collections/benches",
+            "image": null,
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "More",
+          "ar": "More"
+        },
+        "url": "/collections",
+        "image": null,
+        "children": [
+          {
+            "title": {
+              "en": "Home accessories",
+              "ar": "Home accessories"
+            },
+            "url": "/collections/accessories-1",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Storage Furniture",
+              "ar": "Storage Furniture"
+            },
+            "url": "/collections/storage-furniture",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Vases",
+              "ar": "Vases"
+            },
+            "url": "/collections/vases",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Sculptures & Figurine",
+              "ar": "Sculptures & Figurine"
+            },
+            "url": "/collections/sculptures",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Artificial Plants",
+              "ar": "Artificial Plants"
+            },
+            "url": "/collections/dried-flowers-and-artificial-plant",
+            "image": null,
+            "children": []
+          },
+          {
+            "title": {
+              "en": "(Mosaic) The Artisan Collection",
+              "ar": "(Mosaic) The Artisan Collection"
+            },
+            "url": "/collections/the-artisan-collection",
+            "image": null,
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Sale",
+          "ar": "Sale"
+        },
+        "url": "/collections/sale",
+        "image": null,
+        "children": []
+      }
+    ]
+  },
+  {
+    "handle": "footer",
+    "items": [
+      {
+        "title": {
+          "en": "Company Info",
+          "ar": "Company Info"
+        },
+        "url": "#",
+        "children": [
+          {
+            "title": {
+              "en": "About Shaghaf Home",
+              "ar": "About Shaghaf Home"
+            },
+            "url": "/pages/about-shaghaf-home",
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Join our Affiliate Program",
+              "ar": "Join our Affiliate Program"
+            },
+            "url": "https://shaghafhome.goaffpro.com/",
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Influencers & Collaborations",
+              "ar": "Influencers & Collaborations"
+            },
+            "url": "/pages/influencers-collaborations",
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Shaghaf Home Blog",
+              "ar": "Shaghaf Home Blog"
+            },
+            "url": "/blogs/news",
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Careers",
+              "ar": "Careers"
+            },
+            "url": "/pages/careers",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Customer Care",
+          "ar": "Customer Care"
+        },
+        "url": "#",
+        "children": [
+          {
+            "title": {
+              "en": "Contact Us",
+              "ar": "Contact Us"
+            },
+            "url": "/pages/contact",
+            "children": []
+          },
+          {
+            "title": {
+              "en": "+971 58 520 0899",
+              "ar": "+971 58 520 0899"
+            },
+            "url": "https://wa.me/971585200899",
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Payment Method",
+              "ar": "Payment Method"
+            },
+            "url": "/pages/payment-method",
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Shipping & Delivery",
+              "ar": "Shipping & Delivery"
+            },
+            "url": "/pages/shipping-delivery",
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Have a complaint?",
+              "ar": "Have a complaint?"
+            },
+            "url": "/pages/have-a-complaint",
+            "children": []
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Policies",
+          "ar": "Policies"
+        },
+        "url": "#",
+        "children": [
+          {
+            "title": {
+              "en": "Return & Refund Policy",
+              "ar": "Return & Refund Policy"
+            },
+            "url": "/policies/refund-policy",
+            "children": []
+          },
+          {
+            "title": {
+              "en": "Terms of Service",
+              "ar": "Terms of Service"
+            },
+            "url": "/policies/terms-of-service",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "handle": "footer-company-info",
+    "items": [
+      {
+        "title": {
+          "en": "About Shaghaf Home",
+          "ar": "About Shaghaf Home"
+        },
+        "url": "/pages/about-shaghaf-home",
+        "children": []
+      },
+      {
+        "title": {
+          "en": "Join our Affiliate Program",
+          "ar": "Join our Affiliate Program"
+        },
+        "url": "https://shaghafhome.goaffpro.com/",
+        "children": []
+      },
+      {
+        "title": {
+          "en": "Influencers & Collaborations",
+          "ar": "Influencers & Collaborations"
+        },
+        "url": "/pages/influencers-collaborations",
+        "children": []
+      },
+      {
+        "title": {
+          "en": "Shaghaf Home Blog",
+          "ar": "Shaghaf Home Blog"
+        },
+        "url": "/blogs/news",
+        "children": []
+      },
+      {
+        "title": {
+          "en": "Careers",
+          "ar": "Careers"
+        },
+        "url": "/pages/careers",
+        "children": []
+      }
+    ]
+  },
+  {
+    "handle": "footer-customer-care",
+    "items": [
+      {
+        "title": {
+          "en": "Contact Us",
+          "ar": "Contact Us"
+        },
+        "url": "/pages/contact",
+        "children": []
+      },
+      {
+        "title": {
+          "en": "+971 58 520 0899",
+          "ar": "+971 58 520 0899"
+        },
+        "url": "https://wa.me/971585200899",
+        "children": []
+      },
+      {
+        "title": {
+          "en": "Payment Method",
+          "ar": "Payment Method"
+        },
+        "url": "/pages/payment-method",
+        "children": []
+      },
+      {
+        "title": {
+          "en": "Shipping & Delivery",
+          "ar": "Shipping & Delivery"
+        },
+        "url": "/pages/shipping-delivery",
+        "children": []
+      },
+      {
+        "title": {
+          "en": "Have a complaint?",
+          "ar": "Have a complaint?"
+        },
+        "url": "/pages/have-a-complaint",
+        "children": []
+      }
+    ]
+  },
+  {
+    "handle": "footer-legal",
+    "items": [
+      {
+        "title": {
+          "en": "Return & Refund Policy",
+          "ar": "Return & Refund Policy"
+        },
+        "url": "/policies/refund-policy",
+        "children": []
+      },
+      {
+        "title": {
+          "en": "Terms of Service",
+          "ar": "Terms of Service"
+        },
+        "url": "/policies/terms-of-service",
+        "children": []
+      }
+    ]
+  }
+]

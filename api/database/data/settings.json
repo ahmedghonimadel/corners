@@ -1,0 +1,89 @@
+{
+  "brand": {
+    "name": "SHAGHAF HOME",
+    "logo": "/cdn/shop/files/black_logo.png",
+    "logo_white": null
+  },
+  "announcement": {
+    "messages": [
+      {
+        "en": "Free Fast Delivery all over UAE within 48h",
+        "ar": "Free Fast Delivery all over UAE within 48h"
+      },
+      {
+        "en": "Buy now Pay later with Tabby & Tamara",
+        "ar": "Buy now Pay later with Tabby & Tamara"
+      }
+    ]
+  },
+  "contact": {
+    "email": "sales@shaghafhome.com",
+    "phone": "+971 58 520 0899",
+    "whatsapp": "https://wa.me/971585200899",
+    "address": null
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=100075912733914&mibextid=LQQJ4d",
+    "instagram": "https://instagram.com/shaghaf.home?igshid=NTc4MTIwNjQ2YQ==",
+    "pinterest": "https://pin.it/6iBiZ3e",
+    "tiktok": "https://www.tiktok.com/@shaghafhome"
+  },
+  "text_with_icons": {
+    "items": [
+      {
+        "icon": "picto-box",
+        "title": {
+          "en": "Free Fast Delivery all over UAE",
+          "ar": "Free Fast Delivery all over UAE"
+        },
+        "text": {
+          "en": "",
+          "ar": ""
+        }
+      },
+      {
+        "icon": "picto-customer-support",
+        "title": {
+          "en": "24/7 Customer Support",
+          "ar": "24/7 Customer Support"
+        },
+        "text": {
+          "en": "",
+          "ar": ""
+        }
+      },
+      {
+        "icon": "picto-love",
+        "title": {
+          "en": "Satisfaction Guarantee",
+          "ar": "Satisfaction Guarantee"
+        },
+        "text": {
+          "en": "",
+          "ar": ""
+        }
+      },
+      {
+        "icon": "picto-lock",
+        "title": {
+          "en": "Safe & Secure Checkout",
+          "ar": "Safe & Secure Checkout"
+        },
+        "text": {
+          "en": "",
+          "ar": ""
+        }
+      }
+    ]
+  },
+  "newsletter": {
+    "title": {
+      "en": "Sign up for new stories and personal offers",
+      "ar": "Sign up for new stories and personal offers"
+    },
+    "text": {
+      "en": "",
+      "ar": ""
+    }
+  }
+}

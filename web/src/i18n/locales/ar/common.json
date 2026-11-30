@@ -1,0 +1,96 @@
+{
+  "brand": {
+    "name": "شغف هوم"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "openMenu": "فتح قائمة التنقل",
+    "openSearch": "فتح البحث",
+    "openAccount": "فتح صفحة الحساب",
+    "openCart": "فتح السلة",
+    "account": "الحساب",
+    "close": "إغلاق",
+    "back": "رجوع",
+    "previous": "السابق",
+    "next": "التالي",
+    "menu": "القائمة",
+    "collections": "المجموعات",
+    "viewAll": "عرض الكل",
+    "selectLanguage": "اختر اللغة"
+  },
+  "search": {
+    "placeholder": "ابحث عن...",
+    "label": "بحث",
+    "clear": "مسح",
+    "noResults": "لم يتم العثور على نتائج.",
+    "products": "المنتجات",
+    "collections": "المجموعات",
+    "pages": "الصفحات",
+    "viewAll": "عرض كل النتائج",
+    "searching": "جاري البحث..."
+  },
+  "cart": {
+    "title": "سلة التسوق",
+    "empty": "سلة التسوق فارغة",
+    "continueShopping": "مواصلة التسوق",
+    "viewCart": "عرض السلة"
+  },
+  "product": {
+    "quickAdd": "+ إضافة سريعة",
+    "adding": "جاري الإضافة...",
+    "soldOut": "نفذت الكمية",
+    "savePercent": "وفر {{percent}}%",
+    "saveLabel": "وفر",
+    "salePrice": "السعر بعد الخصم",
+    "regularPrice": "السعر قبل الخصم",
+    "reviewsCount_one": "تقييم واحد",
+    "reviewsCount_other": "{{count}} تقييمات",
+    "ratingAria": "{{rating}} من 5 نجوم"
+  },
+  "footer": {
+    "newsletterTitle": "اشترك في نشرتنا البريدية",
+    "newsletterText": "احصل على عروض حصرية وأحدث المنتجات وإلهام التصميم.",
+    "emailPlaceholder": "البريد الإلكتروني",
+    "subscribe": "اشترك",
+    "subscribed": "شكراً لاشتراكك!",
+    "subscribeError": "تعذر الاشتراك. يرجى المحاولة مرة أخرى.",
+    "language": "اللغة",
+    "english": "English",
+    "arabic": "العربية",
+    "copyright": "© {{year}} شغف هوم. جميع الحقوق محفوظة.",
+    "followOn": "تابعنا على {{platform}}",
+    "country": "الإمارات العربية المتحدة (د.إ)"
+  },
+  "privacy": {
+    "title": "سياسة ملفات تعريف الارتباط",
+    "text": "نستخدم ملفات تعريف الارتباط لتحسين تجربة التصفح وتقديم محتوى مخصص.",
+    "accept": "موافق",
+    "decline": "رفض"
+  },
+  "whatsapp": {
+    "ariaLabel": "تواصل معنا عبر واتساب"
+  },
+  "pagination": {
+    "previous": "السابق",
+    "next": "التالي",
+    "page": "صفحة {{page}}"
+  },
+  "errors": {
+    "notFoundTitle": "الصفحة غير موجودة",
+    "notFoundHeading": "404",
+    "notFoundMessage": "الصفحة التي تبحث عنها غير موجودة أو تم نقلها.",
+    "continueShopping": "مواصلة التسوق",
+    "backHome": "العودة للرئيسية",
+    "loading": "جاري التحميل..."
+  },
+  "a11y": {
+    "skipToContent": "تخطي إلى المحتوى",
+    "quantity": "الكمية",
+    "decreaseQuantity": "تقليل الكمية",
+    "increaseQuantity": "زيادة الكمية",
+    "breadcrumb": "مسار التنقل",
+    "closeModal": "إغلاق النافذة",
+    "carouselPrev": "الشريحة السابقة",
+    "carouselNext": "الشريحة التالية"
+  }
+}

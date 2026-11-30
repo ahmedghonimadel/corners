@@ -1,0 +1,113 @@
+{
+  "login": {
+    "title": "Sign in",
+    "subtitle": "Access your Shaghaf Home account and order history.",
+    "email": "Email",
+    "password": "Password",
+    "remember": "Remember me",
+    "forgotPassword": "Forgot your password?",
+    "submit": "Sign in",
+    "submitting": "Signing in...",
+    "noAccount": "Don't have an account?",
+    "createAccount": "Create account",
+    "invalidCredentials": "Invalid email or password."
+  },
+  "register": {
+    "title": "Create account",
+    "subtitle": "Join Shaghaf Home for faster checkout and order tracking.",
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone number (optional)",
+    "password": "Password",
+    "passwordConfirmation": "Confirm password",
+    "submit": "Create account",
+    "submitting": "Creating account...",
+    "hasAccount": "Already have an account?",
+    "signIn": "Sign in",
+    "genericError": "Unable to create account. Please check your details."
+  },
+  "forgotPassword": {
+    "title": "Reset your password",
+    "subtitle": "Enter your email address and we will send you a password reset link.",
+    "email": "Email",
+    "submit": "Send reset link",
+    "submitting": "Sending...",
+    "success": "If an account exists for that email, a reset link has been sent.",
+    "backToLogin": "Back to sign in"
+  },
+  "resetPassword": {
+    "title": "Set new password",
+    "subtitle": "Choose a strong password for your account.",
+    "email": "Email",
+    "password": "New password",
+    "passwordConfirmation": "Confirm new password",
+    "submit": "Update password",
+    "submitting": "Updating...",
+    "success": "Your password has been reset. You can now sign in.",
+    "missingToken": "Reset token is missing or invalid. Request a new password reset link.",
+    "signIn": "Sign in"
+  },
+  "account": {
+    "title": "My account",
+    "welcome": "Welcome back, {{name}}",
+    "logout": "Sign out",
+    "adminLink": "Admin dashboard",
+    "tabs": {
+      "orders": "Orders",
+      "profile": "Profile",
+      "password": "Password"
+    },
+    "orders": {
+      "title": "Order history",
+      "empty": "You haven't placed any orders yet.",
+      "shopNow": "Start shopping",
+      "orderNumber": "Order",
+      "date": "Date",
+      "status": "Status",
+      "total": "Total",
+      "viewOrder": "View details"
+    },
+    "profile": {
+      "title": "Profile details",
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "save": "Save changes",
+      "saving": "Saving...",
+      "saved": "Profile updated successfully."
+    },
+    "password": {
+      "title": "Change password",
+      "current": "Current password",
+      "new": "New password",
+      "confirm": "Confirm new password",
+      "save": "Update password",
+      "saving": "Updating...",
+      "saved": "Password updated successfully."
+    }
+  },
+  "order": {
+    "title": "Order {{number}}",
+    "backToAccount": "Back to account",
+    "placedOn": "Placed on {{date}}",
+    "status": "Status",
+    "paymentMethod": "Payment method",
+    "cod": "Cash on Delivery",
+    "shippingAddress": "Shipping address",
+    "contact": "Contact",
+    "items": "Items",
+    "quantity": "Qty",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "free": "Free",
+    "total": "Total",
+    "notFound": "Order not found."
+  },
+  "statuses": {
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "shipped": "Shipped",
+    "delivered": "Delivered",
+    "cancelled": "Cancelled"
+  }
+}

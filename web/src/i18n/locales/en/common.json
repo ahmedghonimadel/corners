@@ -1,0 +1,96 @@
+{
+  "brand": {
+    "name": "SHAGHAF HOME"
+  },
+  "nav": {
+    "home": "Home",
+    "openMenu": "Open navigation menu",
+    "openSearch": "Open search",
+    "openAccount": "Open account page",
+    "openCart": "Open cart",
+    "account": "Account",
+    "close": "Close",
+    "back": "Back",
+    "previous": "Previous",
+    "next": "Next",
+    "menu": "Menu",
+    "collections": "Collections",
+    "viewAll": "View all",
+    "selectLanguage": "Select language"
+  },
+  "search": {
+    "placeholder": "Search for...",
+    "label": "Search",
+    "clear": "Clear",
+    "noResults": "No results could be found.",
+    "products": "Products",
+    "collections": "Collections",
+    "pages": "Pages",
+    "viewAll": "View all results",
+    "searching": "Searching..."
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty",
+    "continueShopping": "Continue shopping",
+    "viewCart": "View cart"
+  },
+  "product": {
+    "quickAdd": "+ Quick add",
+    "adding": "Adding...",
+    "soldOut": "Sold out",
+    "savePercent": "Save {{percent}}%",
+    "saveLabel": "Save",
+    "salePrice": "Sale price",
+    "regularPrice": "Regular price",
+    "reviewsCount_one": "{{count}} review",
+    "reviewsCount_other": "{{count}} reviews",
+    "ratingAria": "{{rating}} out of 5 stars"
+  },
+  "footer": {
+    "newsletterTitle": "Join our newsletter",
+    "newsletterText": "Get exclusive offers, new arrivals and design inspiration.",
+    "emailPlaceholder": "E-mail",
+    "subscribe": "Subscribe",
+    "subscribed": "Thank you for subscribing!",
+    "subscribeError": "Could not subscribe. Please try again.",
+    "language": "Language",
+    "english": "English",
+    "arabic": "العربية",
+    "copyright": "© {{year}} SHAGHAF HOME. All rights reserved.",
+    "followOn": "Follow on {{platform}}",
+    "country": "United Arab Emirates (AED)"
+  },
+  "privacy": {
+    "title": "Cookie policy",
+    "text": "We use cookies to improve your browsing experience and provide personalized content.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "whatsapp": {
+    "ariaLabel": "Chat with us on WhatsApp"
+  },
+  "pagination": {
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page {{page}}"
+  },
+  "errors": {
+    "notFoundTitle": "Page not found",
+    "notFoundHeading": "404",
+    "notFoundMessage": "The page you are looking for does not exist or has been moved.",
+    "continueShopping": "Continue shopping",
+    "backHome": "Back to home",
+    "loading": "Loading..."
+  },
+  "a11y": {
+    "skipToContent": "Skip to content",
+    "quantity": "Quantity",
+    "decreaseQuantity": "Decrease quantity",
+    "increaseQuantity": "Increase quantity",
+    "breadcrumb": "Breadcrumb",
+    "closeModal": "Close dialog",
+    "carouselPrev": "Previous slide",
+    "carouselNext": "Next slide"
+  }
+}

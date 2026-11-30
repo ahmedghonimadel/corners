@@ -1,0 +1,40 @@
+{
+  "seo": {
+    "title": "Best Home Decor Accessories | SHAGHAF HOME",
+    "description": "SHAGHAF HOME is an online home ware store that interests those with a worldly taste and an eye for design. Our Home Accessories range has a style to suit you and help you build your dream home."
+  },
+  "actions": {
+    "viewAll": "View all",
+    "previous": "Previous",
+    "next": "Next",
+    "goToItem": "Go to item {{index}}",
+    "readMore": "Read more",
+    "close": "Close",
+    "quickAdd": "+ Add",
+    "quickAddFull": "+ Quick add",
+    "soldOut": "Sold out",
+    "viewProduct": "View product",
+    "retry": "Try again"
+  },
+  "slideshow": {
+    "regionLabel": "Featured slideshow",
+    "paginationLabel": "Slideshow navigation",
+    "previousSlide": "Previous slide",
+    "nextSlide": "Next slide"
+  },
+  "hotSpots": {
+    "openSpot": "Inspect item {{index}}"
+  },
+  "shopTheLook": {
+    "regionLabel": "Shop the look",
+    "selectItem": "Select look item {{index}}"
+  },
+  "faq": {
+    "availability": "Our customer support is available Monday to Sunday: 8am-8:30pm.",
+    "responseTime": "Average answer time: 1h"
+  },
+  "states": {
+    "error": "Unable to load home page content right now.",
+    "empty": "No sections available."
+  }
+}
