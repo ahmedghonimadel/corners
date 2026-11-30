@@ -5823,7 +5823,22 @@
     "stock": 10,
     "sku": "VAN-DIA-1082",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/backlit-round-wall-frameless-mirror-723895.jpg",
+        "alt": {
+          "en": "Backlit round wall frameless Mirror - SHAGHAF HOME",
+          "ar": "Backlit round wall frameless Mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/backlit-round-wall-frameless-mirror-567055.jpg",
+        "alt": {
+          "en": "Backlit round wall frameless Mirror - SHAGHAF HOME",
+          "ar": "Backlit round wall frameless Mirror"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -5879,7 +5894,22 @@
     "stock": 10,
     "sku": "FUL-DEF-1443",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/wavy-luxury-full-length-mirror-910605.jpg",
+        "alt": {
+          "en": "Wavy luxury full length Mirror - SHAGHAF HOME",
+          "ar": "Wavy luxury full length Mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/wavy-luxury-full-length-mirror-276350.jpg",
+        "alt": {
+          "en": "Wavy luxury full length Mirror - SHAGHAF HOME",
+          "ar": "Wavy luxury full length Mirror"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -5907,7 +5937,22 @@
     "stock": 10,
     "sku": "MIR-DEF-1248",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/mini-arch-wall-mirror-black-982064.jpg",
+        "alt": {
+          "en": "Mini arch wall mirror (BLACK) - SHAGHAF HOME",
+          "ar": "Mini arch wall mirror (BLACK)"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/mini-arch-wall-mirror-black-868514.jpg",
+        "alt": {
+          "en": "Mini arch wall mirror (BLACK) - SHAGHAF HOME",
+          "ar": "Mini arch wall mirror (BLACK)"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -5933,7 +5978,22 @@
     "stock": 10,
     "sku": "LED-180-1078",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/backlit-rectangular-black-framed-mirror-430619.jpg",
+        "alt": {
+          "en": "Backlit rectangular black framed mirror - SHAGHAF HOME",
+          "ar": "Backlit rectangular black framed mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/backlit-rectangular-black-framed-mirror-273653.jpg",
+        "alt": {
+          "en": "Backlit rectangular black framed mirror - SHAGHAF HOME",
+          "ar": "Backlit rectangular black framed mirror"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -6017,7 +6077,22 @@
     "stock": 10,
     "sku": "MIR-180-1190",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/large-irregular-frameless-backlight-mirror-619512.jpg",
+        "alt": {
+          "en": "Large Irregular frameless backlight mirror - SHAGHAF HOME",
+          "ar": "Large Irregular frameless backlight mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/large-irregular-frameless-backlight-mirror-398931.jpg",
+        "alt": {
+          "en": "Large Irregular frameless backlight mirror - SHAGHAF HOME",
+          "ar": "Large Irregular frameless backlight mirror"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -6074,7 +6149,22 @@
     "stock": 10,
     "sku": "MIR-GOL-1048",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/aluminum-frame-led-luxury-mirror-908546.jpg",
+        "alt": {
+          "en": "Aluminum frame LED luxury Mirror - SHAGHAF HOME",
+          "ar": "Aluminum frame LED luxury Mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/aluminum-frame-led-luxury-mirror-163557.jpg",
+        "alt": {
+          "en": "Aluminum frame LED luxury Mirror - SHAGHAF HOME",
+          "ar": "Aluminum frame LED luxury Mirror"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -6130,7 +6220,22 @@
     "stock": 10,
     "sku": "WAL-DIA-1326",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/round-aluminum-black-frame-wall-mirror-127918.jpg",
+        "alt": {
+          "en": "Round Aluminum Black frame wall mirror - SHAGHAF HOME",
+          "ar": "Round Aluminum Black frame wall mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/round-aluminum-black-frame-wall-mirror-293236.jpg",
+        "alt": {
+          "en": "Round Aluminum Black frame wall mirror - SHAGHAF HOME",
+          "ar": "Round Aluminum Black frame wall mirror"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -6200,7 +6305,22 @@
     "stock": 10,
     "sku": "WAL-DEF-1329",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/round-aluminum-wall-mirror-80x80-cm-535103.jpg",
+        "alt": {
+          "en": "Round Aluminum Wall Mirror 80x80 CM - SHAGHAF HOME",
+          "ar": "Round Aluminum Wall Mirror 80x80 CM"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/round-aluminum-wall-mirror-80x80-cm-136087.jpg",
+        "alt": {
+          "en": "Round Aluminum Wall Mirror 80x80 CM - SHAGHAF HOME",
+          "ar": "Round Aluminum Wall Mirror 80x80 CM"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -6227,7 +6347,22 @@
     "stock": 10,
     "sku": "MIR-DEF-1337",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/side-face-frameless-floor-mirror-b-150240.jpg",
+        "alt": {
+          "en": "Side Face frameless Floor Mirror (B) - SHAGHAF HOME",
+          "ar": "Side Face frameless Floor Mirror (B)"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/side-face-frameless-floor-mirror-b-701889.jpg",
+        "alt": {
+          "en": "Side Face frameless Floor Mirror (B) - SHAGHAF HOME",
+          "ar": "Side Face frameless Floor Mirror (B)"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -6254,7 +6389,22 @@
     "stock": 10,
     "sku": "LED-180-1073",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/backlight-gold-frame-rectangular-mirror-611854.jpg",
+        "alt": {
+          "en": "Backlight gold frame rectangular Mirror - SHAGHAF HOME",
+          "ar": "Backlight gold frame rectangular Mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/backlight-gold-frame-rectangular-mirror-533819.jpg",
+        "alt": {
+          "en": "Backlight gold frame rectangular Mirror - SHAGHAF HOME",
+          "ar": "Backlight gold frame rectangular Mirror"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -6338,7 +6488,22 @@
     "stock": 10,
     "sku": "LED-DEF-1205",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/luminous-arch-led-mirror-3-color-adjustable-lighting-2377321.jpg",
+        "alt": {
+          "en": "Luminous Arch LED Mirror – 3 - Color Adjustable Lighting - SHAGHAF HOME",
+          "ar": "Luminous Arch LED Mirror – 3-Color Adjustable Lighting"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/luminous-arch-led-mirror-3-color-adjustable-lighting-112115.png",
+        "alt": {
+          "en": "Luminous Arch LED Mirror – 3 - Color Adjustable Lighting - SHAGHAF HOME",
+          "ar": "Luminous Arch LED Mirror – 3-Color Adjustable Lighting"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -6365,7 +6530,22 @@
     "stock": 10,
     "sku": "LED-160-1235",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/frameless-rectangle-backlit-wall-mirror-3-sizes-810583.jpg",
+        "alt": {
+          "en": "Frameless Rectangle backlit Wall mirror (3 sizes) - SHAGHAF HOME",
+          "ar": "Frameless Rectangle backlit Wall mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/frameless-rectangle-backlit-wall-mirror-3-sizes-765060.jpg",
+        "alt": {
+          "en": "Frameless Rectangle backlit Wall mirror (3 sizes) - SHAGHAF HOME",
+          "ar": "Frameless Rectangle backlit Wall mirror"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -6448,7 +6628,22 @@
     "stock": 10,
     "sku": "FUL-DEF-1412",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/organic-wabi-sabi-floor-mirror-fiberglass-cement-finish-180-80-cm-3990108.jpg",
+        "alt": {
+          "en": "Organic Wabi - Sabi Floor Mirror – Fiberglass Cement Finish (180 × 80 cm) - SHAGHAF HOME",
+          "ar": "Organic Wabi-Sabi Floor Mirror – Fiberglass Cement Finish (180 × 80 cm)"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/organic-wabi-sabi-floor-mirror-fiberglass-cement-finish-180-80-cm-6057090.jpg",
+        "alt": {
+          "en": "Organic Wabi - Sabi Floor Mirror – Fiberglass Cement Finish (180 × 80 cm) - SHAGHAF HOME",
+          "ar": "Organic Wabi-Sabi Floor Mirror – Fiberglass Cement Finish (180 × 80 cm)"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -6476,7 +6671,22 @@
     "stock": 10,
     "sku": "ARC-DEF-1411",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/oversized-arch-white-frame-mirror-190x110-cm-2334255.jpg",
+        "alt": {
+          "en": "Oversized arch white frame Mirror (190x110 CM) - SHAGHAF HOME",
+          "ar": "Oversized arch white frame Mirror (190x110 CM)"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/oversized-arch-white-frame-mirror-190x110-cm-4971987.jpg",
+        "alt": {
+          "en": "Oversized arch white frame Mirror (190x110 CM) - SHAGHAF HOME",
+          "ar": "Oversized arch white frame Mirror (190x110 CM)"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -6502,7 +6712,22 @@
     "stock": 10,
     "sku": "LED-DEF-1077",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/asymmetrical-backlit-led-mirror-825717.jpg",
+        "alt": {
+          "en": "Asymmetrical backlit LED mirror - SHAGHAF HOME",
+          "ar": "Asymmetrical backlit LED mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/asymmetrical-backlit-led-mirror-894010.jpg",
+        "alt": {
+          "en": "Asymmetrical backlit LED mirror - SHAGHAF HOME",
+          "ar": "Asymmetrical backlit LED mirror"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -6528,7 +6753,22 @@
     "stock": 10,
     "sku": "WAL-DEF-1118",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/brill-iron-wall-clock-707730.jpg",
+        "alt": {
+          "en": "Brill iron wall clock - SHAGHAF HOME",
+          "ar": "Brill iron wall clock"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/brill-iron-wall-clock-780879.jpg",
+        "alt": {
+          "en": "Brill iron wall clock - SHAGHAF HOME",
+          "ar": "Brill iron wall clock"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -6555,7 +6795,22 @@
     "stock": 10,
     "sku": "VAS-DEF-1312",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/pinky-bag-shape-glass-vase-935436.jpg",
+        "alt": {
+          "en": "PINKY bag shape glass vase - SHAGHAF HOME",
+          "ar": "PINKY bag shape glass vase"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/pinky-bag-shape-glass-vase-613367.jpg",
+        "alt": {
+          "en": "PINKY bag shape glass vase - SHAGHAF HOME",
+          "ar": "PINKY bag shape glass vase"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -6581,7 +6836,22 @@
     "stock": 10,
     "sku": "ACC-DEF-1444",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/wax-artificial-battery-candles-668065.jpg",
+        "alt": {
+          "en": "Wax artificial battery candles - SHAGHAF HOME",
+          "ar": "Wax artificial battery candles"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/wax-artificial-battery-candles-231250.jpg",
+        "alt": {
+          "en": "Wax artificial battery candles - SHAGHAF HOME",
+          "ar": "Wax artificial battery candles"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -6607,7 +6877,22 @@
     "stock": 10,
     "sku": "TRA-GRE-1226",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/marble-round-tray-964245.jpg",
+        "alt": {
+          "en": "Marble round tray - SHAGHAF HOME",
+          "ar": "Marble round tray"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/marble-round-tray-110203.jpg",
+        "alt": {
+          "en": "Marble round tray - SHAGHAF HOME",
+          "ar": "Marble round tray"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -6676,7 +6961,22 @@
     "stock": 10,
     "sku": "ACC-PIN-1295",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/moro-plant-pot-stands-set-346855.jpg",
+        "alt": {
+          "en": "Moro plant pot stands set - SHAGHAF HOME",
+          "ar": "Moro plant pot stands set"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/moro-plant-pot-stands-set-405317.jpg",
+        "alt": {
+          "en": "Moro plant pot stands set - SHAGHAF HOME",
+          "ar": "Moro plant pot stands set"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -6731,7 +7031,22 @@
     "stock": 10,
     "sku": "CAR-BLA-1210",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/fluffy-rug-modern-carpet-635624.jpg",
+        "alt": {
+          "en": "Fluffy Rug modern carpet - SHAGHAF HOME",
+          "ar": "Fluffy Rug modern carpet"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/fluffy-rug-modern-carpet-111554.jpg",
+        "alt": {
+          "en": "Fluffy Rug modern carpet - SHAGHAF HOME",
+          "ar": "Fluffy Rug modern carpet"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -6815,7 +7130,22 @@
     "stock": 10,
     "sku": "HAN-DEF-1410",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/open-circle-clothes-rack-gold-metal-hanger-986801.jpg",
+        "alt": {
+          "en": "Open circle clothes RACK (GOLD METAL) hanger - SHAGHAF HOME",
+          "ar": "Open circle clothes RACK (GOLD METAL) hanger"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/open-circle-clothes-rack-gold-metal-hanger-305290.jpg",
+        "alt": {
+          "en": "Open circle clothes RACK (GOLD METAL) hanger - SHAGHAF HOME",
+          "ar": "Open circle clothes RACK (GOLD METAL) hanger"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -6909,7 +7239,22 @@
     "stock": 10,
     "sku": "ACC-DEF-1233",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/marble-serving-plate-261717.jpg",
+        "alt": {
+          "en": "Marble serving plate - SHAGHAF HOME",
+          "ar": "Marble serving plate"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/marble-serving-plate-507610.jpg",
+        "alt": {
+          "en": "Marble serving plate - SHAGHAF HOME",
+          "ar": "Marble serving plate"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -6935,7 +7280,22 @@
     "stock": 10,
     "sku": "VAS-DEF-1155",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/colorful-bag-shape-vase-434800.jpg",
+        "alt": {
+          "en": "Colorful bag shape vase - SHAGHAF HOME",
+          "ar": "Colorful bag shape vase"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/colorful-bag-shape-vase-955092.jpg",
+        "alt": {
+          "en": "Colorful bag shape vase - SHAGHAF HOME",
+          "ar": "Colorful bag shape vase"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -6961,7 +7321,22 @@
     "stock": 10,
     "sku": "ACC-WHI-1188",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/deer-tissue-box-360522.jpg",
+        "alt": {
+          "en": "Deer tissue box - SHAGHAF HOME",
+          "ar": "Deer tissue box"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/deer-tissue-box-646320.jpg",
+        "alt": {
+          "en": "Deer tissue box - SHAGHAF HOME",
+          "ar": "Deer tissue box"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -7016,7 +7391,22 @@
     "stock": 10,
     "sku": "CAR-MED-1178",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/hina-rug-carpet-japanese-style-927216.jpg",
+        "alt": {
+          "en": "HINA rug / carpet Japanese style - SHAGHAF HOME",
+          "ar": "HINA rug / carpet Japanese style"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/hina-rug-carpet-japanese-style-831207.jpg",
+        "alt": {
+          "en": "HINA rug / carpet Japanese style - SHAGHAF HOME",
+          "ar": "HINA rug / carpet Japanese style"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -7071,7 +7461,22 @@
     "stock": 10,
     "sku": "VAS-DEF-1287",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/large-clear-glass-floor-vase-269765.jpg",
+        "alt": {
+          "en": "Large Clear Glass Floor Vase - SHAGHAF HOME",
+          "ar": "Large Clear Glass Floor Vase"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/large-clear-glass-floor-vase-247928.jpg",
+        "alt": {
+          "en": "Large Clear Glass Floor Vase - SHAGHAF HOME",
+          "ar": "Large Clear Glass Floor Vase"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -7098,7 +7503,22 @@
     "stock": 10,
     "sku": "ACC-DEF-1198",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/linked-modern-silver-white-vases-547403.jpg",
+        "alt": {
+          "en": "Linked modern silver white vases - SHAGHAF HOME",
+          "ar": "Linked modern silver white vases"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/linked-modern-silver-white-vases-355165.jpg",
+        "alt": {
+          "en": "Linked modern silver white vases - SHAGHAF HOME",
+          "ar": "Linked modern silver white vases"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -7124,7 +7544,22 @@
     "stock": 10,
     "sku": "WAL-SMA-1164",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/fancy-feline-ready-for-a-road-trip-514963.jpg",
+        "alt": {
+          "en": "Fancy Feline Ready for a road trip. - SHAGHAF HOME",
+          "ar": "Fancy Feline Ready for a road trip."
+        }
+      },
+      {
+        "path": "/cdn/shop/files/fancy-feline-ready-for-a-road-trip-318732.jpg",
+        "alt": {
+          "en": "Fancy Feline Ready for a road trip. - SHAGHAF HOME",
+          "ar": "Fancy Feline Ready for a road trip."
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -7218,7 +7653,22 @@
     "stock": 10,
     "sku": "CON-DEF-1000",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/modern-stone-console-table-with-matte-gold-stainless-steel-base-9261378.png",
+        "alt": {
+          "en": "Modern Stone Console Table with Matte Gold Stainless Steel Base - SHAGHAF HOME",
+          "ar": "Modern Stone Console Table with Matte Gold Stainless Steel Base"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/modern-stone-console-table-with-matte-gold-stainless-steel-base-6275369.png",
+        "alt": {
+          "en": "Modern Stone Console Table with Matte Gold Stainless Steel Base - SHAGHAF HOME",
+          "ar": "Modern Stone Console Table with Matte Gold Stainless Steel Base"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -7244,7 +7694,22 @@
     "stock": 10,
     "sku": "WAL-DEF-1002",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/modern-sculptural-led-wall-lamp-3-color-changing-wall-light-minimalist-black-aluminum-sconce-9314992.png",
+        "alt": {
+          "en": "Modern Sculptural LED Wall Lamp – 3 Color Changing Wall Light | Minimalist Black Aluminum Sconce - SHAGHAF HOME",
+          "ar": "Modern Sculptural LED Wall Lamp – 3 Color Changing Wall Light | Minimalist Black Aluminum Sconce"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/ChatGPTImageJul6_2026at11_10_48AM.png",
+        "alt": {
+          "en": "Modern Sculptural LED Wall Lamp – 3 Color Changing Wall Light | Minimalist Black Aluminum Sconce",
+          "ar": "Modern Sculptural LED Wall Lamp – 3 Color Changing Wall Light | Minimalist Black Aluminum Sconce"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -7270,7 +7735,22 @@
     "stock": 10,
     "sku": "DIN-DEF-1004",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/sculptural-boucle-dining-chair-with-open-backrest-modern-ivory-upholstered-dining-chair-7629635.png",
+        "alt": {
+          "en": "Sculptural Bouclé Dining Chair with Open Backrest – Modern Ivory Upholstered Dining Chair - SHAGHAF HOME",
+          "ar": "Sculptural Bouclé Dining Chair with Open Backrest – Modern Ivory Upholstered Dining Chair"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/sculptural-boucle-dining-chair-with-open-backrest-modern-ivory-upholstered-dining-chair-8511906.png",
+        "alt": {
+          "en": "Sculptural Bouclé Dining Chair with Open Backrest – Modern Ivory Upholstered Dining Chair - SHAGHAF HOME",
+          "ar": "Sculptural Bouclé Dining Chair with Open Backrest – Modern Ivory Upholstered Dining Chair"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -7357,7 +7837,22 @@
     "stock": 10,
     "sku": "HOM-DEF-1008",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/crystal-glow-wall-light-modern-gold-acrylic-led-sconce-6797133.jpg",
+        "alt": {
+          "en": "Crystal Glow Wall Light – Modern Gold Acrylic LED Sconce - SHAGHAF HOME",
+          "ar": "Crystal Glow Wall Light – Modern Gold Acrylic LED Sconce"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/crystal-glow-wall-light-modern-gold-acrylic-led-sconce-1063195.jpg",
+        "alt": {
+          "en": "Crystal Glow Wall Light – Modern Gold Acrylic LED Sconce - SHAGHAF HOME",
+          "ar": "Crystal Glow Wall Light – Modern Gold Acrylic LED Sconce"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -7385,7 +7880,22 @@
     "stock": 10,
     "sku": "DIN-DEF-1012",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/lozara-textured-upholstered-dining-chair-5211136.png",
+        "alt": {
+          "en": "lozara Textured Upholstered Dining Chair - SHAGHAF HOME",
+          "ar": "lozara Textured Upholstered Dining Chair"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/lozara-textured-upholstered-dining-chair-7696339.png",
+        "alt": {
+          "en": "lozara Textured Upholstered Dining Chair - SHAGHAF HOME",
+          "ar": "lozara Textured Upholstered Dining Chair"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -7411,7 +7921,22 @@
     "stock": 10,
     "sku": "CHA-DEF-1013",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/modern-triple-ring-led-chandelier-80cm-60cm-40cm-1229847.jpg",
+        "alt": {
+          "en": "Modern Triple Ring LED Chandelier – 80CM + 60CM + 40CM - SHAGHAF HOME",
+          "ar": "Modern Triple Ring LED Chandelier – 80CM + 60CM + 40CM"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/modern-triple-ring-led-chandelier-80cm-60cm-40cm-2119272.jpg",
+        "alt": {
+          "en": "Modern Triple Ring LED Chandelier – 80CM + 60CM + 40CM - SHAGHAF HOME",
+          "ar": "Modern Triple Ring LED Chandelier – 80CM + 60CM + 40CM"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -7437,7 +7962,22 @@
     "stock": 10,
     "sku": "COR-DEF-1018",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/3-balls-black-floor-lamp-868836.jpg",
+        "alt": {
+          "en": "3 balls black floor lamp - SHAGHAF HOME",
+          "ar": "3 balls black floor lamp"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/3-balls-black-floor-lamp-143978.jpg",
+        "alt": {
+          "en": "3 balls black floor lamp - SHAGHAF HOME",
+          "ar": "3 balls black floor lamp"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -7544,7 +8084,22 @@
     "stock": 10,
     "sku": "CHA-DEF-1022",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/lunara-double-tier-glass-orb-chandelier-modern-gold-led-pendant-light-1998118.jpg",
+        "alt": {
+          "en": "Lunara Double - Tier Glass Orb Chandelier – Modern Gold LED Pendant Light - SHAGHAF HOME",
+          "ar": "Lunara Double-Tier Glass Orb Chandelier – Modern Gold LED Pendant Light"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/IMG-1854.jpg",
+        "alt": {
+          "en": "Lunara Double-Tier Glass Orb Chandelier – Modern Gold LED Pendant Light",
+          "ar": "Lunara Double-Tier Glass Orb Chandelier – Modern Gold LED Pendant Light"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -7570,7 +8125,22 @@
     "stock": 10,
     "sku": "ACC-DIA-1023",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/3d-relief-moon-wall-lamp-133853.jpg",
+        "alt": {
+          "en": "3D relief Moon Wall Lamp - SHAGHAF HOME",
+          "ar": "3D relief Moon Wall Lamp"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/3d-relief-moon-wall-lamp-292801.jpg",
+        "alt": {
+          "en": "3D relief Moon Wall Lamp - SHAGHAF HOME",
+          "ar": "3D relief Moon Wall Lamp"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -7654,7 +8224,22 @@
     "stock": 10,
     "sku": "CHA-DEF-1027",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/IMG-2097.jpg",
+        "alt": {
+          "en": "Modern living room with a stylish gold pendant light fixture.",
+          "ar": "Lume Spiral LED Chandelier – 3-Ring Brushed Gold | Dimmable | Remote Control | Adjustable Suspension"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/IMG-2096.jpg",
+        "alt": {
+          "en": "Lume Spiral LED Chandelier – 3-Ring Brushed Gold | Dimmable | Remote Control | Adjustable Suspension",
+          "ar": "Lume Spiral LED Chandelier – 3-Ring Brushed Gold | Dimmable | Remote Control | Adjustable Suspension"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -7707,7 +8292,22 @@
     "stock": 10,
     "sku": "ACC-STY-1029",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/acrylic-rainbow-decoration-flowers-vases-689343.jpg",
+        "alt": {
+          "en": "Acrylic rainbow decoration flowers Vases - SHAGHAF HOME",
+          "ar": "Acrylic rainbow decoration flowers Vases"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/acrylic-rainbow-decoration-flowers-vases-800287.jpg",
+        "alt": {
+          "en": "Acrylic rainbow decoration flowers Vases - SHAGHAF HOME",
+          "ar": "Acrylic rainbow decoration flowers Vases"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -7910,7 +8510,22 @@
     "stock": 10,
     "sku": "CHA-DID-1422",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/silk-curved-diffuser-led-pendant-light-523226.jpg",
+        "alt": {
+          "en": "Silk curved diffuser LED pendant light - SHAGHAF HOME",
+          "ar": "Silk curved diffuser LED pendant light"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/silk-curved-diffuser-led-pendant-light-105797.jpg",
+        "alt": {
+          "en": "Silk curved diffuser LED pendant light - SHAGHAF HOME",
+          "ar": "Silk curved diffuser LED pendant light"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -7980,7 +8595,22 @@
     "stock": 10,
     "sku": "CHA-BLA-1457",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/25x-chandelier-809895.jpg",
+        "alt": {
+          "en": "25X Chandelier - SHAGHAF HOME",
+          "ar": "25X Chandelier"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/25x-chandelier-644255.jpg",
+        "alt": {
+          "en": "25X Chandelier - SHAGHAF HOME",
+          "ar": "25X Chandelier"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -8037,7 +8667,22 @@
     "stock": 10,
     "sku": "DIN-DEF-1214",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/luxury-dining-table-chandelier-851450.jpg",
+        "alt": {
+          "en": "Luxury Dining Table Chandelier - SHAGHAF HOME",
+          "ar": "Luxury Dining Table Chandelier"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/luxury-dining-table-chandelier-763144.jpg",
+        "alt": {
+          "en": "Luxury Dining Table Chandelier - SHAGHAF HOME",
+          "ar": "Luxury Dining Table Chandelier"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -8066,7 +8711,22 @@
     "stock": 10,
     "sku": "CHA-STY-1448",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/zenstone-pendant-lamp-collection-rice-cave-stone-wood-designs-styles-ae-2472220.png",
+        "alt": {
+          "en": "ZENSTONE™ Pendant Lamp Collection – Rice Cave Stone & Wood Designs (Styles A–E) - SHAGHAF HOME",
+          "ar": "ZENSTONE™ Pendant Lamp Collection – Rice Cave Stone & Wood Designs (Styles A–E)"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/zenstone-pendant-lamp-collection-rice-cave-stone-wood-designs-styles-ae-2567011.jpg",
+        "alt": {
+          "en": "ZENSTONE™ Pendant Lamp Collection – Rice Cave Stone & Wood Designs (Styles A–E) - SHAGHAF HOME",
+          "ar": "ZENSTONE™ Pendant Lamp Collection – Rice Cave Stone & Wood Designs (Styles A–E)"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -8191,7 +8851,22 @@
     "stock": 10,
     "sku": "CEI-STY-1425",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/single-pendant-ceiling-light-949686.jpg",
+        "alt": {
+          "en": "Single pendant ceiling light - SHAGHAF HOME",
+          "ar": "Single pendant ceiling light"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/single-pendant-ceiling-light-888102.jpg",
+        "alt": {
+          "en": "Single pendant ceiling light - SHAGHAF HOME",
+          "ar": "Single pendant ceiling light"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -8290,7 +8965,22 @@
     "stock": 10,
     "sku": "CEI-80-1353",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/vartue-umbrella-shape-modern-white-ceiling-light-609818.jpg",
+        "alt": {
+          "en": "Vartue umbrella shape modern WHITE ceiling light - SHAGHAF HOME",
+          "ar": "Vartue umbrella shape modern WHITE ceiling light"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/vartue-umbrella-shape-modern-white-ceiling-light-660965.jpg",
+        "alt": {
+          "en": "Vartue umbrella shape modern WHITE ceiling light - SHAGHAF HOME",
+          "ar": "Vartue umbrella shape modern WHITE ceiling light"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -8401,7 +9091,22 @@
     "stock": 10,
     "sku": "WAL-DEF-1200",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/lp-gold-wall-light-7380589.png",
+        "alt": {
+          "en": "LP gold wall light - SHAGHAF HOME",
+          "ar": "LP gold wall light"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/lp-gold-wall-light-375725.jpg",
+        "alt": {
+          "en": "LP gold wall light - SHAGHAF HOME",
+          "ar": "LP gold wall light"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -8428,7 +9133,22 @@
     "stock": 10,
     "sku": "CEI-DEF-1447",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/xivara-crystal-led-ring-ceiling-535877.jpg",
+        "alt": {
+          "en": "XIVARA crystal LED ring ceiling - SHAGHAF HOME",
+          "ar": "XIVARA crystal LED ring ceiling"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/xivara-crystal-led-ring-ceiling-114107.jpg",
+        "alt": {
+          "en": "XIVARA crystal LED ring ceiling - SHAGHAF HOME",
+          "ar": "XIVARA crystal LED ring ceiling"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -8455,7 +9175,22 @@
     "stock": 10,
     "sku": "DIN-DEF-1193",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/diamond-line-dining-chandelier-202312.jpg",
+        "alt": {
+          "en": "Diamond line dining chandelier - SHAGHAF HOME",
+          "ar": "Diamond line dining chandelier"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/diamond-line-dining-chandelier-427297.jpg",
+        "alt": {
+          "en": "Diamond line dining chandelier - SHAGHAF HOME",
+          "ar": "Diamond line dining chandelier"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -8483,7 +9218,22 @@
     "stock": 10,
     "sku": "CEI-DEF-1341",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/snk-ceiling-pendant-led-light-311733.jpg",
+        "alt": {
+          "en": "SNK ceiling pendant led light - SHAGHAF HOME",
+          "ar": "SNK ceiling pendant led light"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/snk-ceiling-pendant-led-light-139670.jpg",
+        "alt": {
+          "en": "SNK ceiling pendant led light - SHAGHAF HOME",
+          "ar": "SNK ceiling pendant led light"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -8588,7 +9338,22 @@
     "stock": 10,
     "sku": "CHA-DEF-1375",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/woven-bamboo-modern-hat-style-pendant-lamp-415720.jpg",
+        "alt": {
+          "en": "Woven Bamboo modern hat style pendant lamp - SHAGHAF HOME",
+          "ar": "Woven Bamboo modern hat style pendant lamp"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/woven-bamboo-modern-hat-style-pendant-lamp-187611.jpg",
+        "alt": {
+          "en": "Woven Bamboo modern hat style pendant lamp - SHAGHAF HOME",
+          "ar": "Woven Bamboo modern hat style pendant lamp"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -8667,7 +9432,22 @@
     "stock": 10,
     "sku": "CHA-DEF-1319",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/lumiere-royale-gold-crystal-chandelier-7403719.jpg",
+        "alt": {
+          "en": "Lumière Royale Gold Crystal Chandelier - SHAGHAF HOME",
+          "ar": "Lumière Royale Gold Crystal Chandelier"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/lumiere-royale-gold-crystal-chandelier-4467310.jpg",
+        "alt": {
+          "en": "Lumière Royale Gold Crystal Chandelier - SHAGHAF HOME",
+          "ar": "Lumière Royale Gold Crystal Chandelier"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -8695,7 +9475,22 @@
     "stock": 10,
     "sku": "CHA-GOL-1141",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/cc-modern-led-chandelier-805649.jpg",
+        "alt": {
+          "en": "Cc modern LED chandelier - SHAGHAF HOME",
+          "ar": "Cc modern LED chandelier"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/cc-modern-led-chandelier-479172.jpg",
+        "alt": {
+          "en": "Cc modern LED chandelier - SHAGHAF HOME",
+          "ar": "Cc modern LED chandelier"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -8751,7 +9546,22 @@
     "stock": 10,
     "sku": "CHA-LAR-1445",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/wood-rings-modern-design-chandelier-692249.jpg",
+        "alt": {
+          "en": "Wood rings modern design chandelier - SHAGHAF HOME",
+          "ar": "Wood rings modern design chandelier"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/wood-rings-modern-design-chandelier-264425.jpg",
+        "alt": {
+          "en": "Wood rings modern design chandelier - SHAGHAF HOME",
+          "ar": "Wood rings modern design chandelier"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -8807,7 +9617,22 @@
     "stock": 10,
     "sku": "COF-DEF-1345",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/solid-wood-oval-coffee-table-130387.jpg",
+        "alt": {
+          "en": "Solid Wood Oval Coffee Table - SHAGHAF HOME",
+          "ar": "Solid Wood Oval Coffee Table"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/solid-wood-oval-coffee-table-904386.jpg",
+        "alt": {
+          "en": "Solid Wood Oval Coffee Table - SHAGHAF HOME",
+          "ar": "Solid Wood Oval Coffee Table"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -8832,7 +9657,22 @@
     "stock": 10,
     "sku": "COF-DEF-1186",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/kolando-coffee-table-set-5052559.jpg",
+        "alt": {
+          "en": "Kolando Coffee table set - SHAGHAF HOME",
+          "ar": "Kolando Coffee table set"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/FullSizeRender_0ac93fd4-da29-4f50-85ef-1bfdc41b0c72.heic",
+        "alt": {
+          "en": "Kolando Coffee table set",
+          "ar": "Kolando Coffee table set"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -8858,7 +9698,22 @@
     "stock": 10,
     "sku": "COF-DEF-1092",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/belato-table-set-tv-table-coffee-table-with-modern-marble-finish-5611170.jpg",
+        "alt": {
+          "en": "Belato Table Set – TV Table & Coffee Table with Modern Marble Finish - SHAGHAF HOME",
+          "ar": "Belato Table Set – TV Table & Coffee Table with Modern Marble Finish"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/belato-table-set-tv-table-coffee-table-with-modern-marble-finish-9648139.jpg",
+        "alt": {
+          "en": "Belato Table Set – TV Table & Coffee Table with Modern Marble Finish - SHAGHAF HOME",
+          "ar": "Belato Table Set – TV Table & Coffee Table with Modern Marble Finish"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -8885,7 +9740,22 @@
     "stock": 0,
     "sku": "ACC-DEF-1131",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/cream-modern-designer-coffee-table-with-ambient-light-4193467.jpg",
+        "alt": {
+          "en": "Cream Modern Designer Coffee Table with ambient light - SHAGHAF HOME",
+          "ar": "Cream Modern Designer Coffee Table with ambient light"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/cream-modern-designer-coffee-table-with-ambient-light-1268230.jpg",
+        "alt": {
+          "en": "Cream Modern Designer Coffee Table with ambient light - SHAGHAF HOME",
+          "ar": "Cream Modern Designer Coffee Table with ambient light"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -8910,7 +9780,22 @@
     "stock": 10,
     "sku": "COF-DEF-1400",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/nero-nesting-cozy-coffee-table-set-white-ceramic-marble-top-with-black-metal-frame-2-piece-6528189.jpg",
+        "alt": {
+          "en": "Nero Nesting Cozy Coffee Table Set — White Ceramic Marble Top with Black Metal Frame (2 - Piece) - SHAGHAF HOME",
+          "ar": "Nero Nesting Cozy Coffee Table Set — White Ceramic Marble Top with Black Metal Frame (2-Piece)"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/nero-nesting-cozy-coffee-table-set-white-ceramic-marble-top-with-black-metal-frame-2-piece-5023733.jpg",
+        "alt": {
+          "en": "Nero Nesting Cozy Coffee Table Set — White Ceramic Marble Top with Black Metal Frame (2 - Piece) - SHAGHAF HOME",
+          "ar": "Nero Nesting Cozy Coffee Table Set — White Ceramic Marble Top with Black Metal Frame (2-Piece)"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -9275,7 +10160,22 @@
     "stock": 10,
     "sku": "DIN-DEF-1275",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/modern-rectangular-white-and-silver-dining-table-made-107482.jpg",
+        "alt": {
+          "en": "Modern rectangular white and silver dining table made - SHAGHAF HOME",
+          "ar": "Modern rectangular white and silver dining table"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/modern-rectangular-white-and-silver-dining-table-made-190045.jpg",
+        "alt": {
+          "en": "Modern rectangular white and silver dining table made - SHAGHAF HOME",
+          "ar": "Modern rectangular white and silver dining table"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -9300,7 +10200,22 @@
     "stock": 10,
     "sku": "STO-DEF-1050",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/arched-glass-display-cabinet-elegant-wooden-storage-unit-398220.jpg",
+        "alt": {
+          "en": "Arched Glass Display Cabinet – Elegant Wooden Storage Unit - SHAGHAF HOME",
+          "ar": "Arched Glass Display Cabinet – Elegant Wooden Storage Unit"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/arched-glass-display-cabinet-elegant-wooden-storage-unit-835862.jpg",
+        "alt": {
+          "en": "Arched Glass Display Cabinet – Elegant Wooden Storage Unit - SHAGHAF HOME",
+          "ar": "Arched Glass Display Cabinet – Elegant Wooden Storage Unit"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -9327,7 +10242,22 @@
     "stock": 10,
     "sku": "CON-DEF-1420",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/rustic-angel-wing-console-table-french-country-hallway-accent-452831.png",
+        "alt": {
+          "en": "Rustic Angel Wing Console Table – French Country Hallway Accent - SHAGHAF HOME",
+          "ar": "Rustic Angel Wing Console Table – French Country Hallway Accent"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/rustic-angel-wing-console-table-french-country-hallway-accent-618640.png",
+        "alt": {
+          "en": "Rustic Angel Wing Console Table – French Country Hallway Accent - SHAGHAF HOME",
+          "ar": "Rustic Angel Wing Console Table – French Country Hallway Accent"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -9354,7 +10284,22 @@
     "stock": 10,
     "sku": "ACC-DEF-1397",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/modern-wooden-console-table-elegant-storage-solution-188488.jpg",
+        "alt": {
+          "en": "Modern Wooden Console Table – Elegant Storage Solution - SHAGHAF HOME",
+          "ar": "Modern Wooden Console Table – Elegant Storage Solution"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/modern-wooden-console-table-elegant-storage-solution-181512.png",
+        "alt": {
+          "en": "Modern Wooden Console Table – Elegant Storage Solution - SHAGHAF HOME",
+          "ar": "Modern Wooden Console Table – Elegant Storage Solution"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -9511,7 +10456,22 @@
     "stock": 10,
     "sku": "DRE-DEF-1285",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/juliana-vanity-table-set-and-make-up-table-764115.jpg",
+        "alt": {
+          "en": "Juliana vanity table set and make up table - SHAGHAF HOME",
+          "ar": "Juliana vanity table set and make up table"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/juliana-vanity-table-set-and-make-up-table-210939.jpg",
+        "alt": {
+          "en": "Juliana vanity table set and make up table - SHAGHAF HOME",
+          "ar": "Juliana vanity table set and make up table"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -9538,7 +10498,22 @@
     "stock": 10,
     "sku": "DRE-DEF-1572",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/lucia-large-cabinet-dressing-table-vanity-5733001.png",
+        "alt": {
+          "en": "Lucia Large cabinet dressing table Vanity - SHAGHAF HOME",
+          "ar": "Lucia Large cabinet dressing table Vanity"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/lucia-large-cabinet-dressing-table-vanity-9917115.png",
+        "alt": {
+          "en": "Lucia Large cabinet dressing table Vanity - SHAGHAF HOME",
+          "ar": "Lucia Large cabinet dressing table Vanity"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -9565,7 +10540,22 @@
     "stock": 10,
     "sku": "DRE-DEF-1749",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/aveline-modern-vanity-dresser-with-led-mirror-storage-cabinet-3875919.png",
+        "alt": {
+          "en": "Aveline Modern Vanity Dresser with LED Mirror & Storage Cabinet - SHAGHAF HOME",
+          "ar": "Aveline Modern Vanity Dresser with LED Mirror & Storage Cabinet"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/aveline-modern-vanity-dresser-with-led-mirror-storage-cabinet-4674163.png",
+        "alt": {
+          "en": "Aveline Modern Vanity Dresser with LED Mirror & Storage Cabinet - SHAGHAF HOME",
+          "ar": "Aveline Modern Vanity Dresser with LED Mirror & Storage Cabinet"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -9592,7 +10582,22 @@
     "stock": 0,
     "sku": "DRE-DEF-1784",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/lunara-marble-vanity-dresser-with-led-mirror-6091952.png",
+        "alt": {
+          "en": "Lunara Marble Vanity Dresser with LED Mirror - SHAGHAF HOME",
+          "ar": "Lunara Marble Vanity Dresser with LED Mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/lunara-marble-vanity-dresser-with-led-mirror-7677950.png",
+        "alt": {
+          "en": "Lunara Marble Vanity Dresser with LED Mirror - SHAGHAF HOME",
+          "ar": "Lunara Marble Vanity Dresser with LED Mirror"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -9619,7 +10624,22 @@
     "stock": 0,
     "sku": "DRE-DEF-1793",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/viviana-dresser-and-make-up-table-672978.jpg",
+        "alt": {
+          "en": "Viviana dresser and make up table - SHAGHAF HOME",
+          "ar": "Viviana dresser and make up table"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/viviana-dresser-and-make-up-table-643824.jpg",
+        "alt": {
+          "en": "Viviana dresser and make up table - SHAGHAF HOME",
+          "ar": "Viviana dresser and make up table"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 5,
@@ -9791,7 +10811,22 @@
     "stock": 10,
     "sku": "ART-DEF-1062",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/artificial-ficus-tree-realistic-greenery-168634.png",
+        "alt": {
+          "en": "Artificial Ficus Tree – Realistic Greenery - SHAGHAF HOME",
+          "ar": "Artificial Ficus Tree – Realistic Greenery"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/artificial-ficus-tree-realistic-greenery-604943.jpg",
+        "alt": {
+          "en": "Artificial Ficus Tree – Realistic Greenery - SHAGHAF HOME",
+          "ar": "Artificial Ficus Tree – Realistic Greenery"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -9816,7 +10851,22 @@
     "stock": 10,
     "sku": "ART-DEF-1061",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/artificial-dracaena-reflexa-song-of-india-faux-plant-290162.jpg",
+        "alt": {
+          "en": "Artificial Dracaena Reflexa – Song of India Faux Plant - SHAGHAF HOME",
+          "ar": "Artificial Dracaena Reflexa – Song of India Faux Plant"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/artificial-dracaena-reflexa-song-of-india-faux-plant-666219.jpg",
+        "alt": {
+          "en": "Artificial Dracaena Reflexa – Song of India Faux Plant - SHAGHAF HOME",
+          "ar": "Artificial Dracaena Reflexa – Song of India Faux Plant"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -9841,7 +10891,22 @@
     "stock": 10,
     "sku": "ART-DEF-1060",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/artificial-dracaena-reflexa-plant-150cm-realistic-faux-greenery-708945.jpg",
+        "alt": {
+          "en": "Artificial Dracaena Reflexa Plant – 150cm Realistic Faux Greenery - SHAGHAF HOME",
+          "ar": "Artificial Dracaena Reflexa Plant – 150cm Realistic Faux Greenery"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/artificial-dracaena-reflexa-plant-150cm-realistic-faux-greenery-160006.jpg",
+        "alt": {
+          "en": "Artificial Dracaena Reflexa Plant – 150cm Realistic Faux Greenery - SHAGHAF HOME",
+          "ar": "Artificial Dracaena Reflexa Plant – 150cm Realistic Faux Greenery"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -9866,7 +10931,22 @@
     "stock": 10,
     "sku": "ART-DEF-1066",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/artificial-pampas-grass-tall-faux-decorative-plant-for-elegant-interiors-950727.jpg",
+        "alt": {
+          "en": "Artificial Pampas Grass – Tall Faux Decorative Plant for Elegant Interiors - SHAGHAF HOME",
+          "ar": "Artificial Pampas Grass – Tall Faux Decorative Plant for Elegant Interiors"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/artificial-pampas-grass-tall-faux-decorative-plant-for-elegant-interiors-320725.png",
+        "alt": {
+          "en": "Artificial Pampas Grass – Tall Faux Decorative Plant for Elegant Interiors - SHAGHAF HOME",
+          "ar": "Artificial Pampas Grass – Tall Faux Decorative Plant for Elegant Interiors"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -9891,7 +10971,22 @@
     "stock": 10,
     "sku": "ART-DEF-1059",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/artificial-cherry-blossom-tree-elegant-floral-decor-791041.png",
+        "alt": {
+          "en": "Artificial Cherry Blossom Tree – Elegant Floral Decor - SHAGHAF HOME",
+          "ar": "Artificial Cherry Blossom Tree – Elegant Floral Decor"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/artificial-cherry-blossom-tree-elegant-floral-decor-684320.png",
+        "alt": {
+          "en": "Artificial Cherry Blossom Tree – Elegant Floral Decor - SHAGHAF HOME",
+          "ar": "Artificial Cherry Blossom Tree – Elegant Floral Decor"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -10006,7 +11101,22 @@
     "stock": 10,
     "sku": "LED-DEF-1365",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/wavy-fabric-led-free-standing-mirror-728832.jpg",
+        "alt": {
+          "en": "Wavy Fabric LED Free standing Mirror - SHAGHAF HOME",
+          "ar": "Wavy Fabric LED Free standing Mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/wavy-fabric-led-free-standing-mirror-223302.webp",
+        "alt": {
+          "en": "Wavy Fabric LED Free standing Mirror - SHAGHAF HOME",
+          "ar": "Wavy Fabric LED Free standing Mirror"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -10034,7 +11144,22 @@
     "stock": 10,
     "sku": "MIR-DEF-1360",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/wave-plush-full-length-mirror-867588.png",
+        "alt": {
+          "en": "Wave Plush Full - Length Mirror - SHAGHAF HOME",
+          "ar": "Wave Plush Full-Length Mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/wave-plush-full-length-mirror-454785.png",
+        "alt": {
+          "en": "Wave Plush Full - Length Mirror - SHAGHAF HOME",
+          "ar": "Wave Plush Full-Length Mirror"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -10061,7 +11186,22 @@
     "stock": 10,
     "sku": "WAL-DEF-1091",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/auss-velvet-led-organic-floor-mirror-sculptural-full-length-mirror-180-80-cm-1408365.jpg",
+        "alt": {
+          "en": "Auss Velvet LED Organic Floor Mirror — Sculptural Full - Length Mirror 180 × 80 cm - SHAGHAF HOME",
+          "ar": "Auss Velvet LED Organic Floor Mirror — Sculptural Full-Length Mirror 180 × 80 cm"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/auss-velvet-led-organic-floor-mirror-sculptural-full-length-mirror-180-80-cm-9260571.jpg",
+        "alt": {
+          "en": "Auss Velvet LED Organic Floor Mirror — Sculptural Full - Length Mirror 180 × 80 cm - SHAGHAF HOME",
+          "ar": "Auss Velvet LED Organic Floor Mirror — Sculptural Full-Length Mirror 180 × 80 cm"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -10089,7 +11229,22 @@
     "stock": 10,
     "sku": "MIR-DEF-1415",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/plush-full-length-mirror-with-curved-velvet-frame-484224.png",
+        "alt": {
+          "en": "Plush Full - Length Mirror with Curved Velvet Frame - SHAGHAF HOME",
+          "ar": "Plush Full-Length Mirror with Curved Velvet Frame"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/plush-full-length-mirror-with-curved-velvet-frame-984562.png",
+        "alt": {
+          "en": "Plush Full - Length Mirror with Curved Velvet Frame - SHAGHAF HOME",
+          "ar": "Plush Full-Length Mirror with Curved Velvet Frame"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -10117,7 +11272,22 @@
     "stock": 10,
     "sku": "FUL-170-1627",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/full-length-window-arch-mirror-gold-134466.webp",
+        "alt": {
+          "en": "Full Length window arch Mirror (GOLD) - SHAGHAF HOME",
+          "ar": "Full Length window arch Mirror (GOLD)"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/full-length-window-arch-mirror-gold-176484.webp",
+        "alt": {
+          "en": "Full Length window arch Mirror (GOLD) - SHAGHAF HOME",
+          "ar": "Full Length window arch Mirror (GOLD)"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -10416,7 +11586,22 @@
     "stock": 0,
     "sku": "WAL-DEF-2074",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/full-length-rectangular-window-shop-wall-and-floor-mirror-180x90-cm-244879.jpg",
+        "alt": {
+          "en": "full length Rectangular window shop wall and floor mirror (180x90 CM) - SHAGHAF HOME",
+          "ar": "full length Rectangular window shop wall and floor mirror (180x90 CM)"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/full-length-rectangular-window-shop-wall-and-floor-mirror-180x90-cm-969180.jpg",
+        "alt": {
+          "en": "full length Rectangular window shop wall and floor mirror (180x90 CM) - SHAGHAF HOME",
+          "ar": "full length Rectangular window shop wall and floor mirror (180x90 CM)"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -10442,7 +11627,22 @@
     "stock": 10,
     "sku": "FLO-DEF-1273",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/large-half-moon-floor-lamp-563175.jpg",
+        "alt": {
+          "en": "Large half moon floor lamp - SHAGHAF HOME",
+          "ar": "Large half moon floor lamp"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/large-half-moon-floor-lamp-463537.jpg",
+        "alt": {
+          "en": "Large half moon floor lamp - SHAGHAF HOME",
+          "ar": "Large half moon floor lamp"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -10470,7 +11670,22 @@
     "stock": 10,
     "sku": "FLO-DEF-1133",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/curve-marble-table-floor-lamp-455878.jpg",
+        "alt": {
+          "en": "Curve marble table floor lamp - SHAGHAF HOME",
+          "ar": "Curve marble table floor lamp"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/curve-marble-table-floor-lamp-670572.jpg",
+        "alt": {
+          "en": "Curve marble table floor lamp - SHAGHAF HOME",
+          "ar": "Curve marble table floor lamp"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -10497,7 +11712,22 @@
     "stock": 10,
     "sku": "FLO-BLA-1335",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/side-face-floor-lamp-489447.jpg",
+        "alt": {
+          "en": "Side face floor lamp - SHAGHAF HOME",
+          "ar": "Side face floor lamp"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/side-face-floor-lamp-428076.jpg",
+        "alt": {
+          "en": "Side face floor lamp - SHAGHAF HOME",
+          "ar": "Side face floor lamp"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -10553,7 +11783,22 @@
     "stock": 10,
     "sku": "FLO-L:-1087",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/bamboo-tapered-floor-light-817756.webp",
+        "alt": {
+          "en": "Bamboo Tapered Floor Light - SHAGHAF HOME",
+          "ar": "Bamboo Tapered Floor Lamp"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/bamboo-tapered-floor-light-834124.jpg",
+        "alt": {
+          "en": "Bamboo Tapered Floor Light - SHAGHAF HOME",
+          "ar": "Bamboo Tapered Floor Lamp"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -10607,7 +11852,22 @@
     "stock": 10,
     "sku": "FLO-DEF-1430",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/sorato-floor-lamp-154436.jpg",
+        "alt": {
+          "en": "Sorato floor lamp - SHAGHAF HOME",
+          "ar": "Sorato floor lamp"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/sorato-floor-lamp-709188.jpg",
+        "alt": {
+          "en": "Sorato floor lamp - SHAGHAF HOME",
+          "ar": "Sorato floor lamp"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -10633,7 +11893,22 @@
     "stock": 10,
     "sku": "FLO-DEF-1313",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/pop-marble-black-floor-lamp-352346.jpg",
+        "alt": {
+          "en": "Pop marble black floor lamp - SHAGHAF HOME",
+          "ar": "Pop marble black floor lamp"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/pop-marble-black-floor-lamp-234784.jpg",
+        "alt": {
+          "en": "Pop marble black floor lamp - SHAGHAF HOME",
+          "ar": "Pop marble black floor lamp"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -10685,7 +11960,22 @@
     "stock": 10,
     "sku": "FLO-DEF-1132",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/curve-led-floor-lamp-123989.jpg",
+        "alt": {
+          "en": "Curve LED floor lamp - SHAGHAF HOME",
+          "ar": "Curve LED floor lamp"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/curve-led-floor-lamp-674256.jpg",
+        "alt": {
+          "en": "Curve LED floor lamp - SHAGHAF HOME",
+          "ar": "Curve LED floor lamp"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -10767,7 +12057,22 @@
     "stock": 10,
     "sku": "FLO-DEF-1381",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/merco-floor-lamp-721468.jpg",
+        "alt": {
+          "en": "Merco floor lamp - SHAGHAF HOME",
+          "ar": "Merco floor lamp"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/merco-floor-lamp-633421.jpg",
+        "alt": {
+          "en": "Merco floor lamp - SHAGHAF HOME",
+          "ar": "Merco floor lamp"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -10901,7 +12206,22 @@
     "stock": 0,
     "sku": "FLO-DEF-1134",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/curve-style-black-floor-lamp-225844.jpg",
+        "alt": {
+          "en": "Curve style black floor lamp - SHAGHAF HOME",
+          "ar": "Curve style black floor lamp"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/curve-style-black-floor-lamp-622062.jpg",
+        "alt": {
+          "en": "Curve style black floor lamp - SHAGHAF HOME",
+          "ar": "Curve style black floor lamp"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -11108,7 +12428,22 @@
     "stock": 10,
     "sku": "MIR-170-1532",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/veyra-black-arched-window-mirror-6188282.png",
+        "alt": {
+          "en": "Veyra Black Arched Window Mirror - SHAGHAF HOME",
+          "ar": "Veyra Black Arched Window Mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/veyra-black-arched-window-mirror-4468692.png",
+        "alt": {
+          "en": "Veyra Black Arched Window Mirror - SHAGHAF HOME",
+          "ar": "Veyra Black Arched Window Mirror"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -11177,7 +12512,22 @@
     "stock": 10,
     "sku": "MIR-DEF-1575",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/organic-walnut-finish-full-length-floor-mirror-18060-cm-5970327.png",
+        "alt": {
+          "en": "Organic Walnut Finish Full - Length Floor Mirror – 180×60 cm - SHAGHAF HOME",
+          "ar": "Organic Walnut Finish Full-Length Floor Mirror – 180×60 cm"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/organic-walnut-finish-full-length-floor-mirror-18060-cm-4457507.png",
+        "alt": {
+          "en": "Organic Walnut Finish Full - Length Floor Mirror – 180×60 cm - SHAGHAF HOME",
+          "ar": "Organic Walnut Finish Full-Length Floor Mirror – 180×60 cm"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -11205,7 +12555,22 @@
     "stock": 10,
     "sku": "ARC-DEF-1574",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/organic-walnut-wood-full-length-floor-mirror-18080-cm-7957886.png",
+        "alt": {
+          "en": "Organic Walnut Wood Full-Length Floor Mirror 180×80 cm - SHAGHAF HOME",
+          "ar": "Organic Walnut Wood Full-Length Floor Mirror 180×80 cm"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/organic-walnut-wood-full-length-floor-mirror-18080-cm-2618003.png",
+        "alt": {
+          "en": "Organic Walnut Wood Full-Length Floor Mirror 180×80 cm - SHAGHAF HOME",
+          "ar": "Organic Walnut Wood Full-Length Floor Mirror 180×80 cm"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -11665,7 +13030,22 @@
     "stock": 10,
     "sku": "WIN-DEF-1331",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/rounded-corners-full-length-window-mirror-765229.jpg",
+        "alt": {
+          "en": "Rounded corners full length window Mirror - SHAGHAF HOME",
+          "ar": "Rounded corners full length window Mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/rounded-corners-full-length-window-mirror-345034.jpg",
+        "alt": {
+          "en": "Rounded corners full length window Mirror - SHAGHAF HOME",
+          "ar": "Rounded corners full length window Mirror"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -11692,7 +13072,22 @@
     "stock": 10,
     "sku": "LED-DEF-1246",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/milfa-irregular-led-backlit-mirror-6394154.jpg",
+        "alt": {
+          "en": "Milfa irregular LED Backlit mirror - SHAGHAF HOME",
+          "ar": "Milfa irregular LED Backlit mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/milfa-irregular-led-backlit-mirror-899883.jpg",
+        "alt": {
+          "en": "Milfa irregular LED Backlit mirror - SHAGHAF HOME",
+          "ar": "Milfa irregular LED Backlit mirror"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -11720,7 +13115,22 @@
     "stock": 10,
     "sku": "IRR-150-1176",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/half-moon-frameless-backlit-wall-mirror-402370.jpg",
+        "alt": {
+          "en": "Half Moon frameless backlit wall Mirror - SHAGHAF HOME",
+          "ar": "Half Moon frameless backlit wall Mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/half-moon-frameless-backlit-wall-mirror-664429.jpg",
+        "alt": {
+          "en": "Half Moon frameless backlit wall Mirror - SHAGHAF HOME",
+          "ar": "Half Moon frameless backlit wall Mirror"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -11776,7 +13186,22 @@
     "stock": 10,
     "sku": "MIR-DEF-1113",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/black-wavy-full-length-mirror-solid-wood-frame-180x80-cm-8125598.png",
+        "alt": {
+          "en": "Black Wavy Full - Length Mirror – Solid Wood Frame (180x80 cm) - SHAGHAF HOME",
+          "ar": "Black Wavy Full-Length Mirror – Solid Wood Frame (180x80 cm)"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/black-wavy-full-length-mirror-solid-wood-frame-180x80-cm-7281277.png",
+        "alt": {
+          "en": "Black Wavy Full - Length Mirror – Solid Wood Frame (180x80 cm) - SHAGHAF HOME",
+          "ar": "Black Wavy Full-Length Mirror – Solid Wood Frame (180x80 cm)"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -11829,7 +13254,22 @@
     "stock": 10,
     "sku": "FUL-DEF-1167",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/framee-regular-framed-mirror-811465.jpg",
+        "alt": {
+          "en": "Frameé regular framed mirror - SHAGHAF HOME",
+          "ar": "Frameé regular framed mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/framee-regular-framed-mirror-213322.jpg",
+        "alt": {
+          "en": "Frameé regular framed mirror - SHAGHAF HOME",
+          "ar": "Frameé regular framed mirror"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -12202,7 +13642,22 @@
     "stock": 10,
     "sku": "HAN-BLA-1121",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/shoes-racks-plus-hanger-694904.jpg",
+        "alt": {
+          "en": "Shoes racks plus hanger - SHAGHAF HOME",
+          "ar": "Cat Ear Design Entryway Bench with Hooks - Modern Style"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/cat-ear-design-entryway-bench-with-hooks-modern-style-121011.jpg",
+        "alt": {
+          "en": "Cat Ear Design Entryway Bench with Hooks - Modern Style - SHAGHAF HOME",
+          "ar": "Cat Ear Design Entryway Bench with Hooks - Modern Style"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -12258,7 +13713,22 @@
     "stock": 10,
     "sku": "ACC-DEF-1419",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/red-black-arch-metal-clothing-organizer-9184456.jpg",
+        "alt": {
+          "en": "Red & Black Arch Metal Clothing Organizer - SHAGHAF HOME",
+          "ar": "Red & Black Arch Metal Clothing Organizer"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/red-black-arch-metal-clothing-organizer-9283844.jpg",
+        "alt": {
+          "en": "Red & Black Arch Metal Clothing Organizer - SHAGHAF HOME",
+          "ar": "Red & Black Arch Metal Clothing Organizer"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -12284,7 +13754,22 @@
     "stock": 10,
     "sku": "HAN-DEF-1684",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/luxury-large-metal-clothes-hanger-rack-stand-497659.jpg",
+        "alt": {
+          "en": "Luxury large metal clothes hanger RACK stand - SHAGHAF HOME",
+          "ar": "Luxury Large Metal Clothes Hanger Rack Stand"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/luxury-large-metal-clothes-hanger-rack-stand-202087.webp",
+        "alt": {
+          "en": "Luxury large metal clothes hanger RACK stand - SHAGHAF HOME",
+          "ar": "Luxury Large Metal Clothes Hanger Rack Stand"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -12309,7 +13794,22 @@
     "stock": 10,
     "sku": "HAN-DEF-1689",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/clothes-hanger-with-marble-base-541256.jpg",
+        "alt": {
+          "en": "Clothes hanger with marble base - SHAGHAF HOME",
+          "ar": "Clothes hanger with marble base"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/clothes-hanger-with-marble-base-874632.jpg",
+        "alt": {
+          "en": "Clothes hanger with marble base - SHAGHAF HOME",
+          "ar": "Clothes hanger with marble base"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -12434,7 +13934,22 @@
     "stock": 10,
     "sku": "FLO-DEF-1746",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/modern-gold-floor-lamp-with-coat-hooks-marble-base-168-cm-7217489.png",
+        "alt": {
+          "en": "Modern Gold Floor Lamp with Coat Hooks & Marble Base – 168 cm - SHAGHAF HOME",
+          "ar": "Modern Gold Floor Lamp with Coat Hooks & Marble Base – 168 cm"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/modern-gold-floor-lamp-with-coat-hooks-marble-base-168-cm-7507200.png",
+        "alt": {
+          "en": "Modern Gold Floor Lamp with Coat Hooks & Marble Base – 168 cm - SHAGHAF HOME",
+          "ar": "Modern Gold Floor Lamp with Coat Hooks & Marble Base – 168 cm"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -12646,7 +14161,22 @@
     "stock": 10,
     "sku": "MIR-DEF-1219",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/glowsphere-led-mirror-adjustable-light-for-modern-interiors-197495.jpg",
+        "alt": {
+          "en": "GlowSphere LED Mirror – Adjustable Light for Modern Interiors - SHAGHAF HOME",
+          "ar": "Frameless GlowSphere LED Mirror – Adjustable Light for Modern Interiors"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/glowsphere-led-mirror-adjustable-light-for-modern-interiors-510695.jpg",
+        "alt": {
+          "en": "GlowSphere LED Mirror – Adjustable Light for Modern Interiors - SHAGHAF HOME",
+          "ar": "Frameless GlowSphere LED Mirror – Adjustable Light for Modern Interiors"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -12673,7 +14203,22 @@
     "stock": 10,
     "sku": "MIR-DEF-1318",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/lunaglow-led-mirror-organic-shape-with-adjustable-lighting-728459.jpg",
+        "alt": {
+          "en": "LunaGlow LED Mirror – Organic Shape with Adjustable Lighting - SHAGHAF HOME",
+          "ar": "LunaGlow LED frameless Mirror – Organic Shape with Adjustable Lighting"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/lunaglow-led-mirror-organic-shape-with-adjustable-lighting-476107.jpg",
+        "alt": {
+          "en": "LunaGlow LED Mirror – Organic Shape with Adjustable Lighting - SHAGHAF HOME",
+          "ar": "LunaGlow LED frameless Mirror – Organic Shape with Adjustable Lighting"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -12699,7 +14244,22 @@
     "stock": 10,
     "sku": "MIR-MED-1465",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/101-irregular-shape-frameless-backlit-wall-mirror-160341.jpg",
+        "alt": {
+          "en": "101 Irregular Shape Frameless Backlit Wall Mirror - SHAGHAF HOME",
+          "ar": "101 Irregular Shape Frameless Backlit Wall Mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/101-irregular-shape-frameless-backlit-wall-mirror-266843.jpg",
+        "alt": {
+          "en": "101 Irregular Shape Frameless Backlit Wall Mirror - SHAGHAF HOME",
+          "ar": "101 Irregular Shape Frameless Backlit Wall Mirror"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -13347,7 +14907,22 @@
     "stock": 10,
     "sku": "GLA-DEF-1068",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/aurora-arch-glass-table-lamp-with-natural-marble-base-modern-led-designer-accent-light-7636545.jpg",
+        "alt": {
+          "en": "Aurora Arch Glass Table Lamp with Natural Marble Base – Modern LED Designer Accent Light - SHAGHAF HOME",
+          "ar": "Aurora Arch Glass Table Lamp with Natural Marble Base – Modern LED Designer Accent Light"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/aurora-arch-glass-table-lamp-with-natural-marble-base-modern-led-designer-accent-light-4840658.jpg",
+        "alt": {
+          "en": "Aurora Arch Glass Table Lamp with Natural Marble Base – Modern LED Designer Accent Light - SHAGHAF HOME",
+          "ar": "Aurora Arch Glass Table Lamp with Natural Marble Base – Modern LED Designer Accent Light"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -13450,7 +15025,22 @@
     "stock": 10,
     "sku": "FLO-DEF-1745",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/modern-led-tree-branch-floor-lamp-black-sculptural-standing-light-160-cm-1240880.jpg",
+        "alt": {
+          "en": "Modern LED Tree Branch Floor Lamp – Black Sculptural Standing Light, 160 cm - SHAGHAF HOME",
+          "ar": "Modern LED Tree Branch Floor Lamp – Black Sculptural Standing Light, 160 cm"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/modern-led-tree-branch-floor-lamp-black-sculptural-standing-light-160-cm-6618582.jpg",
+        "alt": {
+          "en": "Modern LED Tree Branch Floor Lamp – Black Sculptural Standing Light, 160 cm - SHAGHAF HOME",
+          "ar": "Modern LED Tree Branch Floor Lamp – Black Sculptural Standing Light, 160 cm"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -13475,7 +15065,22 @@
     "stock": 10,
     "sku": "HOM-DEF-1740",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/sculptural-foldable-paper-display-stand-ivory-3-sizes-3749020.png",
+        "alt": {
+          "en": "Sculptural Foldable Paper Display Stand – Ivory – 3 Sizes - SHAGHAF HOME",
+          "ar": "Sculptural Foldable Paper Display Stand – Ivory – 3 Sizes"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/sculptural-foldable-paper-display-stand-ivory-3-sizes-2268853.png",
+        "alt": {
+          "en": "Sculptural Foldable Paper Display Stand – Ivory – 3 Sizes - SHAGHAF HOME",
+          "ar": "Sculptural Foldable Paper Display Stand – Ivory – 3 Sizes"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -13501,7 +15106,22 @@
     "stock": 10,
     "sku": "BEA-BEI-1730",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/bean-bag-beige-white-indoor-outdoor-1057672.png",
+        "alt": {
+          "en": "Bean Bag – Beige & White | Indoor & Outdoor - SHAGHAF HOME",
+          "ar": "Bean Bag – Beige & White | Indoor & Outdoor"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/bean-bag-beige-white-indoor-outdoor-5825382.png",
+        "alt": {
+          "en": "Bean Bag – Beige & White | Indoor & Outdoor - SHAGHAF HOME",
+          "ar": "Bean Bag – Beige & White | Indoor & Outdoor"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -13625,7 +15245,22 @@
     "stock": 10,
     "sku": "ACC-GOL-1144",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/candle-aluminum-lantern-set-with-leather-handle-181455.jpg",
+        "alt": {
+          "en": "Candle aluminum lantern set with leather handle - SHAGHAF HOME",
+          "ar": "Candle aluminum lantern set with leather handle"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/candle-aluminum-lantern-set-with-leather-handle-455763.jpg",
+        "alt": {
+          "en": "Candle aluminum lantern set with leather handle - SHAGHAF HOME",
+          "ar": "Candle aluminum lantern set with leather handle"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -13679,7 +15314,22 @@
     "stock": 0,
     "sku": "RAM-LAR-1206",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/luna-ramadan-crescent-floor-lamp-led-decorative-moon-light-6078356.jpg",
+        "alt": {
+          "en": "Luna Ramadan Crescent Floor Lamp – LED Decorative Moon Light - SHAGHAF HOME",
+          "ar": "Luna Ramadan Crescent Floor Lamp – LED Decorative Moon Light"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/luna-ramadan-crescent-floor-lamp-led-decorative-moon-light-4223910.png",
+        "alt": {
+          "en": "Luna Ramadan Crescent Floor Lamp – LED Decorative Moon Light - SHAGHAF HOME",
+          "ar": "Luna Ramadan Crescent Floor Lamp – LED Decorative Moon Light"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -13735,7 +15385,22 @@
     "stock": 10,
     "sku": "ACC-DEF-1369",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/white-art-shape-candle-lantern-set-165303.jpg",
+        "alt": {
+          "en": "White art shape candle lantern set - SHAGHAF HOME",
+          "ar": "White art shape candle lantern set"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/white-art-shape-candle-lantern-set-203513.jpg",
+        "alt": {
+          "en": "White art shape candle lantern set - SHAGHAF HOME",
+          "ar": "White art shape candle lantern set"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -13760,7 +15425,22 @@
     "stock": 10,
     "sku": "ACC-DEF-1300",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/mubarak-crescent-lantern-led-lamp-mdf-decorative-lamp-80-80-cm-7533355.png",
+        "alt": {
+          "en": "Mubarak Crescent lantern LED Lamp – MDF Decorative Lamp (80 × 80 cm) - SHAGHAF HOME",
+          "ar": "Mubarak Crescent lantern LED Lamp – MDF Decorative Lamp (80 × 80 cm)"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/mubarak-crescent-lantern-led-lamp-mdf-decorative-lamp-80-80-cm-1298348.png",
+        "alt": {
+          "en": "Mubarak Crescent lantern LED Lamp – MDF Decorative Lamp (80 × 80 cm) - SHAGHAF HOME",
+          "ar": "Mubarak Crescent lantern LED Lamp – MDF Decorative Lamp (80 × 80 cm)"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -13787,7 +15467,22 @@
     "stock": 10,
     "sku": "ACC-SIL-1162",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/fancy-design-lanterns-set-973843.jpg",
+        "alt": {
+          "en": "Fancy design lanterns set - SHAGHAF HOME",
+          "ar": "Fancy design lanterns set"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/fancy-design-lanterns-set-600276.jpg",
+        "alt": {
+          "en": "Fancy design lanterns set - SHAGHAF HOME",
+          "ar": "Fancy design lanterns set"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -14038,7 +15733,22 @@
     "stock": 10,
     "sku": "ACC-DEF-1072",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/ayat-al-kursi-islamic-wall-art-937870.jpg",
+        "alt": {
+          "en": "Ayat Al-Kursi Islamic wall art - SHAGHAF HOME",
+          "ar": "Ayat Al-Kursi Islamic wall art"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/ayat-al-kursi-islamic-wall-art-301369.jpg",
+        "alt": {
+          "en": "Ayat Al-Kursi Islamic wall art - SHAGHAF HOME",
+          "ar": "Ayat Al-Kursi Islamic wall art"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -14560,7 +16270,22 @@
     "stock": 10,
     "sku": "TAB-DEF-1488",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/portofino-white-and-navy-bluenceramic-table-lamp-2005282.png",
+        "alt": {
+          "en": "Portofino white and navy bluenCeramic Table Lamp - SHAGHAF HOME",
+          "ar": "Portofino white and navy bluenCeramic Table Lamp"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/portofino-white-and-navy-bluenceramic-table-lamp-6581488.png",
+        "alt": {
+          "en": "Portofino white and navy bluenCeramic Table Lamp - SHAGHAF HOME",
+          "ar": "Portofino white and navy bluenCeramic Table Lamp"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -14945,7 +16670,22 @@
     "stock": 0,
     "sku": "MIR-100-1836",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/x-large-round-wall-mirror-120-cm-985324.jpg",
+        "alt": {
+          "en": "X LARGE Round wall Mirror 120 CM - SHAGHAF HOME",
+          "ar": "X LARGE Round wall Mirror"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/x-large-round-wall-mirror-120-cm-336622.jpg",
+        "alt": {
+          "en": "X LARGE Round wall Mirror 120 CM - SHAGHAF HOME",
+          "ar": "X LARGE Round wall Mirror"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -15013,7 +16753,22 @@
     "stock": 10,
     "sku": "RUG-200-1387",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/modern-abstract-distressed-rug-textured-silver-and-beige-design-601316.jpg",
+        "alt": {
+          "en": "Modern Abstract Distressed Rug – Textured Silver and Beige Design - SHAGHAF HOME",
+          "ar": "Modern Abstract Distressed Rug – Textured Silver and Beige Design"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/modern-abstract-distressed-rug-textured-silver-and-beige-design-622975.jpg",
+        "alt": {
+          "en": "Modern Abstract Distressed Rug – Textured Silver and Beige Design - SHAGHAF HOME",
+          "ar": "Modern Abstract Distressed Rug – Textured Silver and Beige Design"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -15067,7 +16822,22 @@
     "stock": 10,
     "sku": "RUG-MED-1476",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/fiman-printed-rug-carpet-543964.jpg",
+        "alt": {
+          "en": "FIMAN printed Rug/ carpet - SHAGHAF HOME",
+          "ar": "FIMAN printed Rug/ carpet"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/fiman-printed-rug-carpet-469810.jpg",
+        "alt": {
+          "en": "FIMAN printed Rug/ carpet - SHAGHAF HOME",
+          "ar": "FIMAN printed Rug/ carpet"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -15121,7 +16891,22 @@
     "stock": 10,
     "sku": "CAR-200-1609",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/modern-grey-white-swirl-rug-abstract-large-area-carpet-1335255.png",
+        "alt": {
+          "en": "Modern Grey & White Swirl Rug – Abstract Large Area Carpet - SHAGHAF HOME",
+          "ar": "Modern Grey & White Swirl Rug – Abstract Large Area Carpet"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/modern-grey-white-swirl-rug-abstract-large-area-carpet-8301033.png",
+        "alt": {
+          "en": "Modern Grey & White Swirl Rug – Abstract Large Area Carpet - SHAGHAF HOME",
+          "ar": "Modern Grey & White Swirl Rug – Abstract Large Area Carpet"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -15646,7 +17431,22 @@
     "stock": 0,
     "sku": "ACC-DEF-1861",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/crystal-arch-table-clock-163876.jpg",
+        "alt": {
+          "en": "Crystal Arch Table Clock - SHAGHAF HOME",
+          "ar": "Crystal Arch Table Clock"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/crystal-arch-table-clock-624863.jpg",
+        "alt": {
+          "en": "Crystal Arch Table Clock - SHAGHAF HOME",
+          "ar": "Crystal Arch Table Clock"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -15671,7 +17471,22 @@
     "stock": 0,
     "sku": "SCU-DEF-1891",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/rabbit-sculpture-storage-611368.jpg",
+        "alt": {
+          "en": "rabbit sculpture storage - SHAGHAF HOME",
+          "ar": "rabbit sculpture storage"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/rabbit-sculpture-storage-118921.jpg",
+        "alt": {
+          "en": "rabbit sculpture storage - SHAGHAF HOME",
+          "ar": "rabbit sculpture storage"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -15697,7 +17512,22 @@
     "stock": 0,
     "sku": "SCU-BLA-1902",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/love-sculpture-hug-abstract-561205.jpg",
+        "alt": {
+          "en": "Love sculpture hug abstract - SHAGHAF HOME",
+          "ar": "Love Sculpture Hug Abstract"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/love-sculpture-hug-abstract-359321.jpg",
+        "alt": {
+          "en": "Love sculpture hug abstract - SHAGHAF HOME",
+          "ar": "Love Sculpture Hug Abstract"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -15752,7 +17582,22 @@
     "stock": 0,
     "sku": "ACC-DEF-1950",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/arcadia-illuminated-wall-sculpture-art-9008986.jpg",
+        "alt": {
+          "en": "Arcadia Illuminated Wall Sculpture art - SHAGHAF HOME",
+          "ar": "Arcadia Illuminated Wall Sculpture art"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/IMG-0599.jpg",
+        "alt": {
+          "en": "Arcadia Illuminated Wall Sculpture art",
+          "ar": "Arcadia Illuminated Wall Sculpture art"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -15777,7 +17622,22 @@
     "stock": 0,
     "sku": "SCU-DEF-2066",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/familia-sculpture-947310.jpg",
+        "alt": {
+          "en": "Familia Sculpture - SHAGHAF HOME",
+          "ar": "Familia Sculpture"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/familia-sculpture-543564.jpg",
+        "alt": {
+          "en": "Familia Sculpture - SHAGHAF HOME",
+          "ar": "Familia Sculpture"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -15852,7 +17712,22 @@
     "stock": 10,
     "sku": "ACC-DEF-1129",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/contemporary-magnesium-mud-accent-side-table-7168716.png",
+        "alt": {
+          "en": "Contemporary Magnesium Mud accent Side Table - SHAGHAF HOME",
+          "ar": "Contemporary Magnesium Mud accent Side Table"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/contemporary-magnesium-mud-accent-side-table-2665151.png",
+        "alt": {
+          "en": "Contemporary Magnesium Mud accent Side Table - SHAGHAF HOME",
+          "ar": "Contemporary Magnesium Mud accent Side Table"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -15877,7 +17752,22 @@
     "stock": 10,
     "sku": "SID-DEF-1382",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/minimalist-white-side-table-306933.jpg",
+        "alt": {
+          "en": "Minimalist white side table - SHAGHAF HOME",
+          "ar": "Minimalist white side table"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/minimalist-white-side-table-186235.jpg",
+        "alt": {
+          "en": "Minimalist white side table - SHAGHAF HOME",
+          "ar": "Minimalist white side table"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -15902,7 +17792,22 @@
     "stock": 10,
     "sku": "SCU-DEF-1271",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/modern-minimalist-sculptural-stone-like-side-table-5366061.jpg",
+        "alt": {
+          "en": "Modern Minimalist Sculptural stone like side table - SHAGHAF HOME",
+          "ar": "Modern Minimalist Sculptural stone like side table"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/modern-minimalist-sculptural-stone-like-side-table-4455816.jpg",
+        "alt": {
+          "en": "Modern Minimalist Sculptural stone like side table - SHAGHAF HOME",
+          "ar": "Modern Minimalist Sculptural stone like side table"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -15927,7 +17832,22 @@
     "stock": 10,
     "sku": "ACC-DEF-1259",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/modern-gold-side-table-with-dual-topped-shelves-960737.jpg",
+        "alt": {
+          "en": "Modern Gold Side Table with Dual Topped Shelves - SHAGHAF HOME",
+          "ar": "Modern Gold Side Table with Dual Topped Shelves"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/modern-gold-side-table-with-dual-topped-shelves-657286.png",
+        "alt": {
+          "en": "Modern Gold Side Table with Dual Topped Shelves - SHAGHAF HOME",
+          "ar": "Modern Gold Side Table with Dual Topped Shelves"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -15952,7 +17872,22 @@
     "stock": 10,
     "sku": "ACC-DEF-1339",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/smart-round-side-table-with-bluetooth-speaker-wireless-charging-rgb-led-qms-7-7097593.png",
+        "alt": {
+          "en": "Smart Round Side Table with Bluetooth Speaker, Wireless Charging & RGB LED (QMS - 7) - SHAGHAF HOME",
+          "ar": "Smart Round Side Table with Bluetooth Speaker, Wireless Charging & RGB LED (QMS-7)"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/smart-round-side-table-with-bluetooth-speaker-wireless-charging-rgb-led-qms-7-2748607.jpg",
+        "alt": {
+          "en": "Smart Round Side Table with Bluetooth Speaker, Wireless Charging & RGB LED (QMS - 7) - SHAGHAF HOME",
+          "ar": "Smart Round Side Table with Bluetooth Speaker, Wireless Charging & RGB LED (QMS-7)"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -16263,7 +18198,22 @@
     "stock": 10,
     "sku": "STO-DEF-1456",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/zuda-books-shelves-display-551296.jpg",
+        "alt": {
+          "en": "Zuda Books shelves display - SHAGHAF HOME",
+          "ar": "Zuda bookshelf stand wabi sabi style"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/zuda-books-shelves-display-200151.jpg",
+        "alt": {
+          "en": "Zuda Books shelves display - SHAGHAF HOME",
+          "ar": "Zuda bookshelf stand wabi sabi style"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -16288,7 +18238,22 @@
     "stock": 10,
     "sku": "ACC-WHI-1314",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/lumia-nordic-soft-touch-waterproof-basket-and-storage-9608763.jpg",
+        "alt": {
+          "en": "Lumia Nordic Soft - Touch Waterproof Basket and storage - SHAGHAF HOME",
+          "ar": "Lumia Nordic Soft-Touch Waterproof Basket and storage"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/lumia-nordic-soft-touch-waterproof-basket-and-storage-2293477.jpg",
+        "alt": {
+          "en": "Lumia Nordic Soft - Touch Waterproof Basket and storage - SHAGHAF HOME",
+          "ar": "Lumia Nordic Soft-Touch Waterproof Basket and storage"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -16356,7 +18321,22 @@
     "stock": 10,
     "sku": "ACC-DEF-1404",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/multi-functional-stackable-storage-cabinet-modern-pp-plastic-organizer-with-wheels-134951.jpg",
+        "alt": {
+          "en": "Multi - Functional Stackable Storage Cabinet – Modern PP Plastic Organizer with Wheels - SHAGHAF HOME",
+          "ar": "Multi-Functional Stackable Storage Cabinet – Modern PP Plastic Organizer with Wheels"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/multi-functional-stackable-storage-cabinet-modern-pp-plastic-organizer-with-wheels-745211.jpg",
+        "alt": {
+          "en": "Multi - Functional Stackable Storage Cabinet – Modern PP Plastic Organizer with Wheels - SHAGHAF HOME",
+          "ar": "Multi-Functional Stackable Storage Cabinet – Modern PP Plastic Organizer with Wheels"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -16487,7 +18467,22 @@
     "stock": 10,
     "sku": "ACC-DEF-1250",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/gold-176017.jpg",
+        "alt": {
+          "en": "Gold - SHAGHAF HOME",
+          "ar": "Minimalist Gold Glass Lamp – Chic Lighting for Modern Interiors"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/gold-317894.jpg",
+        "alt": {
+          "en": "Gold - SHAGHAF HOME",
+          "ar": "Minimalist Gold Glass Lamp – Chic Lighting for Modern Interiors"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -16513,7 +18508,22 @@
     "stock": 10,
     "sku": "HOM-DEF-1272",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/modern-minimalist-table-lamp-remote-control-soft-ambient-glow-362099.jpg",
+        "alt": {
+          "en": "Modern Minimalist Table Lamp – Remote Control & Soft Ambient Glow - SHAGHAF HOME",
+          "ar": "Modern Minimalist Table Lamp – Remote Control & Soft Ambient Glow"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/modern-minimalist-table-lamp-remote-control-soft-ambient-glow-626070.jpg",
+        "alt": {
+          "en": "Modern Minimalist Table Lamp – Remote Control & Soft Ambient Glow - SHAGHAF HOME",
+          "ar": "Modern Minimalist Table Lamp – Remote Control & Soft Ambient Glow"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -16538,7 +18548,22 @@
     "stock": 10,
     "sku": "ACC-DEF-1524",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/modern-travertine-marble-metal-table-lamp-3325826.jpg",
+        "alt": {
+          "en": "Modern Travertine Marble & Metal Table Lamp - SHAGHAF HOME",
+          "ar": "Modern Travertine Marble & Metal Table Lamp"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/modern-travertine-marble-metal-table-lamp-8803183.jpg",
+        "alt": {
+          "en": "Modern Travertine Marble & Metal Table Lamp - SHAGHAF HOME",
+          "ar": "Modern Travertine Marble & Metal Table Lamp"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -16564,7 +18589,22 @@
     "stock": 10,
     "sku": "TAB-DEF-1598",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/modern-textured-dome-table-lamp-warm-ambient-bedside-lamp-9426391.png",
+        "alt": {
+          "en": "Modern Textured Dome Table Lamp – Warm Ambient Bedside Lamp - SHAGHAF HOME",
+          "ar": "Modern Textured Dome Table Lamp – Warm Ambient Bedside Lamp"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/modern-textured-dome-table-lamp-warm-ambient-bedside-lamp-6511158.png",
+        "alt": {
+          "en": "Modern Textured Dome Table Lamp – Warm Ambient Bedside Lamp - SHAGHAF HOME",
+          "ar": "Modern Textured Dome Table Lamp – Warm Ambient Bedside Lamp"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -16640,7 +18680,22 @@
     "stock": 10,
     "sku": "TV-DEF-1348",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/maga-modern-wood-tv-table-529233.jpg",
+        "alt": {
+          "en": "MAGA modern wood tv table - SHAGHAF HOME",
+          "ar": "MAGA modern wood tv table"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/maga-modern-wood-tv-table-354570.jpg",
+        "alt": {
+          "en": "MAGA modern wood tv table - SHAGHAF HOME",
+          "ar": "MAGA modern wood tv table"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -16665,7 +18720,22 @@
     "stock": 10,
     "sku": "TV-DEF-1510",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/minimalist-wooden-tv-stand-modern-media-console-with-storage-168455.jpg",
+        "alt": {
+          "en": "Minimalist Wooden TV Stand – Modern Media Console with Storage - SHAGHAF HOME",
+          "ar": "Minimalist Wooden TV Stand – Modern Media Console with Storage"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/minimalist-wooden-tv-stand-modern-media-console-with-storage-177082.jpg",
+        "alt": {
+          "en": "Minimalist Wooden TV Stand – Modern Media Console with Storage - SHAGHAF HOME",
+          "ar": "Minimalist Wooden TV Stand – Modern Media Console with Storage"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -16691,7 +18761,22 @@
     "stock": 0,
     "sku": "TV-DEF-2091",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/hokko-white-tv-unit-182211.jpg",
+        "alt": {
+          "en": "Hokko white Tv unit - SHAGHAF HOME",
+          "ar": "Hokko white Tv unit"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/hokko-white-tv-unit-126025.jpg",
+        "alt": {
+          "en": "Hokko white Tv unit - SHAGHAF HOME",
+          "ar": "Hokko white Tv unit"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -16716,7 +18801,22 @@
     "stock": 10,
     "sku": "ACC-DEF-1254",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/modern-acrylic-transparent-vases-set-2-vases-251715.jpg",
+        "alt": {
+          "en": "Modern acrylic transparent vases SET ( 2 vases ) - SHAGHAF HOME",
+          "ar": "Modern acrylic transparent vases SET ( 2 vases )"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/modern-acrylic-transparent-vases-set-2-vases-689157.jpg",
+        "alt": {
+          "en": "Modern acrylic transparent vases SET ( 2 vases ) - SHAGHAF HOME",
+          "ar": "Modern acrylic transparent vases SET ( 2 vases )"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -16922,7 +19022,22 @@
     "stock": 10,
     "sku": "NEO-60C-1302",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/neon-glow-marilyn-art-frame-led-wall-decor-636600.png",
+        "alt": {
+          "en": "Neon Glow Marilyn Art Frame – LED Wall Decor - SHAGHAF HOME",
+          "ar": "Neon Glow Marilyn Art Frame – LED Wall Decor"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/neon-glow-marilyn-art-frame-led-wall-decor-771055.jpg",
+        "alt": {
+          "en": "Neon Glow Marilyn Art Frame – LED Wall Decor - SHAGHAF HOME",
+          "ar": "Neon Glow Marilyn Art Frame – LED Wall Decor"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -16962,7 +19077,22 @@
     "stock": 10,
     "sku": "WAL-MED-1124",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/chic-feline-duo-in-traditional-elegance-695673.jpg",
+        "alt": {
+          "en": "Chic Feline Duo in Traditional Elegance - SHAGHAF HOME",
+          "ar": "Chic Feline Duo in Traditional Elegance"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/chic-feline-duo-in-traditional-elegance-897246.jpg",
+        "alt": {
+          "en": "Chic Feline Duo in Traditional Elegance - SHAGHAF HOME",
+          "ar": "Chic Feline Duo in Traditional Elegance"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -17016,7 +19146,22 @@
     "stock": 10,
     "sku": "WAL-DEF-1247",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/milos-iron-wall-clock-605603.webp",
+        "alt": {
+          "en": "MILOS iron wall clock - SHAGHAF HOME",
+          "ar": "MILOS iron wall clock"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/milos-iron-wall-clock-134161.webp",
+        "alt": {
+          "en": "MILOS iron wall clock - SHAGHAF HOME",
+          "ar": "MILOS iron wall clock"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -17254,7 +19399,22 @@
     "stock": 10,
     "sku": "WAL-BLA-1281",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/led-1x-wall-light-894826.jpg",
+        "alt": {
+          "en": "LED 1X wall light - SHAGHAF HOME",
+          "ar": "LED 1X wall light"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/led-1x-wall-light-653970.jpg",
+        "alt": {
+          "en": "LED 1X wall light - SHAGHAF HOME",
+          "ar": "LED 1X wall light"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -17308,7 +19468,22 @@
     "stock": 10,
     "sku": "WAL-STY-1343",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/products/luxury-marble-wall-light-186006.jpg",
+        "alt": {
+          "en": "Luxury Marble wall light - SHAGHAF HOME",
+          "ar": "Luxury Marble wall light"
+        }
+      },
+      {
+        "path": "/cdn/shop/products/luxury-marble-wall-light-215562.jpg",
+        "alt": {
+          "en": "Luxury Marble wall light - SHAGHAF HOME",
+          "ar": "Luxury Marble wall light"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -17362,7 +19537,22 @@
     "stock": 10,
     "sku": "ACC-DEF-1123",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/inspired-ceramic-wall-light-modern-artisanal-glow-for-elegant-interiors-501824.jpg",
+        "alt": {
+          "en": "Inspired Ceramic Wall Light – Modern Artisanal Glow for Elegant Interiors - SHAGHAF HOME",
+          "ar": "Ceramic Wall Light – Modern Artisanal Glow for Elegant Interiors"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/inspired-ceramic-wall-light-modern-artisanal-glow-for-elegant-interiors-196664.jpg",
+        "alt": {
+          "en": "Inspired Ceramic Wall Light – Modern Artisanal Glow for Elegant Interiors - SHAGHAF HOME",
+          "ar": "Ceramic Wall Light – Modern Artisanal Glow for Elegant Interiors"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -17387,7 +19577,22 @@
     "stock": 0,
     "sku": "HOM-GOL-1085",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/aurora-crystal-wall-lamp-3-color-led-4941774.jpg",
+        "alt": {
+          "en": "Aurora Crystal Wall Lamp – 3 - Color LED - SHAGHAF HOME",
+          "ar": "Aurora Crystal Wall Lamp – 3-Color LED"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/aurora-crystal-wall-lamp-3-color-led-9751106.jpg",
+        "alt": {
+          "en": "Aurora Crystal Wall Lamp – 3 - Color LED - SHAGHAF HOME",
+          "ar": "Aurora Crystal Wall Lamp – 3-Color LED"
+        }
+      }
+    ],
     "variants": [
       {
         "title": {
@@ -17443,7 +19648,22 @@
     "stock": 10,
     "sku": "HOM-DEF-1434",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/vertical-dual-globe-travertine-wall-lamp-50cm-6636642.jpg",
+        "alt": {
+          "en": "Vertical Dual Globe Travertine Wall Lamp – 50cm - SHAGHAF HOME",
+          "ar": "Vertical Dual Globe Travertine Wall Lamp – 50cm"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/vertical-dual-globe-travertine-wall-lamp-50cm-8072586.jpg",
+        "alt": {
+          "en": "Vertical Dual Globe Travertine Wall Lamp – 50cm - SHAGHAF HOME",
+          "ar": "Vertical Dual Globe Travertine Wall Lamp – 50cm"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -17675,7 +19895,22 @@
     "stock": 10,
     "sku": "SOF-DEF-1084",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/auro-sculpted-accent-chair-solid-wood-soft-beige-upholstery-9064592.jpg",
+        "alt": {
+          "en": "Auro Sculpted Accent Chair – Solid Wood & Soft Beige Upholstery - SHAGHAF HOME",
+          "ar": "Auro Sculpted Accent Chair – Solid Wood & Soft Beige Upholstery"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/auro-sculpted-accent-chair-solid-wood-soft-beige-upholstery-1412465.png",
+        "alt": {
+          "en": "Auro Sculpted Accent Chair – Solid Wood & Soft Beige Upholstery - SHAGHAF HOME",
+          "ar": "Auro Sculpted Accent Chair – Solid Wood & Soft Beige Upholstery"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
@@ -17701,7 +19936,22 @@
     "stock": 10,
     "sku": "CHA-DEF-1386",
     "status": "active",
-    "images": [],
+    "images": [
+      {
+        "path": "/cdn/shop/files/modern-led-ring-chandelier-with-spheres-2097582.jpg",
+        "alt": {
+          "en": "Modern LED Ring Chandelier with Spheres - SHAGHAF HOME",
+          "ar": "Modern LED Ring Chandelier with Spheres"
+        }
+      },
+      {
+        "path": "/cdn/shop/files/modern-led-ring-chandelier-with-spheres-6728873.jpg",
+        "alt": {
+          "en": "Modern LED Ring Chandelier with Spheres - SHAGHAF HOME",
+          "ar": "Modern LED Ring Chandelier with Spheres"
+        }
+      }
+    ],
     "variants": [],
     "rating": {
       "average": 0,
