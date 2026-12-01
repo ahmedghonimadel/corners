@@ -41,7 +41,7 @@ vi.mock('@/lib/queries/storefront', () => ({
   useSettings: vi.fn(() => ({
     data: {
       brand: {
-        name: 'SHAGHAF HOME',
+        name: 'CORNERS',
         logo: '/cdn/shop/files/black_logo.png',
         logo_white: null,
       },
@@ -73,7 +73,7 @@ const sampleProduct = {
   id: 101,
   handle: 'marble-tray',
   title: 'Marble Tray',
-  vendor: 'Shaghaf Home',
+  vendor: 'Corners',
   price: { amount: 25000, currency: 'AED' as const },
   compare_at_price: null,
   available: true,
@@ -97,7 +97,7 @@ const samplePost = {
   excerpt: 'Reflect light and add visual depth to your dining room.',
   image: { url: '/cdn/shop/articles/mirror.jpg', alt: 'Mirror article' },
   published_at: '2026-11-27T10:00:00Z',
-  author: 'Shaghaf Editorial',
+  author: 'Corners Editorial',
 }
 
 describe('Home section registry', () => {

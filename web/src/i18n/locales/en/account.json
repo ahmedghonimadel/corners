@@ -1,7 +1,7 @@
 {
   "login": {
     "title": "Sign in",
-    "subtitle": "Access your Shaghaf Home account and order history.",
+    "subtitle": "Access your Corners account and order history.",
     "email": "Email",
     "password": "Password",
     "remember": "Remember me",
@@ -14,7 +14,7 @@
   },
   "register": {
     "title": "Create account",
-    "subtitle": "Join Shaghaf Home for faster checkout and order tracking.",
+    "subtitle": "Join Corners for faster checkout and order tracking.",
     "name": "Full name",
     "email": "Email",
     "phone": "Phone number (optional)",

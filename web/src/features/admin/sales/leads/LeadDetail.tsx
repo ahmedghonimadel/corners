@@ -536,7 +536,7 @@ export function LeadDetail() {
                       <span
                         className={[
                           'absolute -start-[21px] top-2 h-2.5 w-2.5 rounded-full border-2 border-white',
-                          isSystem ? 'bg-neutral-400' : 'bg-[#cebb8d]',
+                          isSystem ? 'bg-neutral-400' : 'bg-[#400112]',
                         ].join(' ')}
                         aria-hidden="true"
                       />
@@ -660,7 +660,7 @@ export function LeadDetail() {
                   {lead.order ? (
                     <Link
                       to={localizePath(`/admin/orders/${lead.order.id}`)}
-                      className="font-semibold text-[#8a6d2b] hover:underline"
+                      className="font-semibold text-[#400112] hover:underline"
                     >
                       {lead.order.number}
                     </Link>
@@ -676,7 +676,7 @@ export function LeadDetail() {
                   {lead.form_submission_id ? (
                     <Link
                       to={localizePath('/admin/forms')}
-                      className="font-semibold text-[#8a6d2b] hover:underline"
+                      className="font-semibold text-[#400112] hover:underline"
                     >
                       {t('detail.formSubmissionRef', { id: lead.form_submission_id })}
                     </Link>

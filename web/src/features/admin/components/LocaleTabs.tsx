@@ -31,7 +31,7 @@ export function LocaleTabs({
         aria-selected={activeLocale === 'en'}
         onClick={() => onChange('en')}
         className={[
-          'inline-flex items-center gap-1.5 rounded px-3 py-1.5 text-xs font-semibold transition-colors focus-visible:ring-2 focus-visible:ring-[#cebb8d] focus-visible:outline-none',
+          'inline-flex items-center gap-1.5 rounded px-3 py-1.5 text-xs font-semibold transition-colors focus-visible:ring-2 focus-visible:ring-[#400112] focus-visible:outline-none',
           activeLocale === 'en'
             ? 'bg-white text-neutral-950 shadow-xs'
             : 'text-neutral-600 hover:text-neutral-950',
@@ -48,7 +48,7 @@ export function LocaleTabs({
         aria-selected={activeLocale === 'ar'}
         onClick={() => onChange('ar')}
         className={[
-          'inline-flex items-center gap-1.5 rounded px-3 py-1.5 text-xs font-semibold transition-colors focus-visible:ring-2 focus-visible:ring-[#cebb8d] focus-visible:outline-none',
+          'inline-flex items-center gap-1.5 rounded px-3 py-1.5 text-xs font-semibold transition-colors focus-visible:ring-2 focus-visible:ring-[#400112] focus-visible:outline-none',
           activeLocale === 'ar'
             ? 'bg-white text-neutral-950 shadow-xs'
             : 'text-neutral-600 hover:text-neutral-950',

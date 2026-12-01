@@ -119,7 +119,7 @@ export function SlideshowSection({ section }: { section: HomeSection }) {
                 className="content-over-media"
                 style={{
                   ['--content-over-media-content-max-width' as string]: '780px',
-                  ['--content-over-media-overlay' as string]: '0 0 0 / 0.3',
+                  ['--content-over-media-overlay' as string]: hasText ? '0 0 0 / 0.3' : '0 0 0 / 0',
                 }}
               >
                 <ResponsiveImage

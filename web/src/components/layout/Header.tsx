@@ -15,7 +15,7 @@ export type HeaderProps = {
   onOpenSearch: () => void
 }
 
-const DEFAULT_LOGO = '/cdn/shop/files/black_logo.png'
+const DEFAULT_LOGO = '/brand/corners-logo.png'
 
 function UaeFlagIcon() {
   return (
@@ -262,8 +262,8 @@ export function Header({ onOpenMobileMenu, onOpenSearch }: HeaderProps) {
               src={logoUrl}
               alt={brandName}
               priority
-              width={100}
-              height={59}
+              width={150}
+              height={35}
               className="header__logo-image"
             />
           </LocalizedLink>

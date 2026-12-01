@@ -49,7 +49,7 @@ export function LeadListView({ leads, meta, onPageChange }: LeadListViewProps) {
                   <div>
                     <Link
                       to={localizePath(`/admin/leads/${lead.id}`)}
-                      className="font-semibold text-neutral-950 hover:text-[#8a6d2b] hover:underline"
+                      className="font-semibold text-neutral-950 hover:text-[#400112] hover:underline"
                     >
                       {lead.name}
                     </Link>

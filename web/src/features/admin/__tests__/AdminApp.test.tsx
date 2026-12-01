@@ -20,7 +20,7 @@ vi.mock('@/features/account/hooks', () => ({
 vi.mock('@/lib/queries/storefront', () => ({
   useSettings: () => ({
     data: {
-      brand: { name: 'SHAGHAF HOME', logo: '', logo_white: null },
+      brand: { name: 'CORNERS', logo: '', logo_white: null },
     },
   }),
 }))

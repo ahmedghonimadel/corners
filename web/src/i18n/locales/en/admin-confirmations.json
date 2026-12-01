@@ -48,7 +48,7 @@
     "cancelOrder": "Cancel Order",
     "invalidPhone": "No valid phone"
   },
-  "whatsappMessage": "Hello! We are contacting you from Shaghaf Home to confirm your Cash on Delivery order {{number}} ({{count}} items, total {{total}}). Could you please confirm your delivery address and availability?",
+  "whatsappMessage": "Hello! We are contacting you from Corners to confirm your Cash on Delivery order {{number}} ({{count}} items, total {{total}}). Could you please confirm your delivery address and availability?",
   "logDialog": {
     "title": "Log Contact Result — {{number}}",
     "channelLabel": "Contact Channel",

@@ -15,7 +15,12 @@ export function Seo({ title, description, noIndex = false }: SeoProps) {
   const { data: settings } = useSettings()
 
   const brandName = settings?.brand?.name ?? t('brand.name')
-  const fullTitle = title ? `${title} | ${brandName}` : brandName
+  // Pages whose own title already names the brand keep it once.
+  const fullTitle = !title
+    ? brandName
+    : [brandName, t('brand.name')].some((name) => title.toLowerCase().includes(name.toLowerCase()))
+      ? title
+      : `${title} | ${brandName}`
 
   useEffect(() => {
     document.title = fullTitle

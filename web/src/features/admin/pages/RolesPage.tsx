@@ -76,7 +76,7 @@ export default function RolesPage() {
     <div className="space-y-6">
       <AdminPageHeader title={t('roles.title')} subtitle={t('roles.subtitle')} />
 
-      <div className="rounded-md border border-[#cebb8d]/40 bg-[#fff8e7] px-4 py-3 text-sm text-[#6b531b]">
+      <div className="rounded-md border border-[#400112]/40 bg-[#fef0d5] px-4 py-3 text-sm text-[#6b531b]">
         {t('roles.superAdminNote')}
       </div>
 
@@ -134,7 +134,7 @@ export default function RolesPage() {
                             checked={checked}
                             disabled={isSuperAdmin || savingRoleId === role.id}
                             onChange={() => togglePermission(role.id, perm.name)}
-                            className="h-4 w-4 rounded border-neutral-300 accent-[#cebb8d] disabled:opacity-60"
+                            className="h-4 w-4 rounded border-neutral-300 accent-[#400112] disabled:opacity-60"
                           />
                         </td>
                       )

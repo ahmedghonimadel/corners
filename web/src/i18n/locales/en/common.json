@@ -1,6 +1,6 @@
 {
   "brand": {
-    "name": "SHAGHAF HOME"
+    "name": "CORNERS"
   },
   "nav": {
     "home": "Home",
@@ -57,7 +57,7 @@
     "language": "Language",
     "english": "English",
     "arabic": "العربية",
-    "copyright": "© {{year}} SHAGHAF HOME. All rights reserved.",
+    "copyright": "© {{year}} CORNERS. All rights reserved.",
     "followOn": "Follow on {{platform}}",
     "country": "United Arab Emirates (AED)"
   },

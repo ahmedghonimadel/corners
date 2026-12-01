@@ -140,7 +140,7 @@ export default function BlogPage() {
                           />
                         ) : (
                           <div className="flex h-full w-full items-center justify-center text-sm text-black/30">
-                            SHAGHAF HOME
+                            CORNERS
                           </div>
                         )}
                       </LocalizedLink>

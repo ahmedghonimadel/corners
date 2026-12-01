@@ -94,7 +94,7 @@
     "noPhoneTooltip": "Valid customer phone number is required"
   },
   "whatsapp": {
-    "message": "Hello {{name}}, thank you for contacting Shaghaf Home. Following up regarding your inquiry!"
+    "message": "Hello {{name}}, thank you for contacting Corners. Following up regarding your inquiry!"
   },
   "lostDialog": {
     "title": "Mark Lead as Lost",

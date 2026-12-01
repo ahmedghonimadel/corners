@@ -35,7 +35,7 @@
     "disabledInvalidPhoneTooltip": "Customer phone number is missing or invalid"
   },
   "whatsapp": {
-    "message": "Hello, we noticed you left {{product}} in your cart at Shaghaf Home. Complete your order anytime here: {{storeUrl}}",
+    "message": "Hello, we noticed you left {{product}} in your cart at Corners. Complete your order anytime here: {{storeUrl}}",
     "fallbackProduct": "items in your cart"
   },
   "outcomes": {

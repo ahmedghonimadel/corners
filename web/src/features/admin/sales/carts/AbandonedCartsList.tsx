@@ -130,7 +130,7 @@ export function AbandonedCartsList() {
                             <div>
                               <Link
                                 to={localizePath(`/admin/abandoned-carts/${cart.id}`)}
-                                className="font-semibold text-neutral-950 hover:text-[#8a6d2b] hover:underline"
+                                className="font-semibold text-neutral-950 hover:text-[#400112] hover:underline"
                               >
                                 {cart.customer.name}
                               </Link>

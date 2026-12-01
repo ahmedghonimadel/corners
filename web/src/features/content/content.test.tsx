@@ -45,7 +45,7 @@ describe('content pages and forms', () => {
   it('sanitizes HTML and renders the complaint form for have-a-complaint handle', async () => {
     vi.mocked(api.get).mockImplementation((url) => {
       if (url === '/settings') {
-        return Promise.resolve({ data: { data: { brand: { name: 'SHAGHAF HOME' } } } })
+        return Promise.resolve({ data: { data: { brand: { name: 'CORNERS' } } } })
       }
       return Promise.resolve({
         data: {
@@ -79,7 +79,7 @@ describe('content pages and forms', () => {
     vi.mocked(api.get).mockResolvedValueOnce({
       data: {
         data: {
-          brand: { name: 'SHAGHAF HOME', logo: '', logo_white: null },
+          brand: { name: 'CORNERS', logo: '', logo_white: null },
           announcement: { messages: [] },
           contact: {
             email: 'sales@shaghafhome.com',
@@ -128,7 +128,7 @@ describe('content pages and forms', () => {
   it('renders careers and influencer forms in StaticPage by handle', async () => {
     vi.mocked(api.get).mockImplementation((url) => {
       if (url === '/settings') {
-        return Promise.resolve({ data: { data: { brand: { name: 'SHAGHAF HOME' } } } })
+        return Promise.resolve({ data: { data: { brand: { name: 'CORNERS' } } } })
       }
       if (url === '/pages/careers') {
         return Promise.resolve({

@@ -102,7 +102,7 @@ function MenuTreeBranch({
   const { t } = useTranslation('admin')
 
   return (
-    <ul className={depth > 0 ? 'mt-3 space-y-3 border-s-2 border-[#cebb8d]/50 ps-4' : 'space-y-4'}>
+    <ul className={depth > 0 ? 'mt-3 space-y-3 border-s-2 border-[#400112]/50 ps-4' : 'space-y-4'}>
       {items.map((item, index) => {
         const path = [...parentPath, index]
         const errorBase = `${prefixKey}.${index}`

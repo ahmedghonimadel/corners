@@ -6,8 +6,8 @@
     "settings": {
       "slides": [
         {
-          "image": "/cdn/shop/files/2E3A6314-046C-44DB-B9A1-43429C597A4C.gif",
-          "mobile_image": "/cdn/shop/files/BA798987-835C-4056-8538-4C7243055EE7.gif",
+          "image": "/brand/corners-hero-desktop.jpg",
+          "mobile_image": "/brand/corners-hero-mobile.jpg",
           "heading": {
             "en": "",
             "ar": ""
@@ -133,8 +133,8 @@
         "ar": "Fresh Arrivals"
       },
       "subheading": {
-        "en": "What's new at SHAGHAF HOME",
-        "ar": "What's new at SHAGHAF HOME"
+        "en": "What's new at CORNERS",
+        "ar": "What's new at CORNERS"
       },
       "collection_handle": "new-arrivals",
       "limit": 20,
@@ -537,8 +537,8 @@
             "ar": "Crafted to Match Your Lifestyle"
           },
           "text": {
-            "en": "Whether you want modern elegance or cozy charm, Shaghaf Home helps you express your taste effortlessly.",
-            "ar": "Whether you want modern elegance or cozy charm, Shaghaf Home helps you express your taste effortlessly."
+            "en": "Whether you want modern elegance or cozy charm, Corners helps you express your taste effortlessly.",
+            "ar": "Whether you want modern elegance or cozy charm, Corners helps you express your taste effortlessly."
           }
         },
         {
@@ -610,12 +610,12 @@
       "items": [
         {
           "question": {
-            "en": "What makes Shaghaf Home different from other decor stores?",
-            "ar": "What makes Shaghaf Home different from other decor stores?"
+            "en": "What makes Corners different from other decor stores?",
+            "ar": "What makes Corners different from other decor stores?"
           },
           "answer": {
-            "en": "At Shaghaf Home, we help you create a space that feels like you. Our collections are carefully curated to combine elegance, quality, and affordability, so you get pieces that last and make an impact.",
-            "ar": "At Shaghaf Home, we help you create a space that feels like you. Our collections are carefully curated to combine elegance, quality, and affordability, so you get pieces that last and make an impact."
+            "en": "At Corners, we help you create a space that feels like you. Our collections are carefully curated to combine elegance, quality, and affordability, so you get pieces that last and make an impact.",
+            "ar": "At Corners, we help you create a space that feels like you. Our collections are carefully curated to combine elegance, quality, and affordability, so you get pieces that last and make an impact."
           }
         },
         {
@@ -660,8 +660,8 @@
         },
         {
           "question": {
-            "en": "Can I buy gifts from Shaghaf Home?",
-            "ar": "Can I buy gifts from Shaghaf Home?"
+            "en": "Can I buy gifts from Corners?",
+            "ar": "Can I buy gifts from Corners?"
           },
           "answer": {
             "en": "Definitely. Our products make thoughtful, stylish gifts for housewarmings, weddings, and special occasions.",

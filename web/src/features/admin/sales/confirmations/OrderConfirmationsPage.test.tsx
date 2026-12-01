@@ -239,6 +239,6 @@ describe('OrderConfirmationsPage', () => {
     const waLinks = screen.getAllByRole('link', { name: 'واتساب' })
     const decoded = decodeURIComponent(waLinks[0].getAttribute('href') ?? '')
     expect(decoded).toContain('SH-100042')
-    expect(decoded).toContain('شغف هوم')
+    expect(decoded).toContain('كورنرز')
   })
 })

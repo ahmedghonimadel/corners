@@ -435,8 +435,8 @@
         "children": [
           {
             "title": {
-              "en": "About Shaghaf Home",
-              "ar": "About Shaghaf Home"
+              "en": "About Corners",
+              "ar": "About Corners"
             },
             "url": "/pages/about-shaghaf-home",
             "children": []
@@ -459,8 +459,8 @@
           },
           {
             "title": {
-              "en": "Shaghaf Home Blog",
-              "ar": "Shaghaf Home Blog"
+              "en": "Corners Blog",
+              "ar": "Corners Blog"
             },
             "url": "/blogs/news",
             "children": []
@@ -556,8 +556,8 @@
     "items": [
       {
         "title": {
-          "en": "About Shaghaf Home",
-          "ar": "About Shaghaf Home"
+          "en": "About Corners",
+          "ar": "About Corners"
         },
         "url": "/pages/about-shaghaf-home",
         "children": []
@@ -580,8 +580,8 @@
       },
       {
         "title": {
-          "en": "Shaghaf Home Blog",
-          "ar": "Shaghaf Home Blog"
+          "en": "Corners Blog",
+          "ar": "Corners Blog"
         },
         "url": "/blogs/news",
         "children": []

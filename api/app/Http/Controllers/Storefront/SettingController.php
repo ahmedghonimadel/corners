@@ -81,7 +81,7 @@ class SettingController extends Controller
 
                 return [
                     'brand' => [
-                        'name' => (string) ($brand['name'] ?? 'SHAGHAF HOME'),
+                        'name' => (string) ($brand['name'] ?? 'CORNERS'),
                         'logo' => StorefrontFormatter::imageUrl(is_string($brand['logo'] ?? null) ? $brand['logo'] : null) ?? '',
                         'logo_white' => StorefrontFormatter::imageUrl(is_string($brand['logo_white'] ?? null) ? $brand['logo_white'] : null),
                     ],

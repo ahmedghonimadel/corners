@@ -41,7 +41,7 @@ vi.mock('@/lib/queries/storefront', () => ({
   useSettings: vi.fn(() => ({
     data: {
       brand: {
-        name: 'SHAGHAF HOME',
+        name: 'CORNERS',
         logo: '/cdn/shop/files/black_logo.png',
         logo_white: null,
       },

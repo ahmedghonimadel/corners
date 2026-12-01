@@ -30,7 +30,7 @@ function makeCart(overrides: Partial<Cart> = {}): Cart {
           id: 1,
           handle: 'marble-tray',
           title: 'Marble Tray',
-          vendor: 'Shaghaf Home',
+          vendor: 'Corners',
           price: { amount: 20000, currency: 'AED' },
           compare_at_price: null,
           available: true,

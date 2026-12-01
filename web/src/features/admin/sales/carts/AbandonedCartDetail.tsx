@@ -165,7 +165,7 @@ export function AbandonedCartDetail() {
                 {cart.follow_ups.map((attempt) => (
                   <li key={attempt.id} className="relative">
                     <span
-                      className="absolute -start-[21px] top-1.5 h-2.5 w-2.5 rounded-full border-2 border-white bg-[#cebb8d]"
+                      className="absolute -start-[21px] top-1.5 h-2.5 w-2.5 rounded-full border-2 border-white bg-[#400112]"
                       aria-hidden="true"
                     />
                     <div className="flex flex-wrap items-center justify-between gap-2">

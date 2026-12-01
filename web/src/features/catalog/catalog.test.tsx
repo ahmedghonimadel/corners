@@ -73,7 +73,7 @@ const sampleCollection: CollectionWithProducts = {
         id: 10,
         handle: 'brass-pendant',
         title: 'Brass Pendant',
-        vendor: 'SHAGHAF HOME',
+        vendor: 'CORNERS',
         price: { amount: 26000, currency: 'AED' },
         compare_at_price: null,
         available: true,
@@ -94,7 +94,7 @@ const sampleProduct: Product = {
   id: 10,
   handle: 'brass-pendant',
   title: 'Brass Pendant Light',
-  vendor: 'SHAGHAF HOME',
+  vendor: 'CORNERS',
   product_type: 'Pendant Light',
   price: { amount: 26000, currency: 'AED' },
   compare_at_price: { amount: 32000, currency: 'AED' },
@@ -140,7 +140,7 @@ describe('Catalog feature', () => {
     vi.mocked(api.get).mockImplementation((url) => {
       if (url === '/settings') {
         return Promise.resolve({
-          data: { data: { brand: { name: 'SHAGHAF HOME', logo: '', logo_white: null } } },
+          data: { data: { brand: { name: 'CORNERS', logo: '', logo_white: null } } },
         })
       }
       if (url === '/collections/lighting') {
@@ -230,7 +230,7 @@ describe('Catalog feature', () => {
     vi.mocked(api.get).mockImplementation((url) => {
       if (url === '/settings') {
         return Promise.resolve({
-          data: { data: { brand: { name: 'SHAGHAF HOME', logo: '', logo_white: null } } },
+          data: { data: { brand: { name: 'CORNERS', logo: '', logo_white: null } } },
         })
       }
       if (url === '/products/brass-pendant') {
@@ -300,7 +300,7 @@ describe('Catalog feature', () => {
     vi.mocked(api.get).mockImplementation((url) => {
       if (url === '/settings') {
         return Promise.resolve({
-          data: { data: { brand: { name: 'SHAGHAF HOME', logo: '', logo_white: null } } },
+          data: { data: { brand: { name: 'CORNERS', logo: '', logo_white: null } } },
         })
       }
       if (url === '/products/brass-pendant') {
@@ -403,7 +403,7 @@ describe('Catalog feature', () => {
     vi.mocked(api.get).mockImplementation((url) => {
       if (url === '/settings') {
         return Promise.resolve({
-          data: { data: { brand: { name: 'SHAGHAF HOME', logo: '', logo_white: null } } },
+          data: { data: { brand: { name: 'CORNERS', logo: '', logo_white: null } } },
         })
       }
       if (url === '/search') {
@@ -421,7 +421,7 @@ describe('Catalog feature', () => {
                   products_count: 10,
                 },
               ],
-              pages: [{ handle: 'about-shaghaf-home', title: 'About Shaghaf Home' }],
+              pages: [{ handle: 'about-shaghaf-home', title: 'About Corners' }],
             },
           },
         })
@@ -433,14 +433,14 @@ describe('Catalog feature', () => {
 
     expect(await screen.findByText('Brass Pendant')).toBeInTheDocument()
     expect(screen.getByText('Lighting')).toBeInTheDocument()
-    expect(screen.getByText('About Shaghaf Home')).toBeInTheDocument()
+    expect(screen.getByText('About Corners')).toBeInTheDocument()
   })
 
   it('merges collections and pages from /search/suggest when /search returns paginated products and syncs pagination to URL', async () => {
     vi.mocked(api.get).mockImplementation((url, config) => {
       if (url === '/settings') {
         return Promise.resolve({
-          data: { data: { brand: { name: 'SHAGHAF HOME', logo: '', logo_white: null } } },
+          data: { data: { brand: { name: 'CORNERS', logo: '', logo_white: null } } },
         })
       }
       if (url === '/search') {
@@ -501,7 +501,7 @@ describe('Catalog feature', () => {
     vi.mocked(api.get).mockImplementation((url) => {
       if (url === '/settings') {
         return Promise.resolve({
-          data: { data: { brand: { name: 'SHAGHAF HOME', logo: '', logo_white: null } } },
+          data: { data: { brand: { name: 'CORNERS', logo: '', logo_white: null } } },
         })
       }
       if (url === '/collections/lighting') {
@@ -552,7 +552,7 @@ describe('Catalog feature', () => {
     vi.mocked(api.get).mockImplementation((url) => {
       if (url === '/settings') {
         return Promise.resolve({
-          data: { data: { brand: { name: 'SHAGHAF HOME', logo: '', logo_white: null } } },
+          data: { data: { brand: { name: 'CORNERS', logo: '', logo_white: null } } },
         })
       }
       if (url === '/collections') {

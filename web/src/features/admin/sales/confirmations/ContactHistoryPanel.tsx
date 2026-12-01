@@ -79,7 +79,7 @@ export function ContactHistoryPanel({
                 </span>
               </div>
               {attempt.callback_at ? (
-                <p className="mt-1 text-xs font-medium text-[#8a6d2b]">
+                <p className="mt-1 text-xs font-medium text-[#400112]">
                   {t('history.callbackScheduled', {
                     time: formatShortDateTime(attempt.callback_at, locale),
                   })}
