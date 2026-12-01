@@ -136,7 +136,7 @@ export default function OrderConfirmationsPage() {
                     aria-pressed={isActive}
                     onClick={() => setFilter('filter', chip.key)}
                     className={[
-                      'rounded-full px-3 py-1.5 text-xs font-semibold transition-colors focus-visible:ring-2 focus-visible:ring-[#400112] focus-visible:outline-none',
+                      'rounded-full px-3 py-1.5 text-xs font-semibold transition-colors focus-visible:ring-2 focus-visible:ring-[#cebb8d] focus-visible:outline-none',
                       isActive
                         ? 'bg-neutral-950 text-white'
                         : 'border border-neutral-300 bg-white text-neutral-700 hover:bg-neutral-50',
@@ -193,7 +193,7 @@ export default function OrderConfirmationsPage() {
                         <td className="px-4 py-3 whitespace-nowrap">
                           <Link
                             to={localizePath(`/admin/orders/${row.id}`)}
-                            className="font-semibold text-[#400112] hover:underline"
+                            className="font-semibold text-[#8a6d2b] hover:underline"
                           >
                             {row.number}
                           </Link>

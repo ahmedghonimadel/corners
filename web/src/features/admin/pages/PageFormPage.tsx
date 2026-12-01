@@ -201,7 +201,7 @@ export default function PageFormPage() {
                 type="checkbox"
                 checked={isPublished}
                 onChange={(e) => setIsPublished(e.target.checked)}
-                className="h-4 w-4 rounded border-neutral-300 accent-[#400112]"
+                className="h-4 w-4 rounded border-neutral-300 accent-[#cebb8d]"
               />
               <span>{t('pages.isPublished')}</span>
             </label>

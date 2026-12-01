@@ -104,7 +104,7 @@ export default function DashboardPage() {
             {canViewOrders ? (
               <Link
                 to={localizePath('/admin/orders')}
-                className="text-xs font-semibold text-[#400112] hover:underline"
+                className="text-xs font-semibold text-[#8a6d2b] hover:underline"
               >
                 {t('dashboard.viewAllOrders')}
               </Link>
@@ -131,7 +131,7 @@ export default function DashboardPage() {
                         {canViewOrders && order.id ? (
                           <Link
                             to={localizePath(`/admin/orders/${order.id}`)}
-                            className="text-[#400112] hover:underline"
+                            className="text-[#8a6d2b] hover:underline"
                           >
                             {order.number}
                           </Link>
@@ -178,7 +178,7 @@ export default function DashboardPage() {
                     className="flex items-center justify-between gap-3 px-5 py-3 text-sm"
                   >
                     <span className="truncate font-medium text-neutral-800">{item.title}</span>
-                    <span className="shrink-0 rounded bg-[#fef0d5] px-2 py-0.5 text-xs font-semibold text-[#400112]">
+                    <span className="shrink-0 rounded bg-[#fff8e7] px-2 py-0.5 text-xs font-semibold text-[#8a6d2b]">
                       {qty} {t('dashboard.sold')}
                     </span>
                   </li>

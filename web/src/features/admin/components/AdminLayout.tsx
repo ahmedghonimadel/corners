@@ -89,7 +89,7 @@ export function AdminLayout({
   }
 
   const sidebarContent = (
-    <div className="flex h-full flex-col bg-[#400112] text-[#fef0d5]">
+    <div className="flex h-full flex-col bg-neutral-950 text-white">
       <div className="flex h-16 items-center justify-between border-b border-white/10 px-5">
         <Link
           to={localizePath('/admin')}
@@ -103,7 +103,7 @@ export function AdminLayout({
             height={35}
             className="h-auto w-[150px]"
           />
-          <span className="mt-2 text-[11px] font-medium uppercase tracking-widest text-[#fef0d5]/60">
+          <span className="mt-2 text-[11px] font-medium uppercase tracking-widest text-neutral-400">
             {t('brand.subtitle')}
           </span>
         </Link>
@@ -131,7 +131,7 @@ export function AdminLayout({
                   [
                     'flex items-center rounded-md px-3 py-2 text-sm font-medium transition-colors',
                     isActive
-                      ? 'bg-[#fef0d5] text-[#400112] font-semibold'
+                      ? 'bg-[#cebb8d] text-neutral-950 font-semibold'
                       : 'text-neutral-300 hover:bg-white/10 hover:text-white',
                   ].join(' ')
                 }
@@ -181,7 +181,7 @@ export function AdminLayout({
               type="button"
               onClick={() => setSidebarOpen(true)}
               aria-label={t('nav.openMenu')}
-              className="rounded-md border border-neutral-200 p-2 text-neutral-700 hover:bg-neutral-100 focus-visible:ring-2 focus-visible:ring-[#400112] focus-visible:outline-none lg:hidden"
+              className="rounded-md border border-neutral-200 p-2 text-neutral-700 hover:bg-neutral-100 focus-visible:ring-2 focus-visible:ring-[#cebb8d] focus-visible:outline-none lg:hidden"
             >
               <svg className="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                 <path
@@ -199,7 +199,7 @@ export function AdminLayout({
           <div className="flex items-center gap-3">
             <Link
               to={switchLocalePath(targetLocale)}
-              className="rounded-md border border-neutral-200 bg-[#fef0d5] px-3 py-1.5 text-xs font-semibold text-neutral-900 transition-colors hover:border-[#400112]"
+              className="rounded-md border border-neutral-200 bg-[#fff8e7] px-3 py-1.5 text-xs font-semibold text-neutral-900 transition-colors hover:border-[#cebb8d]"
             >
               {t('userMenu.switchLanguage')}
             </Link>
@@ -210,9 +210,9 @@ export function AdminLayout({
                 aria-expanded={userMenuOpen}
                 aria-haspopup="menu"
                 onClick={() => setUserMenuOpen((prev) => !prev)}
-                className="flex items-center gap-2 rounded-md border border-neutral-200 bg-white px-3 py-1.5 text-sm font-medium text-neutral-800 hover:bg-neutral-50 focus-visible:ring-2 focus-visible:ring-[#400112] focus-visible:outline-none"
+                className="flex items-center gap-2 rounded-md border border-neutral-200 bg-white px-3 py-1.5 text-sm font-medium text-neutral-800 hover:bg-neutral-50 focus-visible:ring-2 focus-visible:ring-[#cebb8d] focus-visible:outline-none"
               >
-                <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#400112] text-xs font-bold text-white">
+                <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#cebb8d] text-xs font-bold text-white">
                   {user.name.slice(0, 1).toUpperCase()}
                 </span>
                 <span className="hidden max-w-[140px] truncate sm:inline">{user.name}</span>
@@ -239,7 +239,7 @@ export function AdminLayout({
                         {user.roles.map((role) => (
                           <span
                             key={role}
-                            className="rounded bg-[#fef0d5] px-1.5 py-0.5 text-[10px] font-semibold text-[#400112]"
+                            className="rounded bg-[#fff8e7] px-1.5 py-0.5 text-[10px] font-semibold text-[#8a6d2b]"
                           >
                             {role}
                           </span>

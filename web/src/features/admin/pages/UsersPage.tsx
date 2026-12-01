@@ -241,7 +241,7 @@ export default function UsersPage() {
                         checked={draftRoles.includes(roleName)}
                         disabled={lockedSuperAdmin}
                         onChange={() => toggleRole(roleName)}
-                        className="h-4 w-4 rounded border-neutral-300 accent-[#400112]"
+                        className="h-4 w-4 rounded border-neutral-300 accent-[#cebb8d]"
                       />
                       <span className="font-medium text-neutral-900">{roleName}</span>
                     </label>

@@ -59,7 +59,7 @@ export default function CollectionsPage() {
           canCreate ? (
             <Link
               to={localizePath('/admin/collections/new')}
-              className="inline-flex items-center rounded-md bg-[#400112] px-4 py-2 text-sm font-semibold text-white hover:bg-[#5c0b22]"
+              className="inline-flex items-center rounded-md bg-[#cebb8d] px-4 py-2 text-sm font-semibold text-white hover:bg-[#bfa975]"
             >
               {t('collections.newCollection')}
             </Link>

@@ -133,7 +133,7 @@ export function LeadsPipeline() {
             {canCreate ? (
               <Link
                 to={localizePath('/admin/leads/new')}
-                className="inline-flex items-center justify-center rounded-md bg-[#400112] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#5c0b22]"
+                className="inline-flex items-center justify-center rounded-md bg-[#cebb8d] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#bfa975]"
               >
                 {t('actions.newLead')}
               </Link>
@@ -244,7 +244,7 @@ export function LeadsPipeline() {
               type="checkbox"
               checked={filters.overdue === '1'}
               onChange={(e) => setFilter('overdue', e.target.checked ? '1' : '')}
-              className="h-3.5 w-3.5 rounded border-neutral-300 accent-[#400112]"
+              className="h-3.5 w-3.5 rounded border-neutral-300 accent-[#cebb8d]"
             />
             <span>{t('filters.overdueOnly')}</span>
           </label>

@@ -122,7 +122,7 @@ export default function OrdersPage() {
                       <td className="px-4 py-3 font-semibold text-neutral-950">
                         <Link
                           to={localizePath(`/admin/orders/${order.id}`)}
-                          className="text-[#400112] hover:underline"
+                          className="text-[#8a6d2b] hover:underline"
                         >
                           {order.number}
                         </Link>

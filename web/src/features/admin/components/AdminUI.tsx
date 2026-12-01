@@ -66,7 +66,7 @@ export function AdminButton({
   size?: ButtonSize
 }) {
   const variantClasses: Record<ButtonVariant, string> = {
-    primary: 'bg-[#400112] text-white hover:bg-[#5c0b22] focus-visible:ring-[#400112]',
+    primary: 'bg-[#cebb8d] text-white hover:bg-[#bfa975] focus-visible:ring-[#cebb8d]',
     secondary: 'bg-neutral-950 text-white hover:bg-neutral-800 focus-visible:ring-neutral-950',
     outline: 'border border-neutral-300 bg-white text-neutral-800 hover:bg-neutral-50 focus-visible:ring-neutral-500',
     danger: 'bg-[#f83a3a] text-white hover:bg-red-700 focus-visible:ring-red-600',
@@ -103,7 +103,7 @@ export function AdminInput({
         'w-full rounded border bg-white px-3 py-2 text-sm text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2',
         hasError
           ? 'border-red-500 focus:border-red-500 focus:ring-red-200'
-          : 'border-neutral-300 focus:border-[#400112] focus:ring-[#400112]/30',
+          : 'border-neutral-300 focus:border-[#cebb8d] focus:ring-[#cebb8d]/30',
         className,
       ].join(' ')}
       {...props}
@@ -122,7 +122,7 @@ export function AdminTextarea({
         'w-full rounded border bg-white px-3 py-2 text-sm text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:ring-2',
         hasError
           ? 'border-red-500 focus:border-red-500 focus:ring-red-200'
-          : 'border-neutral-300 focus:border-[#400112] focus:ring-[#400112]/30',
+          : 'border-neutral-300 focus:border-[#cebb8d] focus:ring-[#cebb8d]/30',
         className,
       ].join(' ')}
       {...props}
@@ -141,7 +141,7 @@ export function AdminSelect({
         'w-full rounded border bg-white px-3 py-2 text-sm text-neutral-900 focus:outline-none focus:ring-2',
         hasError
           ? 'border-red-500 focus:border-red-500 focus:ring-red-200'
-          : 'border-neutral-300 focus:border-[#400112] focus:ring-[#400112]/30',
+          : 'border-neutral-300 focus:border-[#cebb8d] focus:ring-[#cebb8d]/30',
         className,
       ].join(' ')}
       {...props}
@@ -195,7 +195,7 @@ export function StatusBadge({
     warning: 'bg-[#fff6e9] text-[#b46900]',
     danger: 'bg-[#fee7e7] text-[#c81e1e]',
     neutral: 'bg-neutral-100 text-neutral-700',
-    accent: 'bg-[#fef0d5] text-[#400112] border border-[#400112]/40',
+    accent: 'bg-[#fff8e7] text-[#8a6d2b] border border-[#cebb8d]/40',
   }
 
   return (
@@ -211,7 +211,7 @@ export function AdminLoadingState() {
   const { t } = useTranslation('admin')
   return (
     <div className="flex items-center justify-center py-16 text-sm text-neutral-500" role="status">
-      <span className="me-2 inline-block h-4 w-4 animate-spin rounded-full border-2 border-[#400112] border-t-transparent" />
+      <span className="me-2 inline-block h-4 w-4 animate-spin rounded-full border-2 border-[#cebb8d] border-t-transparent" />
       <span>{t('common.loading')}</span>
     </div>
   )
@@ -283,7 +283,7 @@ export function ForbiddenScreen({
   return (
     <div className="flex min-h-[60vh] items-center justify-center p-6">
       <div className="w-full max-w-md rounded-md border border-neutral-200 bg-white p-8 text-center shadow-sm">
-        <p className="text-4xl font-bold text-[#400112]">{t('guard.forbiddenCode')}</p>
+        <p className="text-4xl font-bold text-[#cebb8d]">{t('guard.forbiddenCode')}</p>
         <h1
           className="mt-2 text-2xl font-semibold text-neutral-950"
           style={{ fontFamily: 'var(--heading-font-family, Halant, serif)' }}
@@ -300,7 +300,7 @@ export function ForbiddenScreen({
           {showDashboardLink ? (
             <Link
               to={localizePath('/admin')}
-              className="rounded-md bg-[#400112] px-4 py-2 text-sm font-semibold text-white hover:bg-[#5c0b22]"
+              className="rounded-md bg-[#cebb8d] px-4 py-2 text-sm font-semibold text-white hover:bg-[#bfa975]"
             >
               {t('guard.backToDashboard')}
             </Link>

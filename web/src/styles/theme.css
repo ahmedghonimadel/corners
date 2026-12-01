@@ -45,12 +45,12 @@
   --font-heading: Halant, serif;
   --font-sans: Muli, sans-serif;
 
-  --color-accent: rgb(64 1 18);
-  --color-primary: rgb(64 1 18);
+  --color-accent: rgb(206 187 141);
+  --color-primary: rgb(0 0 0);
   --color-background: rgb(255 255 255);
   --color-surface: rgb(255 255 255);
-  --color-footer: rgb(64 1 18);
-  --color-announcement: rgb(64 1 18);
+  --color-footer: rgb(255 248 231);
+  --color-announcement: rgb(255 248 231);
   --color-on-sale: rgb(248 58 58);
   --color-sold-out: rgb(0 0 0);
   --color-badge-primary: rgb(128 60 238);
@@ -163,17 +163,17 @@
   --text-lg: 1.125rem;
 
   /* Colors (RGB triplets for rgb(var(...) / alpha)) */
-  --accent: 64 1 18;
+  --accent: 206 187 141;
   --text-primary: 0 0 0;
   --background-primary: 255 255 255;
   --dialog-background: 255 255 255;
   --border-color: var(--text-color, var(--text-primary)) / 0.12;
 
   /* Button colors */
-  --button-background-primary: 64 1 18;
-  --button-text-primary: 254 240 213;
-  --button-background-secondary: 254 240 213;
-  --button-text-secondary: 64 1 18;
+  --button-background-primary: 206 187 141;
+  --button-text-primary: 255 255 255;
+  --button-background-secondary: 0 0 0;
+  --button-text-secondary: 255 255 255;
 
   /* Status colors */
   --success-background: 224 244 232;
@@ -196,15 +196,15 @@
   --product-card-text: 42 85 90;
 
   /* Announcement & Header & Footer */
-  --announcement-background: 64 1 18;
-  --announcement-text: 254 240 213;
+  --announcement-background: 255 248 231;
+  --announcement-text: 0 0 0;
   --header-background: 255 255 255;
   --header-text: 0 0 0;
   --header-transparent-text-color: 255 255 255;
   --header-logo-width: 150px;
   --header-logo-height: 35px;
-  --footer-background: 64 1 18;
-  --footer-text: 254 240 213;
+  --footer-background: 255 248 231;
+  --footer-text: 0 0 0;
 
   /* Radii */
   --rounded-xs: 0rem;
@@ -714,8 +714,8 @@
 
   /* Announcement Bar */
   .announcement-bar {
-    background-color: rgb(var(--announcement-background, 64 1 18));
-    color: rgb(var(--announcement-text, 254 240 213));
+    background-color: rgb(var(--announcement-background, 255 248 231));
+    color: rgb(var(--announcement-text, 0 0 0));
     padding-block-start: var(--spacing-2-5);
     padding-block-end: var(--spacing-2-5);
     overflow: hidden;
