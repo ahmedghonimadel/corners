@@ -6,8 +6,8 @@
     "settings": {
       "slides": [
         {
-          "image": "/brand/corners-hero-desktop.jpg",
-          "mobile_image": "/brand/corners-hero-mobile.jpg",
+          "image": "/brand/corners-hero-desktop.webp",
+          "mobile_image": "/brand/corners-hero-mobile.webp",
           "heading": {
             "en": "",
             "ar": ""
