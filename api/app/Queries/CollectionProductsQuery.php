@@ -72,6 +72,7 @@ final class CollectionProductsQuery
     {
         $types = $collection->products()->active()->getQuery()
             ->toBase()
+            ->reorder() // drop the relation's pivot ordering: MySQL only_full_group_by rejects it here
             ->whereNotNull('products.product_type')
             ->where('products.product_type', '!=', '')
             ->selectRaw('products.product_type as value, COUNT(*) as count')
@@ -84,6 +85,7 @@ final class CollectionProductsQuery
 
         $prices = $collection->products()->active()->getQuery()
             ->toBase()
+            ->reorder() // drop the relation's pivot ordering: MySQL only_full_group_by rejects it here
             ->selectRaw('MIN(products.price) as min, MAX(products.price) as max')
             ->first();
 
